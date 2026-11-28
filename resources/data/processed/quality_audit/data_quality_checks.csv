@@ -1,0 +1,25 @@
+﻿check,affected_rows_or_groups,detail
+duplicate_date_counter_rows,0,Rows belonging to duplicate date-counter combinations; expected 0.
+rows_with_missing_date_or_counter,0,Rows missing a date or counter identifier; expected 0.
+incomplete_cycling_rows,6305,"Rows where is_complete is false. These cyclist counts should remain missing, not zero."
+unknown_cycling_completeness_flag_rows,0,Rows where is_complete cannot be interpreted as true/false.
+rows_without_matching_weather_date,1890,Rows where the date did not match an FMI daily weather record.
+rows_without_complete_core_weather,1890,Rows missing at least one core weather variable.
+car_household_count_identity_failures,0,Checks total households = car-owning households + car-free households; expected 0.
+implausible_car_household_counts,0,Checks non-negative household counts and owning/free households not exceeding total.
+local_car_owning_household_share_pct_outside_0_100,0,Percentage values should be between 0 and 100.
+local_car_free_household_share_pct_outside_0_100,0,Percentage values should be between 0 and 100.
+local_one_car_household_share_pct_outside_0_100,0,Percentage values should be between 0 and 100.
+local_two_plus_car_household_share_pct_outside_0_100,0,Percentage values should be between 0 and 100.
+car_ownership_source_unavailable_rows,22260,Rows without original source observations; interpolated/backcast/extrapolated estimates may still exist.
+precipitation_mm_negative_values,0,Negative values are generally not expected for this variable.
+snow_depth_cm_negative_values,0,Negative values are generally not expected for this variable.
+estimated_snowfall_mm_we_negative_values,0,Negative values are generally not expected for this variable.
+estimated_rainfall_mm_negative_values,0,Negative values are generally not expected for this variable.
+own_population_negative_values,0,Negative values are generally not expected for this variable.
+adjacent_population_negative_values,0,Negative values are generally not expected for this variable.
+local_population_negative_values,0,Negative values are generally not expected for this variable.
+local_total_households_negative_values,0,Negative values are generally not expected for this variable.
+local_households_with_any_car_negative_values,0,Negative values are generally not expected for this variable.
+local_households_without_car_negative_values,0,Negative values are generally not expected for this variable.
+cyclist_count_negative_values,0,Negative values are generally not expected for this variable.

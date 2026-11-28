@@ -1,0 +1,15 @@
+﻿metric,value
+input_file,/Users/joonas/PycharmProjects/SUTDurbantransport/resources/data/processed/winter_cycling_complete_dataset_interpolated_car_ownership.csv
+rows,32445
+columns_in_input,59
+unique_counters,21
+date_min,2014-01-01 00:00:00
+date_max,2026-03-31 00:00:00
+invalid_or_missing_dates,0
+duplicate_date_counter_rows,0
+cyclist_count_column,cyclist_count
+cyclist_count_missing_rows,6305
+cyclist_count_zero_rows,577
+cyclist_count_negative_rows,0
+cyclist_count_mean,442.5987582048081
+cyclist_count_median,348.0

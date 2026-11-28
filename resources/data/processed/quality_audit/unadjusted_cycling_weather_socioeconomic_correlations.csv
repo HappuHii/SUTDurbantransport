@@ -1,0 +1,16 @@
+﻿variable,n,pearson_correlation,spearman_correlation,interpretation
+mean_temperature_c,25515,0.27905350730026274,0.2782901244854863,Unadjusted descriptive association; not a causal effect.
+min_temperature_c,25515,0.2637032086247184,0.2564545075812088,Unadjusted descriptive association; not a causal effect.
+max_temperature_c,25515,0.30218834959585,0.2922605463442348,Unadjusted descriptive association; not a causal effect.
+precipitation_mm,25515,-0.091483470850608,-0.09708164555123862,Unadjusted descriptive association; not a causal effect.
+snow_depth_cm,25515,-0.26696742521157324,-0.29289252797860416,Unadjusted descriptive association; not a causal effect.
+estimated_snowfall_mm_we,25515,-0.10159416654735687,-0.16324415702903955,Unadjusted descriptive association; not a causal effect.
+estimated_rainfall_mm,25515,-0.02929327718360742,0.04146409247952241,Unadjusted descriptive association; not a causal effect.
+own_median_income_eur,22182,-0.14918417048235466,-0.1573987139477832,Unadjusted descriptive association; not a causal effect.
+adjacent_mean_income_eur,22182,-0.09977410135179093,-0.11734512938140305,Unadjusted descriptive association; not a causal effect.
+adjacent_median_income_eur,22182,-0.055938565296787215,-0.07282991217522065,Unadjusted descriptive association; not a causal effect.
+local_mean_income_eur,22182,-0.1081017808908527,-0.12057954697836419,Unadjusted descriptive association; not a causal effect.
+local_median_income_eur,22182,-0.06749969576964941,-0.08179683542906407,Unadjusted descriptive association; not a causal effect.
+own_population,22182,0.13563691792944238,0.13108502189162788,Unadjusted descriptive association; not a causal effect.
+adjacent_population,22182,0.11659947768279748,0.18064117985467662,Unadjusted descriptive association; not a causal effect.
+local_population,22182,0.12692471854381152,0.18094055273393783,Unadjusted descriptive association; not a causal effect.

@@ -1,0 +1,44 @@
+HELSINKI WINTER CYCLING MACHINE-LEARNING SUMMARY
+==================================================
+Input file: /Users/joonas/PycharmProjects/SUTDurbantransport/resources/data/processed/winter_cycling_complete_dataset_interpolated_car_ownership.csv
+Original input rows: 32,445
+Rows excluded after 2024-12-31: 4,431
+Rows within analysis period: 28,014
+Analysis end date applied to both models: 2024-12-31
+Complete positive-count rows before feature filters: 21,605
+Zero cyclist counts excluded as faulty observations.
+Incomplete cycling observations excluded.
+Train/test split: chronological 70/30 by unique dates.
+All observations on the same date remain in the same split.
+
+Selected weather predictors:
+  - mean_temperature_c
+  - estimated_snowfall_mm_we
+  - estimated_rainfall_mm
+  - snow_depth_cm
+Selected socioeconomic predictors:
+  - local_median_income_eur
+  - local_population
+  - local_car_owning_household_share_pct
+Calendar/counter predictors: counter, year, month, day of week.
+
+Algorithms: Dummy median, Poisson regression, Random Forest, Extra Trees, HistGradientBoosting.
+Metrics: MAE, RMSE, R-squared, RMSLE, Poisson deviance.
+
+Interpretation caution:
+Results describe predictive performance and feature importance, not causal effects.
+The socioeconomic model uses complete cases and therefore a shorter period.
+The best algorithm is identified by lowest test MAE for descriptive benchmarking; avoid further tuning on the test set.
+
+MODEL COMPARISON
+-----------------
+Weather_only | Hist_gradient_boosting | MAE=121.497 | RMSE=173.218 | R2=0.610 | status=success
+Weather_only | Extra_trees | MAE=125.965 | RMSE=178.801 | R2=0.584 | status=success
+Weather_only | Random_forest | MAE=127.856 | RMSE=182.804 | R2=0.565 | status=success
+Weather_only | Poisson_regression | MAE=176.427 | RMSE=242.174 | R2=0.237 | status=success
+Weather_only | Dummy_median | MAE=222.353 | RMSE=281.029 | R2=-0.027 | status=success
+Weather_plus_socioeconomic | Extra_trees | MAE=128.918 | RMSE=186.426 | R2=0.548 | status=success
+Weather_plus_socioeconomic | Hist_gradient_boosting | MAE=129.272 | RMSE=188.334 | R2=0.539 | status=success
+Weather_plus_socioeconomic | Random_forest | MAE=133.811 | RMSE=202.937 | R2=0.464 | status=success
+Weather_plus_socioeconomic | Poisson_regression | MAE=169.976 | RMSE=232.807 | R2=0.295 | status=success
+Weather_plus_socioeconomic | Dummy_median | MAE=222.353 | RMSE=281.029 | R2=-0.027 | status=success

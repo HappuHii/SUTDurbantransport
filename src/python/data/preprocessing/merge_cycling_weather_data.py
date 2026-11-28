@@ -1,27 +1,24 @@
 
 """
-Merge daily weather with cycling and socioeconomic data.
+Merge daily winter cycling, socioeconomic and FMI weather data.
 
-Inputs:
-    resources/data/interim/
-        daily_winter_cycling_socioeconomic.csv
+Input files:
+    resources/data/interim/daily_winter_cycling_socioeconomic.csv
+    resources/data/interim/fmi_daily_weather.csv
 
-        fmi_daily_weather.csv
+Output file:
+    resources/data/processed/winter_cycling_complete_dataset.csv
 
-Output:
-    resources/data/processed/
-        winter_cycling_complete_dataset.csv
+Snowfall and rainfall estimation:
+    Mean daily temperature <= 0°C:
+        Precipitation is classified as estimated snowfall.
 
-Matching:
-    Calendar date
-
-Weather source:
-    Helsinki Kaisaniemi, FMI
+    Mean daily temperature > 0°C:
+        Precipitation is classified as estimated rainfall.
 
 Important:
-    All cycling observations are retained.
-    Missing weather dates remain missing.
-    No interpolation is performed.
+    Snowfall and rainfall are estimates, not directly measured
+    precipitation phases.
 """
 
 from pathlib import Path
@@ -30,24 +27,19 @@ import pandas as pd
 
 
 # ============================================================
-# 1. PROJECT PATHS
+# PROJECT PATHS
 # ============================================================
 
 ROOT = Path(__file__).resolve().parents[4]
 
-INTERIM_DIR = (
-    ROOT / "resources" / "data" / "interim"
-)
+INTERIM_DIR = ROOT / "resources" / "data" / "interim"
+PROCESSED_DIR = ROOT / "resources" / "data" / "processed"
 
-PROCESSED_DIR = (
-    ROOT / "resources" / "data" / "processed"
-)
-
-CYCLING_FILE = (
+CYCLING_INPUT = (
     INTERIM_DIR / "daily_winter_cycling_socioeconomic.csv"
 )
 
-WEATHER_FILE = (
+WEATHER_INPUT = (
     INTERIM_DIR / "fmi_daily_weather.csv"
 )
 
@@ -55,89 +47,116 @@ OUTPUT_FILE = (
     PROCESSED_DIR / "winter_cycling_complete_dataset.csv"
 )
 
-PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-
 
 # ============================================================
-# 2. HELPER FUNCTION
+# HELPER FUNCTIONS
 # ============================================================
 
-def require_columns(df, columns, dataset_name):
+def require_columns(dataframe, required_columns, dataset_name):
+    """
+    Check that a dataframe contains all required columns.
+    """
 
     missing = [
         column
-        for column in columns
-        if column not in df.columns
+        for column in required_columns
+        if column not in dataframe.columns
     ]
 
     if missing:
         raise ValueError(
-            f"{dataset_name} is missing columns: {missing}"
+            f"{dataset_name} is missing columns: {missing}\n"
+            f"Available columns: {dataframe.columns.tolist()}"
         )
 
 
+def standardize_date_column(dataframe, dataset_name):
+    """
+    Convert the date column into pandas datetime format
+    and remove any time component.
+    """
+
+    if "date" not in dataframe.columns:
+        raise ValueError(
+            f"{dataset_name} does not contain a 'date' column."
+        )
+
+    dataframe["date"] = pd.to_datetime(
+        dataframe["date"],
+        errors="coerce"
+    ).dt.normalize()
+
+    invalid_dates = dataframe["date"].isna().sum()
+
+    if invalid_dates > 0:
+        raise ValueError(
+            f"{dataset_name} contains {invalid_dates} "
+            "invalid or missing dates."
+        )
+
+    return dataframe
+
+
 # ============================================================
-# 3. LOAD CYCLING AND SOCIOECONOMIC DATA
+# LOAD CYCLING AND SOCIOECONOMIC DATA
 # ============================================================
 
 print("\nLoading cycling and socioeconomic data...")
 
-if not CYCLING_FILE.exists():
-    raise FileNotFoundError(CYCLING_FILE)
+if not CYCLING_INPUT.exists():
+    raise FileNotFoundError(
+        f"Cycling input file not found: {CYCLING_INPUT}"
+    )
 
 cycling = pd.read_csv(
-    CYCLING_FILE,
-    encoding="utf-8",
-    dtype={"counter": str},
-    parse_dates=["date"]
+    CYCLING_INPUT,
+    encoding="utf-8-sig"
+)
+
+cycling = standardize_date_column(
+    cycling,
+    "Cycling dataset"
 )
 
 require_columns(
     cycling,
     [
         "date",
-        "year",
-        "counter",
-        "cyclist_count",
-        "is_complete",
-        "local_mean_income_eur",
-        "local_population",
-        "local_population_density",
-        "local_car_owning_household_share_pct"
+        "counter"
     ],
-    "Cycling socioeconomic dataset"
+    "Cycling dataset"
 )
 
-cycling["date"] = pd.to_datetime(
-    cycling["date"]
-).dt.normalize()
+original_cycling_rows = len(cycling)
 
-if cycling.duplicated(["date", "counter"]).any():
-    raise ValueError(
-        "Duplicate date/counter observations found."
-    )
-
-print("Cycling observations:", len(cycling))
-print("Counters:", cycling["counter"].nunique())
+print(f"Cycling observations: {original_cycling_rows:,}")
+print(f"Counters: {cycling['counter'].nunique():,}")
 
 
 # ============================================================
-# 4. LOAD WEATHER DATA
+# LOAD FMI DAILY WEATHER DATA
 # ============================================================
 
 print("\nLoading FMI daily weather data...")
 
-if not WEATHER_FILE.exists():
+if not WEATHER_INPUT.exists():
     raise FileNotFoundError(
-        f"Weather dataset not found: {WEATHER_FILE}"
+        f"Weather input file not found: {WEATHER_INPUT}\n"
+        "Run standardize_weather_data.py first."
     )
 
 weather = pd.read_csv(
-    WEATHER_FILE,
-    encoding="utf-8",
-    parse_dates=["date"]
+    WEATHER_INPUT,
+    encoding="utf-8-sig"
 )
 
+weather = standardize_date_column(
+    weather,
+    "Weather dataset"
+)
+
+# These columns are required to estimate precipitation type
+# and merge the core weather variables.
 require_columns(
     weather,
     [
@@ -146,42 +165,35 @@ require_columns(
         "min_temperature_c",
         "max_temperature_c",
         "precipitation_mm",
-        "snow_depth_cm",
-        "estimated_snowfall_mm_we",
-        "estimated_rainfall_mm"
+        "snow_depth_cm"
     ],
     "Weather dataset"
 )
 
-weather["date"] = pd.to_datetime(
-    weather["date"]
-).dt.normalize()
+print(f"Weather observations: {len(weather):,}")
 
-# Weather data must contain one observation per date.
-if weather["date"].duplicated().any():
+print(
+    "Weather date range:",
+    weather["date"].min().date(),
+    "to",
+    weather["date"].max().date()
+)
 
-    duplicates = weather[
-        weather["date"].duplicated(keep=False)
-    ]
 
-    raise ValueError(
-        "Duplicate daily weather dates found:\n"
-        + duplicates.to_string(index=False)
-    )
+# ============================================================
+# CONVERT WEATHER MEASUREMENTS TO NUMERIC
+# ============================================================
 
-# Convert weather variables to numeric.
-weather_columns = [
+numeric_weather_columns = [
     "mean_temperature_c",
     "min_temperature_c",
     "max_temperature_c",
     "precipitation_mm",
     "snow_depth_cm",
-    "estimated_snowfall_mm_we",
-    "estimated_rainfall_mm",
     "temperature_range_c"
 ]
 
-for column in weather_columns:
+for column in numeric_weather_columns:
 
     if column in weather.columns:
 
@@ -190,111 +202,275 @@ for column in weather_columns:
             errors="coerce"
         )
 
-print("Weather observations:", len(weather))
+
+# ============================================================
+# ESTIMATE SNOWFALL AND RAINFALL
+# ============================================================
+
+# Research assumption:
+#
+# Mean daily temperature <= 0°C:
+#     All measured precipitation is classified as snowfall.
+#
+# Mean daily temperature > 0°C:
+#     All measured precipitation is classified as rainfall.
+#
+# Snowfall is expressed in millimetres water equivalent (mm WE).
+#
+# These are estimates, not directly measured precipitation
+# phases. The classification does not distinguish mixed
+# precipitation, freezing rain or snowfall above 0°C.
+
+print("\nEstimating snowfall and rainfall...")
+
+valid_weather = (
+    weather["mean_temperature_c"].notna()
+    & weather["precipitation_mm"].notna()
+)
+
+# Initialise as missing. Missing temperature or precipitation
+# must not be interpreted as zero precipitation.
+
+weather["estimated_snowfall_mm_we"] = float("nan")
+weather["estimated_rainfall_mm"] = float("nan")
+
+# Mean temperature at or below 0°C: estimate snowfall.
+
+snow_conditions = (
+    valid_weather
+    & (weather["mean_temperature_c"] <= 0)
+)
+
+weather.loc[
+    snow_conditions,
+    "estimated_snowfall_mm_we"
+] = weather.loc[
+    snow_conditions,
+    "precipitation_mm"
+]
+
+weather.loc[
+    snow_conditions,
+    "estimated_rainfall_mm"
+] = 0.0
+
+# Mean temperature above 0°C: estimate rainfall.
+
+rain_conditions = (
+    valid_weather
+    & (weather["mean_temperature_c"] > 0)
+)
+
+weather.loc[
+    rain_conditions,
+    "estimated_rainfall_mm"
+] = weather.loc[
+    rain_conditions,
+    "precipitation_mm"
+]
+
+weather.loc[
+    rain_conditions,
+    "estimated_snowfall_mm_we"
+] = 0.0
+
 print(
-    "Weather date range:",
-    weather["date"].min(),
-    "to",
-    weather["date"].max()
+    "Estimated snowfall observations:",
+    weather["estimated_snowfall_mm_we"].notna().sum()
+)
+
+print(
+    "Estimated rainfall observations:",
+    weather["estimated_rainfall_mm"].notna().sum()
 )
 
 
 # ============================================================
-# 5. SELECT WEATHER VARIABLES
+# CHECK WEATHER DATA UNIQUENESS
 # ============================================================
 
-weather_columns_to_merge = [
-    "date",
-    "station",
-    "observation_time_local",
-    "mean_temperature_c",
-    "min_temperature_c",
-    "max_temperature_c",
-    "temperature_range_c",
-    "precipitation_mm",
-    "snow_depth_cm",
-    "estimated_snowfall_mm_we",
-    "estimated_rainfall_mm",
-    "no_precipitation",
-    "precipitation_trace",
-    "no_snow",
-    "snow_nearby_but_not_at_station"
+# The weather dataset should contain one observation per date.
+# This is necessary for a many-to-one merge with cycling data.
+
+duplicate_weather_dates = weather[
+    weather["date"].duplicated(keep=False)
 ]
 
-weather_columns_to_merge = [
+if not duplicate_weather_dates.empty:
+
+    duplicate_examples = (
+        duplicate_weather_dates["date"]
+        .dt.strftime("%Y-%m-%d")
+        .unique()[:10]
+    )
+
+    raise ValueError(
+        "Weather dataset contains multiple observations "
+        "for the same date. The merge cannot safely continue.\n"
+        f"Example duplicate dates: {duplicate_examples.tolist()}"
+    )
+
+print("Weather date uniqueness check passed.")
+
+
+# ============================================================
+# PREPARE WEATHER COLUMNS FOR MERGING
+# ============================================================
+
+# Retain all available weather variables, including station
+# information and FMI indicator columns, if present.
+
+weather_columns = [
     column
-    for column in weather_columns_to_merge
-    if column in weather.columns
+    for column in weather.columns
+    if column != "date"
 ]
 
-weather = weather[
-    weather_columns_to_merge
+weather_for_merge = weather[
+    ["date"] + weather_columns
 ].copy()
 
-
-# ============================================================
-# 6. MERGE WEATHER WITH CYCLING DATA
-# ============================================================
-
-print("\nMerging weather and cycling data...")
-
-merged = cycling.merge(
-    weather,
-    on="date",
-    how="left",
-    validate="many_to_one",
-    indicator=True
+# Avoid silently creating duplicate columns or suffixes.
+overlapping_columns = (
+    set(cycling.columns)
+    & set(weather_columns)
 )
 
-merged["weather_data_available"] = (
-    merged["_merge"] == "both"
-)
+if overlapping_columns:
 
-merged = merged.drop(columns="_merge")
-
-
-# ============================================================
-# 7. CHECK WEATHER COVERAGE
-# ============================================================
-
-print("\nChecking weather coverage...")
-
-merged["weather_data_available"] = (
-    merged["weather_data_available"].astype(bool)
-)
-
-weather_missing = merged[
-    ~merged["weather_data_available"]
-]
-
-print(
-    "Observations with weather:",
-    merged["weather_data_available"].sum()
-)
-
-print(
-    "Observations without weather:",
-    len(weather_missing)
-)
-
-if not weather_missing.empty:
-
-    print("\nDates without weather:")
-    print(
-        weather_missing["date"]
-        .drop_duplicates()
-        .sort_values()
-        .to_list()[:30]
+    raise ValueError(
+        "Cycling and weather datasets contain overlapping "
+        "column names other than 'date': "
+        f"{sorted(overlapping_columns)}\n"
+        "Rename the conflicting columns before merging."
     )
 
 
 # ============================================================
-# 8. CHECK INDIVIDUAL WEATHER VARIABLES
+# MERGE CYCLING AND WEATHER DATA
 # ============================================================
 
-print("\nMissing weather variables:")
+print("\nMerging cycling and weather data by date...")
 
-weather_check_columns = [
+merged = cycling.merge(
+    weather_for_merge,
+    on="date",
+    how="left",
+    validate="many_to_one",
+    indicator="_weather_merge_status"
+)
+
+# Identify dates for which a weather observation was found.
+
+merged["weather_data_available"] = (
+    merged["_weather_merge_status"] == "both"
+)
+
+merged = merged.drop(
+    columns=["_weather_merge_status"]
+)
+
+# Core weather completeness requires all three of the
+# following variables to be present:
+# mean temperature, precipitation and snow depth.
+
+core_weather_columns = [
+    "mean_temperature_c",
+    "precipitation_mm",
+    "snow_depth_cm"
+]
+
+merged["core_weather_complete"] = (
+    merged[core_weather_columns]
+    .notna()
+    .all(axis=1)
+)
+
+
+# ============================================================
+# VALIDATE MERGE
+# ============================================================
+
+print("\nValidating merged dataset...")
+
+if len(merged) != original_cycling_rows:
+
+    raise RuntimeError(
+        "The merge changed the number of cycling observations. "
+        f"Before: {original_cycling_rows:,}; "
+        f"after: {len(merged):,}."
+    )
+
+if merged.duplicated(
+    subset=["date", "counter"]
+).any():
+
+    raise RuntimeError(
+        "Duplicate date-counter combinations were found "
+        "after merging."
+    )
+
+print("Merge validation passed.")
+print(f"Final observations: {len(merged):,}")
+print(f"Final columns: {len(merged.columns):,}")
+print(f"Unique counters: {merged['counter'].nunique():,}")
+
+
+# ============================================================
+# REPORT WEATHER COVERAGE
+# ============================================================
+
+print("\nWeather data coverage:")
+
+weather_available = merged["weather_data_available"].sum()
+
+core_weather_complete = merged["core_weather_complete"].sum()
+
+print(
+    f"Rows with a matching weather date: "
+    f"{weather_available:,} "
+    f"({weather_available / len(merged) * 100:.1f}%)"
+)
+
+print(
+    f"Rows with complete core weather data: "
+    f"{core_weather_complete:,} "
+    f"({core_weather_complete / len(merged) * 100:.1f}%)"
+)
+
+print(
+    f"Rows without matching weather data: "
+    f"{(~merged['weather_data_available']).sum():,}"
+)
+
+print("\nWeather coverage by year:")
+
+coverage_by_year = (
+    merged
+    .groupby(merged["date"].dt.year)
+    .agg(
+        cycling_rows=("date", "size"),
+        weather_available=("weather_data_available", "sum"),
+        core_weather_complete=("core_weather_complete", "sum")
+    )
+)
+
+coverage_by_year["weather_coverage_pct"] = (
+    coverage_by_year["weather_available"]
+    / coverage_by_year["cycling_rows"]
+    * 100
+)
+
+print(
+    coverage_by_year.round(1).to_string()
+)
+
+
+# ============================================================
+# REPORT MISSING WEATHER VALUES
+# ============================================================
+
+weather_columns_to_check = [
     "mean_temperature_c",
     "min_temperature_c",
     "max_temperature_c",
@@ -304,144 +480,44 @@ weather_check_columns = [
     "estimated_rainfall_mm"
 ]
 
-available_check_columns = [
-    column
-    for column in weather_check_columns
-    if column in merged.columns
-]
+print("\nMissing weather values:")
 
-print(
-    merged[available_check_columns]
-    .isna()
-    .sum()
+for column in weather_columns_to_check:
+
+    if column in merged.columns:
+
+        missing_count = merged[column].isna().sum()
+
+        missing_percentage = (
+            missing_count / len(merged) * 100
+        )
+
+        print(
+            f"{column}: "
+            f"{missing_count:,} "
+            f"({missing_percentage:.1f}%)"
+        )
+
+
+# ============================================================
+# SAVE FINAL DATASET
+# ============================================================
+
+PROCESSED_DIR.mkdir(
+    parents=True,
+    exist_ok=True
 )
-
-
-# ============================================================
-# 9. DEFINE ANALYSIS AVAILABILITY FLAGS
-# ============================================================
-
-# A complete weather record requires the main weather
-# variables to be present. Individual variables remain
-# separately available for more flexible analysis.
-
-core_weather_variables = [
-    "mean_temperature_c",
-    "precipitation_mm",
-    "snow_depth_cm"
-]
-
-merged["core_weather_complete"] = (
-    merged[core_weather_variables]
-    .notna()
-    .all(axis=1)
-)
-
-
-# ============================================================
-# 10. VALIDATE FINAL DATASET
-# ============================================================
-
-if len(merged) != len(cycling):
-    raise ValueError(
-        "Cycling row count changed during weather merge."
-    )
-
-if merged.duplicated(["date", "counter"]).any():
-    raise ValueError(
-        "Duplicate date/counter records found after merging."
-    )
-
-# We expect the first three months of 2014 to be missing
-# weather because the uploaded weather dataset starts
-# on 1 December 2014.
-
-print("\nWeather availability by year:")
-
-coverage = (
-    merged.groupby("year")
-    .agg(
-        observations=("counter", "size"),
-        weather_available=("weather_data_available", "sum"),
-        weather_complete=("core_weather_complete", "sum")
-    )
-)
-
-coverage["weather_coverage_pct"] = (
-    coverage["weather_available"]
-    / coverage["observations"]
-    * 100
-)
-
-print(coverage.round(2).to_string())
-
-
-# ============================================================
-# 11. SAVE FINAL INTEGRATED DATASET
-# ============================================================
-
-merged = merged.sort_values(
-    ["date", "counter"]
-).reset_index(drop=True)
 
 merged.to_csv(
     OUTPUT_FILE,
     index=False,
-    encoding="utf-8"
+    encoding="utf-8-sig"
 )
 
+print("\nFinal dataset successfully saved.")
 
-# ============================================================
-# 12. FINAL DATA QUALITY REPORT
-# ============================================================
+print(f"Output file: {OUTPUT_FILE}")
+print(f"Rows: {len(merged):,}")
+print(f"Columns: {len(merged.columns):,}")
 
-print("\n========== FINAL WINTER CYCLING DATA REPORT ==========")
-
-print("\nFinal dataset dimensions:")
-print(merged.shape)
-
-print("\nCycling counters:")
-print(merged["counter"].nunique())
-
-print("\nDate range:")
-print(
-    merged["date"].min(),
-    "to",
-    merged["date"].max()
-)
-
-print("\nWeather data available:")
-print(merged["weather_data_available"].sum())
-
-print("\nComplete core weather observations:")
-print(merged["core_weather_complete"].sum())
-
-print("\nMissing temperature:")
-print(merged["mean_temperature_c"].isna().sum())
-
-print("\nMissing precipitation:")
-print(merged["precipitation_mm"].isna().sum())
-
-print("\nMissing snow depth:")
-print(merged["snow_depth_cm"].isna().sum())
-
-print("\nMissing cyclist counts:")
-print(merged["cyclist_count"].isna().sum())
-
-print("\nMissing income:")
-print(merged["local_mean_income_eur"].isna().sum())
-
-print("\nMissing population:")
-print(merged["local_population"].isna().sum())
-
-print("\nMissing car ownership:")
-print(
-    merged[
-        "local_car_owning_household_share_pct"
-    ].isna().sum()
-)
-
-print("\nSaved final dataset:")
-print(OUTPUT_FILE)
-
-print("\n======================================================")
+print("\nProcessing completed successfully.")

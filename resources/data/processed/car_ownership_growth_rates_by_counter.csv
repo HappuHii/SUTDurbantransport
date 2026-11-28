@@ -1,0 +1,85 @@
+﻿counter,variable,first_observed_year,last_observed_year,average_annual_growth_rate_pct,average_annual_absolute_change,method
+Auroransilta,local_total_households,2015,2022,1.886033946088661,,CAGR
+Auroransilta,local_households_with_any_car,2015,2022,1.1602086030762182,,CAGR
+Auroransilta,local_one_car_households_estimated,2015,2022,1.1460080760602231,,CAGR
+Auroransilta,local_two_plus_car_households_estimated,2015,2022,1.2312858873525512,,CAGR
+Baana,local_total_households,2015,2022,1.340497658345452,,CAGR
+Baana,local_households_with_any_car,2015,2022,0.7377300015065646,,CAGR
+Baana,local_one_car_households_estimated,2015,2022,0.7066209618436181,,CAGR
+Baana,local_two_plus_car_households_estimated,2015,2022,0.8741643644715413,,CAGR
+Etelaesplanadi,local_total_households,2015,2022,2.259714026432458,,CAGR
+Etelaesplanadi,local_households_with_any_car,2015,2022,1.7074644946727835,,CAGR
+Etelaesplanadi,local_one_car_households_estimated,2015,2022,1.737748914552384,,CAGR
+Etelaesplanadi,local_two_plus_car_households_estimated,2015,2022,1.5876746233117744,,CAGR
+Hesperian puisto/Ooppera,local_total_households,2015,2022,1.886033946088661,,CAGR
+Hesperian puisto/Ooppera,local_households_with_any_car,2015,2022,1.1602086030762182,,CAGR
+Hesperian puisto/Ooppera,local_one_car_households_estimated,2015,2022,1.1460080760602231,,CAGR
+Hesperian puisto/Ooppera,local_two_plus_car_households_estimated,2015,2022,1.2312858873525512,,CAGR
+Huopalahti (asema),local_total_households,2015,2022,1.3306631103410238,,CAGR
+Huopalahti (asema),local_households_with_any_car,2015,2022,1.0708793162653718,,CAGR
+Huopalahti (asema),local_one_car_households_estimated,2015,2022,1.0177258595821748,,CAGR
+Huopalahti (asema),local_two_plus_car_households_estimated,2015,2022,1.2913427566016322,,CAGR
+Kaisaniemi/Elaintarhanlahti,local_total_households,2015,2022,2.2520578961867654,,CAGR
+Kaisaniemi/Elaintarhanlahti,local_households_with_any_car,2015,2022,1.6941540058852844,,CAGR
+Kaisaniemi/Elaintarhanlahti,local_one_car_households_estimated,2015,2022,1.6979453754475848,,CAGR
+Kaisaniemi/Elaintarhanlahti,local_two_plus_car_households_estimated,2015,2022,1.678487890676772,,CAGR
+Kaivokatu,local_total_households,2015,2022,2.2520578961867654,,CAGR
+Kaivokatu,local_households_with_any_car,2015,2022,1.6941540058852844,,CAGR
+Kaivokatu,local_one_car_households_estimated,2015,2022,1.6979453754475848,,CAGR
+Kaivokatu,local_two_plus_car_households_estimated,2015,2022,1.678487890676772,,CAGR
+Kapyla - Pohjoisbaana,local_total_households,2015,2022,1.2602820204077547,,CAGR
+Kapyla - Pohjoisbaana,local_households_with_any_car,2015,2022,0.66681397633368,,CAGR
+Kapyla - Pohjoisbaana,local_one_car_households_estimated,2015,2022,0.7043646112932622,,CAGR
+Kapyla - Pohjoisbaana,local_two_plus_car_households_estimated,2015,2022,0.48948982817689224,,CAGR
+Kulosaaren silta et.,local_total_households,2015,2022,2.3772267264542846,,CAGR
+Kulosaaren silta et.,local_households_with_any_car,2015,2022,1.9081716640890534,,CAGR
+Kulosaaren silta et.,local_one_car_households_estimated,2015,2022,1.9501470013863598,,CAGR
+Kulosaaren silta et.,local_two_plus_car_households_estimated,2015,2022,1.7401718632214846,,CAGR
+Kulosaaren silta po.,local_total_households,2015,2022,2.3772267264542846,,CAGR
+Kulosaaren silta po.,local_households_with_any_car,2015,2022,1.9081716640890534,,CAGR
+Kulosaaren silta po.,local_one_car_households_estimated,2015,2022,1.9501470013863598,,CAGR
+Kulosaaren silta po.,local_two_plus_car_households_estimated,2015,2022,1.7401718632214846,,CAGR
+Kuusisaarentie,local_total_households,2015,2022,0.7807996778522508,,CAGR
+Kuusisaarentie,local_households_with_any_car,2015,2022,0.5630485946865438,,CAGR
+Kuusisaarentie,local_one_car_households_estimated,2015,2022,0.46185873751865003,,CAGR
+Kuusisaarentie,local_two_plus_car_households_estimated,2015,2022,1.0102180215134426,,CAGR
+Lauttasaaren silta etelapuoli,local_total_households,2015,2022,1.8106696150785861,,CAGR
+Lauttasaaren silta etelapuoli,local_households_with_any_car,2015,2022,1.3476356611936913,,CAGR
+Lauttasaaren silta etelapuoli,local_one_car_households_estimated,2015,2022,1.3523239442722046,,CAGR
+Lauttasaaren silta etelapuoli,local_two_plus_car_households_estimated,2015,2022,1.328620214612064,,CAGR
+Lauttasaaren silta pohjoispuoli,local_total_households,2015,2022,1.340497658345452,,CAGR
+Lauttasaaren silta pohjoispuoli,local_households_with_any_car,2015,2022,0.7377300015065646,,CAGR
+Lauttasaaren silta pohjoispuoli,local_one_car_households_estimated,2015,2022,0.7066209618436181,,CAGR
+Lauttasaaren silta pohjoispuoli,local_two_plus_car_households_estimated,2015,2022,0.8741643644715413,,CAGR
+Merikannontie,local_total_households,2015,2022,1.886033946088661,,CAGR
+Merikannontie,local_households_with_any_car,2015,2022,1.1602086030762182,,CAGR
+Merikannontie,local_one_car_households_estimated,2015,2022,1.1460080760602231,,CAGR
+Merikannontie,local_two_plus_car_households_estimated,2015,2022,1.2312858873525512,,CAGR
+Munkkiniemen silta etelapuoli,local_total_households,2015,2022,0.7807996778522508,,CAGR
+Munkkiniemen silta etelapuoli,local_households_with_any_car,2015,2022,0.5630485946865438,,CAGR
+Munkkiniemen silta etelapuoli,local_one_car_households_estimated,2015,2022,0.46185873751865003,,CAGR
+Munkkiniemen silta etelapuoli,local_two_plus_car_households_estimated,2015,2022,1.0102180215134426,,CAGR
+Munkkiniemi silta pohjoispuoli,local_total_households,2015,2022,0.7807996778522508,,CAGR
+Munkkiniemi silta pohjoispuoli,local_households_with_any_car,2015,2022,0.5630485946865438,,CAGR
+Munkkiniemi silta pohjoispuoli,local_one_car_households_estimated,2015,2022,0.46185873751865003,,CAGR
+Munkkiniemi silta pohjoispuoli,local_two_plus_car_households_estimated,2015,2022,1.0102180215134426,,CAGR
+Pitkasilta itapuoli,local_total_households,2015,2022,1.3136319236397132,,CAGR
+Pitkasilta itapuoli,local_households_with_any_car,2015,2022,0.7461745425134891,,CAGR
+Pitkasilta itapuoli,local_one_car_households_estimated,2015,2022,0.7493842012557872,,CAGR
+Pitkasilta itapuoli,local_two_plus_car_households_estimated,2015,2022,0.7311023612528,,CAGR
+Pitkasilta lansipuoli,local_total_households,2015,2022,2.2520578961867654,,CAGR
+Pitkasilta lansipuoli,local_households_with_any_car,2015,2022,1.6941540058852844,,CAGR
+Pitkasilta lansipuoli,local_one_car_households_estimated,2015,2022,1.6979453754475848,,CAGR
+Pitkasilta lansipuoli,local_two_plus_car_households_estimated,2015,2022,1.678487890676772,,CAGR
+Ratapihantie,local_total_households,2015,2022,0.860952033575324,,CAGR
+Ratapihantie,local_households_with_any_car,2015,2022,0.34606326451656066,,CAGR
+Ratapihantie,local_one_car_households_estimated,2015,2022,0.33604026774747275,,CAGR
+Ratapihantie,local_two_plus_car_households_estimated,2015,2022,0.3978540410184417,,CAGR
+Viikin Baana,local_total_households,2015,2022,0.8914901710062706,,CAGR
+Viikin Baana,local_households_with_any_car,2015,2022,0.44523596525449793,,CAGR
+Viikin Baana,local_one_car_households_estimated,2015,2022,0.3585450214845798,,CAGR
+Viikin Baana,local_two_plus_car_households_estimated,2015,2022,0.7705653136791835,,CAGR
+Viikintie,local_total_households,2015,2022,0.8914901710062706,,CAGR
+Viikintie,local_households_with_any_car,2015,2022,0.44523596525449793,,CAGR
+Viikintie,local_one_car_households_estimated,2015,2022,0.3585450214845798,,CAGR
+Viikintie,local_two_plus_car_households_estimated,2015,2022,0.7705653136791835,,CAGR

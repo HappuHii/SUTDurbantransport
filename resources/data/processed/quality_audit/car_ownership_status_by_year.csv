@@ -1,0 +1,14 @@
+﻿year,car_ownership_value_source,counter_years
+2014,backcast,21
+2015,observed,21
+2016,interpolated,21
+2017,observed,21
+2018,interpolated,21
+2019,interpolated,21
+2020,observed,21
+2021,interpolated,21
+2022,observed,21
+2023,extrapolated,21
+2024,extrapolated,21
+2025,unavailable,21
+2026,unavailable,21

@@ -1,0 +1,547 @@
+﻿counter,column,rows,missing_rows,missing_pct
+Auroransilta,cyclist_count,1545,459,29.708737864077673
+Auroransilta,is_complete,1545,0,0.0
+Auroransilta,weather_data_available,1545,0,0.0
+Auroransilta,core_weather_complete,1545,0,0.0
+Auroransilta,mean_temperature_c,1545,90,5.825242718446602
+Auroransilta,min_temperature_c,1545,90,5.825242718446602
+Auroransilta,max_temperature_c,1545,90,5.825242718446602
+Auroransilta,precipitation_mm,1545,90,5.825242718446602
+Auroransilta,snow_depth_cm,1545,90,5.825242718446602
+Auroransilta,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Auroransilta,estimated_rainfall_mm,1545,90,5.825242718446602
+Auroransilta,own_median_income_eur,1545,211,13.656957928802587
+Auroransilta,adjacent_mean_income_eur,1545,211,13.656957928802587
+Auroransilta,adjacent_median_income_eur,1545,211,13.656957928802587
+Auroransilta,local_mean_income_eur,1545,211,13.656957928802587
+Auroransilta,local_median_income_eur,1545,211,13.656957928802587
+Auroransilta,own_population,1545,211,13.656957928802587
+Auroransilta,adjacent_population,1545,211,13.656957928802587
+Auroransilta,local_population,1545,211,13.656957928802587
+Auroransilta,local_total_households,1545,211,13.656957928802587
+Auroransilta,local_households_with_any_car,1545,211,13.656957928802587
+Auroransilta,local_households_without_car,1545,211,13.656957928802587
+Auroransilta,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Auroransilta,local_car_free_household_share_pct,1545,211,13.656957928802587
+Auroransilta,local_one_car_household_share_pct,1545,211,13.656957928802587
+Auroransilta,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Baana,cyclist_count,1545,142,9.190938511326861
+Baana,is_complete,1545,0,0.0
+Baana,weather_data_available,1545,0,0.0
+Baana,core_weather_complete,1545,0,0.0
+Baana,mean_temperature_c,1545,90,5.825242718446602
+Baana,min_temperature_c,1545,90,5.825242718446602
+Baana,max_temperature_c,1545,90,5.825242718446602
+Baana,precipitation_mm,1545,90,5.825242718446602
+Baana,snow_depth_cm,1545,90,5.825242718446602
+Baana,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Baana,estimated_rainfall_mm,1545,90,5.825242718446602
+Baana,own_median_income_eur,1545,211,13.656957928802587
+Baana,adjacent_mean_income_eur,1545,211,13.656957928802587
+Baana,adjacent_median_income_eur,1545,211,13.656957928802587
+Baana,local_mean_income_eur,1545,211,13.656957928802587
+Baana,local_median_income_eur,1545,211,13.656957928802587
+Baana,own_population,1545,211,13.656957928802587
+Baana,adjacent_population,1545,211,13.656957928802587
+Baana,local_population,1545,211,13.656957928802587
+Baana,local_total_households,1545,211,13.656957928802587
+Baana,local_households_with_any_car,1545,211,13.656957928802587
+Baana,local_households_without_car,1545,211,13.656957928802587
+Baana,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Baana,local_car_free_household_share_pct,1545,211,13.656957928802587
+Baana,local_one_car_household_share_pct,1545,211,13.656957928802587
+Baana,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Etelaesplanadi,cyclist_count,1545,29,1.8770226537216828
+Etelaesplanadi,is_complete,1545,0,0.0
+Etelaesplanadi,weather_data_available,1545,0,0.0
+Etelaesplanadi,core_weather_complete,1545,0,0.0
+Etelaesplanadi,mean_temperature_c,1545,90,5.825242718446602
+Etelaesplanadi,min_temperature_c,1545,90,5.825242718446602
+Etelaesplanadi,max_temperature_c,1545,90,5.825242718446602
+Etelaesplanadi,precipitation_mm,1545,90,5.825242718446602
+Etelaesplanadi,snow_depth_cm,1545,90,5.825242718446602
+Etelaesplanadi,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Etelaesplanadi,estimated_rainfall_mm,1545,90,5.825242718446602
+Etelaesplanadi,own_median_income_eur,1545,211,13.656957928802587
+Etelaesplanadi,adjacent_mean_income_eur,1545,211,13.656957928802587
+Etelaesplanadi,adjacent_median_income_eur,1545,211,13.656957928802587
+Etelaesplanadi,local_mean_income_eur,1545,211,13.656957928802587
+Etelaesplanadi,local_median_income_eur,1545,211,13.656957928802587
+Etelaesplanadi,own_population,1545,211,13.656957928802587
+Etelaesplanadi,adjacent_population,1545,211,13.656957928802587
+Etelaesplanadi,local_population,1545,211,13.656957928802587
+Etelaesplanadi,local_total_households,1545,211,13.656957928802587
+Etelaesplanadi,local_households_with_any_car,1545,211,13.656957928802587
+Etelaesplanadi,local_households_without_car,1545,211,13.656957928802587
+Etelaesplanadi,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Etelaesplanadi,local_car_free_household_share_pct,1545,211,13.656957928802587
+Etelaesplanadi,local_one_car_household_share_pct,1545,211,13.656957928802587
+Etelaesplanadi,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,cyclist_count,1545,6,0.3883495145631068
+Hesperian puisto/Ooppera,is_complete,1545,0,0.0
+Hesperian puisto/Ooppera,weather_data_available,1545,0,0.0
+Hesperian puisto/Ooppera,core_weather_complete,1545,0,0.0
+Hesperian puisto/Ooppera,mean_temperature_c,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,min_temperature_c,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,max_temperature_c,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,precipitation_mm,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,snow_depth_cm,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,estimated_rainfall_mm,1545,90,5.825242718446602
+Hesperian puisto/Ooppera,own_median_income_eur,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,adjacent_mean_income_eur,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,adjacent_median_income_eur,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_mean_income_eur,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_median_income_eur,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,own_population,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,adjacent_population,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_population,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_total_households,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_households_with_any_car,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_households_without_car,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_car_free_household_share_pct,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_one_car_household_share_pct,1545,211,13.656957928802587
+Hesperian puisto/Ooppera,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Huopalahti (asema),cyclist_count,1545,215,13.915857605177994
+Huopalahti (asema),is_complete,1545,0,0.0
+Huopalahti (asema),weather_data_available,1545,0,0.0
+Huopalahti (asema),core_weather_complete,1545,0,0.0
+Huopalahti (asema),mean_temperature_c,1545,90,5.825242718446602
+Huopalahti (asema),min_temperature_c,1545,90,5.825242718446602
+Huopalahti (asema),max_temperature_c,1545,90,5.825242718446602
+Huopalahti (asema),precipitation_mm,1545,90,5.825242718446602
+Huopalahti (asema),snow_depth_cm,1545,90,5.825242718446602
+Huopalahti (asema),estimated_snowfall_mm_we,1545,90,5.825242718446602
+Huopalahti (asema),estimated_rainfall_mm,1545,90,5.825242718446602
+Huopalahti (asema),own_median_income_eur,1545,211,13.656957928802587
+Huopalahti (asema),adjacent_mean_income_eur,1545,211,13.656957928802587
+Huopalahti (asema),adjacent_median_income_eur,1545,211,13.656957928802587
+Huopalahti (asema),local_mean_income_eur,1545,211,13.656957928802587
+Huopalahti (asema),local_median_income_eur,1545,211,13.656957928802587
+Huopalahti (asema),own_population,1545,211,13.656957928802587
+Huopalahti (asema),adjacent_population,1545,211,13.656957928802587
+Huopalahti (asema),local_population,1545,211,13.656957928802587
+Huopalahti (asema),local_total_households,1545,211,13.656957928802587
+Huopalahti (asema),local_households_with_any_car,1545,211,13.656957928802587
+Huopalahti (asema),local_households_without_car,1545,211,13.656957928802587
+Huopalahti (asema),local_car_owning_household_share_pct,1545,211,13.656957928802587
+Huopalahti (asema),local_car_free_household_share_pct,1545,211,13.656957928802587
+Huopalahti (asema),local_one_car_household_share_pct,1545,211,13.656957928802587
+Huopalahti (asema),local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,cyclist_count,1545,108,6.990291262135923
+Kaisaniemi/Elaintarhanlahti,is_complete,1545,0,0.0
+Kaisaniemi/Elaintarhanlahti,weather_data_available,1545,0,0.0
+Kaisaniemi/Elaintarhanlahti,core_weather_complete,1545,0,0.0
+Kaisaniemi/Elaintarhanlahti,mean_temperature_c,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,min_temperature_c,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,max_temperature_c,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,precipitation_mm,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,snow_depth_cm,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,estimated_rainfall_mm,1545,90,5.825242718446602
+Kaisaniemi/Elaintarhanlahti,own_median_income_eur,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,adjacent_median_income_eur,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_mean_income_eur,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_median_income_eur,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,own_population,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,adjacent_population,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_population,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_total_households,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_households_with_any_car,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_households_without_car,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kaisaniemi/Elaintarhanlahti,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kaivokatu,cyclist_count,1545,512,33.13915857605178
+Kaivokatu,is_complete,1545,0,0.0
+Kaivokatu,weather_data_available,1545,0,0.0
+Kaivokatu,core_weather_complete,1545,0,0.0
+Kaivokatu,mean_temperature_c,1545,90,5.825242718446602
+Kaivokatu,min_temperature_c,1545,90,5.825242718446602
+Kaivokatu,max_temperature_c,1545,90,5.825242718446602
+Kaivokatu,precipitation_mm,1545,90,5.825242718446602
+Kaivokatu,snow_depth_cm,1545,90,5.825242718446602
+Kaivokatu,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kaivokatu,estimated_rainfall_mm,1545,90,5.825242718446602
+Kaivokatu,own_median_income_eur,1545,211,13.656957928802587
+Kaivokatu,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kaivokatu,adjacent_median_income_eur,1545,211,13.656957928802587
+Kaivokatu,local_mean_income_eur,1545,211,13.656957928802587
+Kaivokatu,local_median_income_eur,1545,211,13.656957928802587
+Kaivokatu,own_population,1545,211,13.656957928802587
+Kaivokatu,adjacent_population,1545,211,13.656957928802587
+Kaivokatu,local_population,1545,211,13.656957928802587
+Kaivokatu,local_total_households,1545,211,13.656957928802587
+Kaivokatu,local_households_with_any_car,1545,211,13.656957928802587
+Kaivokatu,local_households_without_car,1545,211,13.656957928802587
+Kaivokatu,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kaivokatu,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kaivokatu,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kaivokatu,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,cyclist_count,1545,560,36.24595469255664
+Kapyla - Pohjoisbaana,is_complete,1545,0,0.0
+Kapyla - Pohjoisbaana,weather_data_available,1545,0,0.0
+Kapyla - Pohjoisbaana,core_weather_complete,1545,0,0.0
+Kapyla - Pohjoisbaana,mean_temperature_c,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,min_temperature_c,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,max_temperature_c,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,precipitation_mm,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,snow_depth_cm,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,estimated_rainfall_mm,1545,90,5.825242718446602
+Kapyla - Pohjoisbaana,own_median_income_eur,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,adjacent_median_income_eur,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_mean_income_eur,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_median_income_eur,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,own_population,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,adjacent_population,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_population,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_total_households,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_households_with_any_car,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_households_without_car,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kapyla - Pohjoisbaana,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta et.,cyclist_count,1545,216,13.980582524271846
+Kulosaaren silta et.,is_complete,1545,0,0.0
+Kulosaaren silta et.,weather_data_available,1545,0,0.0
+Kulosaaren silta et.,core_weather_complete,1545,0,0.0
+Kulosaaren silta et.,mean_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta et.,min_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta et.,max_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta et.,precipitation_mm,1545,90,5.825242718446602
+Kulosaaren silta et.,snow_depth_cm,1545,90,5.825242718446602
+Kulosaaren silta et.,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kulosaaren silta et.,estimated_rainfall_mm,1545,90,5.825242718446602
+Kulosaaren silta et.,own_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta et.,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kulosaaren silta et.,adjacent_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta et.,local_mean_income_eur,1545,211,13.656957928802587
+Kulosaaren silta et.,local_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta et.,own_population,1545,211,13.656957928802587
+Kulosaaren silta et.,adjacent_population,1545,211,13.656957928802587
+Kulosaaren silta et.,local_population,1545,211,13.656957928802587
+Kulosaaren silta et.,local_total_households,1545,211,13.656957928802587
+Kulosaaren silta et.,local_households_with_any_car,1545,211,13.656957928802587
+Kulosaaren silta et.,local_households_without_car,1545,211,13.656957928802587
+Kulosaaren silta et.,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta et.,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta et.,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta et.,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta po.,cyclist_count,1545,286,18.51132686084142
+Kulosaaren silta po.,is_complete,1545,0,0.0
+Kulosaaren silta po.,weather_data_available,1545,0,0.0
+Kulosaaren silta po.,core_weather_complete,1545,0,0.0
+Kulosaaren silta po.,mean_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta po.,min_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta po.,max_temperature_c,1545,90,5.825242718446602
+Kulosaaren silta po.,precipitation_mm,1545,90,5.825242718446602
+Kulosaaren silta po.,snow_depth_cm,1545,90,5.825242718446602
+Kulosaaren silta po.,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kulosaaren silta po.,estimated_rainfall_mm,1545,90,5.825242718446602
+Kulosaaren silta po.,own_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta po.,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kulosaaren silta po.,adjacent_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta po.,local_mean_income_eur,1545,211,13.656957928802587
+Kulosaaren silta po.,local_median_income_eur,1545,211,13.656957928802587
+Kulosaaren silta po.,own_population,1545,211,13.656957928802587
+Kulosaaren silta po.,adjacent_population,1545,211,13.656957928802587
+Kulosaaren silta po.,local_population,1545,211,13.656957928802587
+Kulosaaren silta po.,local_total_households,1545,211,13.656957928802587
+Kulosaaren silta po.,local_households_with_any_car,1545,211,13.656957928802587
+Kulosaaren silta po.,local_households_without_car,1545,211,13.656957928802587
+Kulosaaren silta po.,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta po.,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta po.,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kulosaaren silta po.,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Kuusisaarentie,cyclist_count,1545,215,13.915857605177994
+Kuusisaarentie,is_complete,1545,0,0.0
+Kuusisaarentie,weather_data_available,1545,0,0.0
+Kuusisaarentie,core_weather_complete,1545,0,0.0
+Kuusisaarentie,mean_temperature_c,1545,90,5.825242718446602
+Kuusisaarentie,min_temperature_c,1545,90,5.825242718446602
+Kuusisaarentie,max_temperature_c,1545,90,5.825242718446602
+Kuusisaarentie,precipitation_mm,1545,90,5.825242718446602
+Kuusisaarentie,snow_depth_cm,1545,90,5.825242718446602
+Kuusisaarentie,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Kuusisaarentie,estimated_rainfall_mm,1545,90,5.825242718446602
+Kuusisaarentie,own_median_income_eur,1545,211,13.656957928802587
+Kuusisaarentie,adjacent_mean_income_eur,1545,211,13.656957928802587
+Kuusisaarentie,adjacent_median_income_eur,1545,211,13.656957928802587
+Kuusisaarentie,local_mean_income_eur,1545,211,13.656957928802587
+Kuusisaarentie,local_median_income_eur,1545,211,13.656957928802587
+Kuusisaarentie,own_population,1545,211,13.656957928802587
+Kuusisaarentie,adjacent_population,1545,211,13.656957928802587
+Kuusisaarentie,local_population,1545,211,13.656957928802587
+Kuusisaarentie,local_total_households,1545,211,13.656957928802587
+Kuusisaarentie,local_households_with_any_car,1545,211,13.656957928802587
+Kuusisaarentie,local_households_without_car,1545,211,13.656957928802587
+Kuusisaarentie,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Kuusisaarentie,local_car_free_household_share_pct,1545,211,13.656957928802587
+Kuusisaarentie,local_one_car_household_share_pct,1545,211,13.656957928802587
+Kuusisaarentie,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,cyclist_count,1545,215,13.915857605177994
+Lauttasaaren silta etelapuoli,is_complete,1545,0,0.0
+Lauttasaaren silta etelapuoli,weather_data_available,1545,0,0.0
+Lauttasaaren silta etelapuoli,core_weather_complete,1545,0,0.0
+Lauttasaaren silta etelapuoli,mean_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,min_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,max_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,precipitation_mm,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,snow_depth_cm,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Lauttasaaren silta etelapuoli,own_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_mean_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,own_population,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,adjacent_population,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_population,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_total_households,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_households_with_any_car,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_households_without_car,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta etelapuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,cyclist_count,1545,336,21.74757281553398
+Lauttasaaren silta pohjoispuoli,is_complete,1545,0,0.0
+Lauttasaaren silta pohjoispuoli,weather_data_available,1545,0,0.0
+Lauttasaaren silta pohjoispuoli,core_weather_complete,1545,0,0.0
+Lauttasaaren silta pohjoispuoli,mean_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,min_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,max_temperature_c,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,precipitation_mm,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,snow_depth_cm,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Lauttasaaren silta pohjoispuoli,own_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_mean_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_median_income_eur,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,own_population,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,adjacent_population,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_population,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_total_households,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_households_with_any_car,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_households_without_car,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Lauttasaaren silta pohjoispuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Merikannontie,cyclist_count,1545,95,6.148867313915858
+Merikannontie,is_complete,1545,0,0.0
+Merikannontie,weather_data_available,1545,0,0.0
+Merikannontie,core_weather_complete,1545,0,0.0
+Merikannontie,mean_temperature_c,1545,90,5.825242718446602
+Merikannontie,min_temperature_c,1545,90,5.825242718446602
+Merikannontie,max_temperature_c,1545,90,5.825242718446602
+Merikannontie,precipitation_mm,1545,90,5.825242718446602
+Merikannontie,snow_depth_cm,1545,90,5.825242718446602
+Merikannontie,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Merikannontie,estimated_rainfall_mm,1545,90,5.825242718446602
+Merikannontie,own_median_income_eur,1545,211,13.656957928802587
+Merikannontie,adjacent_mean_income_eur,1545,211,13.656957928802587
+Merikannontie,adjacent_median_income_eur,1545,211,13.656957928802587
+Merikannontie,local_mean_income_eur,1545,211,13.656957928802587
+Merikannontie,local_median_income_eur,1545,211,13.656957928802587
+Merikannontie,own_population,1545,211,13.656957928802587
+Merikannontie,adjacent_population,1545,211,13.656957928802587
+Merikannontie,local_population,1545,211,13.656957928802587
+Merikannontie,local_total_households,1545,211,13.656957928802587
+Merikannontie,local_households_with_any_car,1545,211,13.656957928802587
+Merikannontie,local_households_without_car,1545,211,13.656957928802587
+Merikannontie,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Merikannontie,local_car_free_household_share_pct,1545,211,13.656957928802587
+Merikannontie,local_one_car_household_share_pct,1545,211,13.656957928802587
+Merikannontie,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,cyclist_count,1545,6,0.3883495145631068
+Munkkiniemen silta etelapuoli,is_complete,1545,0,0.0
+Munkkiniemen silta etelapuoli,weather_data_available,1545,0,0.0
+Munkkiniemen silta etelapuoli,core_weather_complete,1545,0,0.0
+Munkkiniemen silta etelapuoli,mean_temperature_c,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,min_temperature_c,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,max_temperature_c,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,precipitation_mm,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,snow_depth_cm,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Munkkiniemen silta etelapuoli,own_median_income_eur,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_mean_income_eur,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_median_income_eur,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,own_population,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,adjacent_population,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_population,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_total_households,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_households_with_any_car,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_households_without_car,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Munkkiniemen silta etelapuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,cyclist_count,1545,6,0.3883495145631068
+Munkkiniemi silta pohjoispuoli,is_complete,1545,0,0.0
+Munkkiniemi silta pohjoispuoli,weather_data_available,1545,0,0.0
+Munkkiniemi silta pohjoispuoli,core_weather_complete,1545,0,0.0
+Munkkiniemi silta pohjoispuoli,mean_temperature_c,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,min_temperature_c,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,max_temperature_c,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,precipitation_mm,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,snow_depth_cm,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Munkkiniemi silta pohjoispuoli,own_median_income_eur,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_mean_income_eur,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_median_income_eur,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,own_population,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,adjacent_population,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_population,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_total_households,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_households_with_any_car,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_households_without_car,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Munkkiniemi silta pohjoispuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Pitkasilta itapuoli,cyclist_count,1545,458,29.644012944983817
+Pitkasilta itapuoli,is_complete,1545,0,0.0
+Pitkasilta itapuoli,weather_data_available,1545,0,0.0
+Pitkasilta itapuoli,core_weather_complete,1545,0,0.0
+Pitkasilta itapuoli,mean_temperature_c,1545,90,5.825242718446602
+Pitkasilta itapuoli,min_temperature_c,1545,90,5.825242718446602
+Pitkasilta itapuoli,max_temperature_c,1545,90,5.825242718446602
+Pitkasilta itapuoli,precipitation_mm,1545,90,5.825242718446602
+Pitkasilta itapuoli,snow_depth_cm,1545,90,5.825242718446602
+Pitkasilta itapuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Pitkasilta itapuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Pitkasilta itapuoli,own_median_income_eur,1545,211,13.656957928802587
+Pitkasilta itapuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Pitkasilta itapuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_mean_income_eur,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_median_income_eur,1545,211,13.656957928802587
+Pitkasilta itapuoli,own_population,1545,211,13.656957928802587
+Pitkasilta itapuoli,adjacent_population,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_population,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_total_households,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_households_with_any_car,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_households_without_car,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Pitkasilta itapuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Pitkasilta lansipuoli,cyclist_count,1545,13,0.8414239482200648
+Pitkasilta lansipuoli,is_complete,1545,0,0.0
+Pitkasilta lansipuoli,weather_data_available,1545,0,0.0
+Pitkasilta lansipuoli,core_weather_complete,1545,0,0.0
+Pitkasilta lansipuoli,mean_temperature_c,1545,90,5.825242718446602
+Pitkasilta lansipuoli,min_temperature_c,1545,90,5.825242718446602
+Pitkasilta lansipuoli,max_temperature_c,1545,90,5.825242718446602
+Pitkasilta lansipuoli,precipitation_mm,1545,90,5.825242718446602
+Pitkasilta lansipuoli,snow_depth_cm,1545,90,5.825242718446602
+Pitkasilta lansipuoli,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Pitkasilta lansipuoli,estimated_rainfall_mm,1545,90,5.825242718446602
+Pitkasilta lansipuoli,own_median_income_eur,1545,211,13.656957928802587
+Pitkasilta lansipuoli,adjacent_mean_income_eur,1545,211,13.656957928802587
+Pitkasilta lansipuoli,adjacent_median_income_eur,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_mean_income_eur,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_median_income_eur,1545,211,13.656957928802587
+Pitkasilta lansipuoli,own_population,1545,211,13.656957928802587
+Pitkasilta lansipuoli,adjacent_population,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_population,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_total_households,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_households_with_any_car,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_households_without_car,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_car_free_household_share_pct,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_one_car_household_share_pct,1545,211,13.656957928802587
+Pitkasilta lansipuoli,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Ratapihantie,cyclist_count,1545,215,13.915857605177994
+Ratapihantie,is_complete,1545,0,0.0
+Ratapihantie,weather_data_available,1545,0,0.0
+Ratapihantie,core_weather_complete,1545,0,0.0
+Ratapihantie,mean_temperature_c,1545,90,5.825242718446602
+Ratapihantie,min_temperature_c,1545,90,5.825242718446602
+Ratapihantie,max_temperature_c,1545,90,5.825242718446602
+Ratapihantie,precipitation_mm,1545,90,5.825242718446602
+Ratapihantie,snow_depth_cm,1545,90,5.825242718446602
+Ratapihantie,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Ratapihantie,estimated_rainfall_mm,1545,90,5.825242718446602
+Ratapihantie,own_median_income_eur,1545,211,13.656957928802587
+Ratapihantie,adjacent_mean_income_eur,1545,211,13.656957928802587
+Ratapihantie,adjacent_median_income_eur,1545,211,13.656957928802587
+Ratapihantie,local_mean_income_eur,1545,211,13.656957928802587
+Ratapihantie,local_median_income_eur,1545,211,13.656957928802587
+Ratapihantie,own_population,1545,211,13.656957928802587
+Ratapihantie,adjacent_population,1545,211,13.656957928802587
+Ratapihantie,local_population,1545,211,13.656957928802587
+Ratapihantie,local_total_households,1545,211,13.656957928802587
+Ratapihantie,local_households_with_any_car,1545,211,13.656957928802587
+Ratapihantie,local_households_without_car,1545,211,13.656957928802587
+Ratapihantie,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Ratapihantie,local_car_free_household_share_pct,1545,211,13.656957928802587
+Ratapihantie,local_one_car_household_share_pct,1545,211,13.656957928802587
+Ratapihantie,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Viikin Baana,cyclist_count,1545,1303,84.33656957928802
+Viikin Baana,is_complete,1545,0,0.0
+Viikin Baana,weather_data_available,1545,0,0.0
+Viikin Baana,core_weather_complete,1545,0,0.0
+Viikin Baana,mean_temperature_c,1545,90,5.825242718446602
+Viikin Baana,min_temperature_c,1545,90,5.825242718446602
+Viikin Baana,max_temperature_c,1545,90,5.825242718446602
+Viikin Baana,precipitation_mm,1545,90,5.825242718446602
+Viikin Baana,snow_depth_cm,1545,90,5.825242718446602
+Viikin Baana,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Viikin Baana,estimated_rainfall_mm,1545,90,5.825242718446602
+Viikin Baana,own_median_income_eur,1545,211,13.656957928802587
+Viikin Baana,adjacent_mean_income_eur,1545,211,13.656957928802587
+Viikin Baana,adjacent_median_income_eur,1545,211,13.656957928802587
+Viikin Baana,local_mean_income_eur,1545,211,13.656957928802587
+Viikin Baana,local_median_income_eur,1545,211,13.656957928802587
+Viikin Baana,own_population,1545,211,13.656957928802587
+Viikin Baana,adjacent_population,1545,211,13.656957928802587
+Viikin Baana,local_population,1545,211,13.656957928802587
+Viikin Baana,local_total_households,1545,211,13.656957928802587
+Viikin Baana,local_households_with_any_car,1545,211,13.656957928802587
+Viikin Baana,local_households_without_car,1545,211,13.656957928802587
+Viikin Baana,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Viikin Baana,local_car_free_household_share_pct,1545,211,13.656957928802587
+Viikin Baana,local_one_car_household_share_pct,1545,211,13.656957928802587
+Viikin Baana,local_two_plus_car_household_share_pct,1545,211,13.656957928802587
+Viikintie,cyclist_count,1545,910,58.89967637540453
+Viikintie,is_complete,1545,0,0.0
+Viikintie,weather_data_available,1545,0,0.0
+Viikintie,core_weather_complete,1545,0,0.0
+Viikintie,mean_temperature_c,1545,90,5.825242718446602
+Viikintie,min_temperature_c,1545,90,5.825242718446602
+Viikintie,max_temperature_c,1545,90,5.825242718446602
+Viikintie,precipitation_mm,1545,90,5.825242718446602
+Viikintie,snow_depth_cm,1545,90,5.825242718446602
+Viikintie,estimated_snowfall_mm_we,1545,90,5.825242718446602
+Viikintie,estimated_rainfall_mm,1545,90,5.825242718446602
+Viikintie,own_median_income_eur,1545,211,13.656957928802587
+Viikintie,adjacent_mean_income_eur,1545,211,13.656957928802587
+Viikintie,adjacent_median_income_eur,1545,211,13.656957928802587
+Viikintie,local_mean_income_eur,1545,211,13.656957928802587
+Viikintie,local_median_income_eur,1545,211,13.656957928802587
+Viikintie,own_population,1545,211,13.656957928802587
+Viikintie,adjacent_population,1545,211,13.656957928802587
+Viikintie,local_population,1545,211,13.656957928802587
+Viikintie,local_total_households,1545,211,13.656957928802587
+Viikintie,local_households_with_any_car,1545,211,13.656957928802587
+Viikintie,local_households_without_car,1545,211,13.656957928802587
+Viikintie,local_car_owning_household_share_pct,1545,211,13.656957928802587
+Viikintie,local_car_free_household_share_pct,1545,211,13.656957928802587
+Viikintie,local_one_car_household_share_pct,1545,211,13.656957928802587
+Viikintie,local_two_plus_car_household_share_pct,1545,211,13.656957928802587

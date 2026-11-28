@@ -1,0 +1,11 @@
+﻿item,rows,note
+Original input rows,32445,All rows in the input dataset before the 2024 end-date filter.
+Rows after 2024-12-31,4431,Excluded from BOTH modelling datasets so the analysis ends in 2024.
+Rows within analysis period,28014,Rows dated on or before 2024-12-31.
+Incomplete cycling observations,5832,Excluded because is_complete is false.
+Missing cyclist counts,5832,Excluded; missing counts are not converted to zero.
+Zero cyclist counts,577,"Excluded as faulty sensor observations, per research decision."
+Negative cyclist counts,0,Should be zero; excluded from eligible observations.
+Eligible complete positive-count rows,21605,Rows retained before weather/socioeconomic feature availability filters.
+Eligible rows excluded from weather model due to missing selected weather features,625,Weather-model feature completeness filter.
+Eligible rows excluded from socioeconomic model due to missing selected weather or socioeconomic features,625,Combined-model feature completeness filter.
