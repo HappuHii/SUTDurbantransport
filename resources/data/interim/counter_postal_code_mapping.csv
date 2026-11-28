@@ -1,0 +1,22 @@
+piste,postal_code,match_method,candidate_postal_codes,nearest_postal_code_candidate,nearest_distance_m,requires_manual_review,x,y
+Kaisaniemi/ElÃ¤intarhanlahti,00100,within,00100,00100,0.0,False,25496697.9,6673928.16
+EtelÃ¤esplanadi,00130,within,00130,00130,0.0,False,25496931.67,6672704.02
+Baana,00100,within,00100,00100,0.0,False,25496018.01,6672998.46
+Lauttasaaren silta etelÃ¤puoli,00200,within,00200,00200,0.0,False,25494110.42,6672061.62
+Lauttasaaren silta pohjoispuoli,00180,within,00180,00180,0.0,False,25494453.04,6672209.73
+Kulosaaren silta et.,00570,within,00570,00570,0.0,False,25499610.15,6674731.18
+Kuusisaarentie,00330,within,00330,00330,0.0,False,25492931.19,6674956.03
+Munkkiniemi silta pohjoispuoli,00330,within,00330,00330,0.0,False,25493792.78,6675914.28
+Munkkiniemen silta etelÃ¤puoli,00330,within,00330,00330,0.0,False,25493760.23,6675847.29
+Hesperian puisto/Ooppera,00260,within,00260,00260,0.0,False,25496176.34,6674240.12
+PitkÃ¤silta lÃ¤nsipuoli,00100,within,00100,00100,0.0,False,25497188.98,6673692.0
+PitkÃ¤silta itÃ¤puoli,00530,within,00530,00530,0.0,False,25497255.67,6673768.13
+Merikannontie,00260,within,00260,00260,0.0,False,25495211.14,6673759.38
+Kulosaaren silta po.,00570,within,00570,00570,0.0,False,25499598.49,6674835.97
+Ratapihantie,00520,within,00520,00520,0.0,False,25496284.75,6676427.37
+Huopalahti (asema),00320,within,00320,00320,0.0,False,25494615.55,6678081.68
+Kaivokatu,00100,within,00100,00100,0.0,False,25496772.5,6673076.97
+KÃ¤pylÃ¤ - Pohjoisbaana,00610,within,00610,00610,0.0,False,25496889.76,6678450.44
+Viikintie,00560,within,00560,00560,0.0,False,25499814.34,6679105.37
+Auroransilta,00250,within,00250,00250,0.0,False,25495829.19,6675381.99
+Viikin Baana,00790,within,00790,00790,0.0,False,25501433.44,6678894.94

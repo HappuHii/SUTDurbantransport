@@ -1,0 +1,925 @@
+postal_code,postal_area_name,year,population
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2014,17522
+00120,Punavuori - Bulevardi (Helsinki),2014,6897
+00130,Kaartinkaupunki (Helsinki),2014,1469
+00140,Kaivopuisto - Ullanlinna (Helsinki),2014,7753
+00150,Punavuori - Eira - Hernesaari (Helsinki),2014,9221
+00160,Katajanokka (Helsinki),2014,4461
+00170,Kruununhaka (Helsinki),2014,7217
+00180,Kamppi - Ruoholahti (Helsinki),2014,13524
+00190,Suomenlinna (Helsinki),2014,783
+00200,Pohjois-Lauttasaari (Helsinki),2014,14908
+00210,Vattuniemi (Helsinki),2014,7399
+00220,Jätkäsaari (Helsinki),2014,2117
+00230,Helsinki postikeskus (Helsinki),2014,0
+00240,Länsi-Pasila (Helsinki),2014,5157
+00250,Taka-Töölö (Helsinki),2014,10922
+00260,Keski-Töölö (Helsinki),2014,5320
+00270,Pohjois-Meilahti (Helsinki),2014,7584
+00280,Ruskeasuo (Helsinki),2014,2911
+00290,Meilahden sairaala-alue (Helsinki),2014,152
+00300,Pikku Huopalahti (Helsinki),2014,5797
+00310,Kivihaka (Helsinki),2014,875
+00320,Etelä-Haaga (Helsinki),2014,9548
+00330,Munkkiniemi (Helsinki),2014,8507
+00340,Kuusisaari - Lehtisaari (Helsinki),2014,1696
+00350,Munkkivuori - Niemenmäki (Helsinki),2014,9226
+00360,Pajamäki (Helsinki),2014,1830
+00370,Reimarla (Helsinki),2014,6360
+00380,Pitäjänmäen yritysalue (Helsinki),2014,4399
+00390,Konala (Helsinki),2014,6149
+00400,Pohjois-Haaga (Helsinki),2014,9469
+00410,Malminkartano (Helsinki),2014,8537
+00420,Kannelmäki (Helsinki),2014,13884
+00430,Maununneva - Kuninkaantammi (Helsinki),2014,4866
+00440,Lassila (Helsinki),2014,4537
+00500,Sörnäinen - Harju (Helsinki),2014,12455
+00510,Alppila - Vallila (Helsinki),2014,8738
+00520,Itä- ja Keski-Pasila (Helsinki),2014,6699
+00530,Kallio (Helsinki),2014,18523
+00540,Kalasatama - Sompasaari (Helsinki),2014,1579
+00550,Vallila - Hermanni (Helsinki),2014,9006
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2014,12905
+00570,Kulosaari (Helsinki),2014,3849
+00580,Kalasatama - Kyläsaari (Helsinki),2014,2757
+00590,Kruunuvuorenranta (Helsinki),2014,378
+00600,Koskela (Helsinki),2014,4139
+00610,Käpylä (Helsinki),2014,8224
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2014,3158
+00630,Maunula (Helsinki),2014,8104
+00640,Oulunkylä - Patola (Helsinki),2014,7970
+00650,Veräjämäki (Helsinki),2014,4253
+00660,Länsi-Pakila (Helsinki),2014,6575
+00670,Paloheinä (Helsinki),2014,5979
+00680,Itä-Pakila (Helsinki),2014,3724
+00690,Torpparinmäki (Helsinki),2014,2767
+00700,Malmi (Helsinki),2014,13250
+00710,Pihlajamäki - Viikinmäki (Helsinki),2014,12399
+00720,Pukinmäki (Helsinki),2014,8420
+00730,Tapanila (Helsinki),2014,11332
+00740,Siltamäki (Helsinki),2014,10260
+00750,Tapulikaupunki (Helsinki),2014,9131
+00760,Puistola - Heikinlaakso (Helsinki),2014,7751
+00770,Jakomäki - Alppikylä (Helsinki),2014,6344
+00780,Tapaninvainio (Helsinki),2014,7070
+00790,Viikki (Helsinki),2014,10587
+00800,Länsi-Herttoniemi (Helsinki),2014,7155
+00810,Herttoniemenranta (Helsinki),2014,11323
+00820,Roihuvuori (Helsinki),2014,7217
+00830,Tammisalo (Helsinki),2014,2262
+00840,Yliskylä (Helsinki),2014,8168
+00850,Jollas (Helsinki),2014,3152
+00860,Santahamina (Helsinki),2014,433
+00870,Gunillanmäki - Hevossalmi (Helsinki),2014,4837
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2014,626
+00890,Östersundom (Helsinki),2014,2063
+00900,Puotinharju (Helsinki),2014,4137
+00910,Puotila (Helsinki),2014,6219
+00920,Myllypuro (Helsinki),2014,11772
+00930,Itäkeskus - Marjaniemi (Helsinki),2014,6748
+00940,Kontula - Vesala - Kivikko (Helsinki),2014,25578
+00950,Vartioharju (Helsinki),2014,5485
+00960,Pohjois-Vuosaari (Helsinki),2014,6942
+00970,Mellunmäki (Helsinki),2014,10698
+00980,Etelä-Vuosaari (Helsinki),2014,22412
+00990,Aurinkolahti (Helsinki),2014,7757
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2015,17868
+00120,Punavuori - Bulevardi (Helsinki),2015,7026
+00130,Kaartinkaupunki (Helsinki),2015,1536
+00140,Kaivopuisto - Ullanlinna (Helsinki),2015,7817
+00150,Punavuori - Eira - Hernesaari (Helsinki),2015,9299
+00160,Katajanokka (Helsinki),2015,4470
+00170,Kruununhaka (Helsinki),2015,7391
+00180,Kamppi - Ruoholahti (Helsinki),2015,13815
+00190,Suomenlinna (Helsinki),2015,792
+00200,Pohjois-Lauttasaari (Helsinki),2015,14921
+00210,Vattuniemi (Helsinki),2015,7697
+00220,Jätkäsaari (Helsinki),2015,2260
+00230,Helsinki postikeskus (Helsinki),2015,0
+00240,Länsi-Pasila (Helsinki),2015,5145
+00250,Taka-Töölö (Helsinki),2015,11079
+00260,Keski-Töölö (Helsinki),2015,5422
+00270,Pohjois-Meilahti (Helsinki),2015,7644
+00280,Ruskeasuo (Helsinki),2015,3000
+00290,Meilahden sairaala-alue (Helsinki),2015,161
+00300,Pikku Huopalahti (Helsinki),2015,5857
+00310,Kivihaka (Helsinki),2015,896
+00320,Etelä-Haaga (Helsinki),2015,9726
+00330,Munkkiniemi (Helsinki),2015,8864
+00340,Kuusisaari - Lehtisaari (Helsinki),2015,1654
+00350,Munkkivuori - Niemenmäki (Helsinki),2015,9315
+00360,Pajamäki (Helsinki),2015,1875
+00370,Reimarla (Helsinki),2015,6522
+00380,Pitäjänmäen yritysalue (Helsinki),2015,4356
+00390,Konala (Helsinki),2015,6214
+00400,Pohjois-Haaga (Helsinki),2015,9450
+00410,Malminkartano (Helsinki),2015,8693
+00420,Kannelmäki (Helsinki),2015,13869
+00430,Maununneva - Kuninkaantammi (Helsinki),2015,4884
+00440,Lassila (Helsinki),2015,4513
+00500,Sörnäinen - Harju (Helsinki),2015,12618
+00510,Alppila - Vallila (Helsinki),2015,8978
+00520,Itä- ja Keski-Pasila (Helsinki),2015,6948
+00530,Kallio (Helsinki),2015,18663
+00540,Kalasatama - Sompasaari (Helsinki),2015,2132
+00550,Vallila - Hermanni (Helsinki),2015,9021
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2015,13499
+00570,Kulosaari (Helsinki),2015,3824
+00580,Kalasatama - Kyläsaari (Helsinki),2015,2930
+00590,Kruunuvuorenranta (Helsinki),2015,380
+00600,Koskela (Helsinki),2015,4120
+00610,Käpylä (Helsinki),2015,8219
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2015,3226
+00630,Maunula (Helsinki),2015,8306
+00640,Oulunkylä - Patola (Helsinki),2015,8049
+00650,Veräjämäki (Helsinki),2015,4345
+00660,Länsi-Pakila (Helsinki),2015,6689
+00670,Paloheinä (Helsinki),2015,6015
+00680,Itä-Pakila (Helsinki),2015,3639
+00690,Torpparinmäki (Helsinki),2015,2779
+00700,Malmi (Helsinki),2015,13176
+00710,Pihlajamäki - Viikinmäki (Helsinki),2015,12306
+00720,Pukinmäki (Helsinki),2015,8554
+00730,Tapanila (Helsinki),2015,11277
+00740,Siltamäki (Helsinki),2015,10209
+00750,Tapulikaupunki (Helsinki),2015,9242
+00760,Puistola - Heikinlaakso (Helsinki),2015,7718
+00770,Jakomäki - Alppikylä (Helsinki),2015,6638
+00780,Tapaninvainio (Helsinki),2015,7032
+00790,Viikki (Helsinki),2015,10839
+00800,Länsi-Herttoniemi (Helsinki),2015,7212
+00810,Herttoniemenranta (Helsinki),2015,11467
+00820,Roihuvuori (Helsinki),2015,7248
+00830,Tammisalo (Helsinki),2015,2255
+00840,Yliskylä (Helsinki),2015,8290
+00850,Jollas (Helsinki),2015,3119
+00860,Santahamina (Helsinki),2015,425
+00870,Gunillanmäki - Hevossalmi (Helsinki),2015,4854
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2015,725
+00890,Östersundom (Helsinki),2015,2056
+00900,Puotinharju (Helsinki),2015,4135
+00910,Puotila (Helsinki),2015,6235
+00920,Myllypuro (Helsinki),2015,12149
+00930,Itäkeskus - Marjaniemi (Helsinki),2015,6794
+00940,Kontula - Vesala - Kivikko (Helsinki),2015,25817
+00950,Vartioharju (Helsinki),2015,5613
+00960,Pohjois-Vuosaari (Helsinki),2015,7234
+00970,Mellunmäki (Helsinki),2015,10645
+00980,Etelä-Vuosaari (Helsinki),2015,22601
+00990,Aurinkolahti (Helsinki),2015,8006
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2016,18035
+00120,Punavuori - Bulevardi (Helsinki),2016,7055
+00130,Kaartinkaupunki (Helsinki),2016,1522
+00140,Kaivopuisto - Ullanlinna (Helsinki),2016,7934
+00150,Punavuori - Eira - Hernesaari (Helsinki),2016,9527
+00160,Katajanokka (Helsinki),2016,4448
+00170,Kruununhaka (Helsinki),2016,7427
+00180,Kamppi - Ruoholahti (Helsinki),2016,14212
+00190,Suomenlinna (Helsinki),2016,748
+00200,Pohjois-Lauttasaari (Helsinki),2016,15183
+00210,Vattuniemi (Helsinki),2016,8044
+00220,Jätkäsaari (Helsinki),2016,3056
+00230,Helsinki postikeskus (Helsinki),2016,0
+00240,Länsi-Pasila (Helsinki),2016,5123
+00250,Taka-Töölö (Helsinki),2016,11314
+00260,Keski-Töölö (Helsinki),2016,5471
+00270,Pohjois-Meilahti (Helsinki),2016,7706
+00280,Ruskeasuo (Helsinki),2016,2967
+00290,Meilahden sairaala-alue (Helsinki),2016,165
+00300,Pikku Huopalahti (Helsinki),2016,5794
+00310,Kivihaka (Helsinki),2016,870
+00320,Etelä-Haaga (Helsinki),2016,10170
+00330,Munkkiniemi (Helsinki),2016,8569
+00340,Kuusisaari - Lehtisaari (Helsinki),2016,1699
+00350,Munkkivuori - Niemenmäki (Helsinki),2016,9316
+00360,Pajamäki (Helsinki),2016,1868
+00370,Reimarla (Helsinki),2016,6508
+00380,Pitäjänmäen yritysalue (Helsinki),2016,4455
+00390,Konala (Helsinki),2016,6242
+00400,Pohjois-Haaga (Helsinki),2016,9610
+00410,Malminkartano (Helsinki),2016,8804
+00420,Kannelmäki (Helsinki),2016,14029
+00430,Maununneva - Kuninkaantammi (Helsinki),2016,5045
+00440,Lassila (Helsinki),2016,4558
+00500,Sörnäinen - Harju (Helsinki),2016,12688
+00510,Alppila - Vallila (Helsinki),2016,9329
+00520,Itä- ja Keski-Pasila (Helsinki),2016,7208
+00530,Kallio (Helsinki),2016,18517
+00540,Kalasatama - Sompasaari (Helsinki),2016,2380
+00550,Vallila - Hermanni (Helsinki),2016,9214
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2016,13756
+00570,Kulosaari (Helsinki),2016,3861
+00580,Kalasatama - Kyläsaari (Helsinki),2016,2942
+00590,Kruunuvuorenranta (Helsinki),2016,998
+00600,Koskela (Helsinki),2016,4132
+00610,Käpylä (Helsinki),2016,8194
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2016,3238
+00630,Maunula (Helsinki),2016,8243
+00640,Oulunkylä - Patola (Helsinki),2016,8125
+00650,Veräjämäki (Helsinki),2016,4252
+00660,Länsi-Pakila (Helsinki),2016,6666
+00670,Paloheinä (Helsinki),2016,6074
+00680,Itä-Pakila (Helsinki),2016,3697
+00690,Torpparinmäki (Helsinki),2016,2750
+00700,Malmi (Helsinki),2016,13369
+00710,Pihlajamäki - Viikinmäki (Helsinki),2016,12416
+00720,Pukinmäki (Helsinki),2016,8520
+00730,Tapanila (Helsinki),2016,11267
+00740,Siltamäki (Helsinki),2016,10224
+00750,Tapulikaupunki (Helsinki),2016,9601
+00760,Puistola - Heikinlaakso (Helsinki),2016,7685
+00770,Jakomäki - Alppikylä (Helsinki),2016,6782
+00780,Tapaninvainio (Helsinki),2016,7127
+00790,Viikki (Helsinki),2016,10874
+00800,Länsi-Herttoniemi (Helsinki),2016,7055
+00810,Herttoniemenranta (Helsinki),2016,11525
+00820,Roihuvuori (Helsinki),2016,7177
+00830,Tammisalo (Helsinki),2016,2241
+00840,Yliskylä (Helsinki),2016,8191
+00850,Jollas (Helsinki),2016,3138
+00860,Santahamina (Helsinki),2016,409
+00870,Gunillanmäki - Hevossalmi (Helsinki),2016,5578
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2016,727
+00890,Östersundom (Helsinki),2016,2044
+00900,Puotinharju (Helsinki),2016,4219
+00910,Puotila (Helsinki),2016,6150
+00920,Myllypuro (Helsinki),2016,12595
+00930,Itäkeskus - Marjaniemi (Helsinki),2016,6711
+00940,Kontula - Vesala - Kivikko (Helsinki),2016,26023
+00950,Vartioharju (Helsinki),2016,5798
+00960,Pohjois-Vuosaari (Helsinki),2016,7281
+00970,Mellunmäki (Helsinki),2016,10684
+00980,Etelä-Vuosaari (Helsinki),2016,22616
+00990,Aurinkolahti (Helsinki),2016,8258
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2017,18284
+00120,Punavuori - Bulevardi (Helsinki),2017,7108
+00130,Kaartinkaupunki (Helsinki),2017,1508
+00140,Kaivopuisto - Ullanlinna (Helsinki),2017,7865
+00150,Punavuori - Eira - Hernesaari (Helsinki),2017,9496
+00160,Katajanokka (Helsinki),2017,4541
+00170,Kruununhaka (Helsinki),2017,7461
+00180,Kamppi - Ruoholahti (Helsinki),2017,14541
+00190,Suomenlinna (Helsinki),2017,743
+00200,Pohjois-Lauttasaari (Helsinki),2017,15786
+00210,Vattuniemi (Helsinki),2017,8412
+00220,Jätkäsaari (Helsinki),2017,5215
+00230,Helsinki postikeskus (Helsinki),2017,0
+00240,Länsi-Pasila (Helsinki),2017,5262
+00250,Taka-Töölö (Helsinki),2017,11277
+00260,Keski-Töölö (Helsinki),2017,5478
+00270,Pohjois-Meilahti (Helsinki),2017,7723
+00280,Ruskeasuo (Helsinki),2017,2963
+00290,Meilahden sairaala-alue (Helsinki),2017,143
+00300,Pikku Huopalahti (Helsinki),2017,5809
+00310,Kivihaka (Helsinki),2017,890
+00320,Etelä-Haaga (Helsinki),2017,10231
+00330,Munkkiniemi (Helsinki),2017,8848
+00340,Kuusisaari - Lehtisaari (Helsinki),2017,1722
+00350,Munkkivuori - Niemenmäki (Helsinki),2017,9309
+00360,Pajamäki (Helsinki),2017,1825
+00370,Reimarla (Helsinki),2017,6498
+00380,Pitäjänmäen yritysalue (Helsinki),2017,4515
+00390,Konala (Helsinki),2017,6328
+00400,Pohjois-Haaga (Helsinki),2017,9672
+00410,Malminkartano (Helsinki),2017,8826
+00420,Kannelmäki (Helsinki),2017,13989
+00430,Maununneva - Kuninkaantammi (Helsinki),2017,5454
+00440,Lassila (Helsinki),2017,4626
+00500,Sörnäinen - Harju (Helsinki),2017,12634
+00510,Alppila - Vallila (Helsinki),2017,9628
+00520,Itä- ja Keski-Pasila (Helsinki),2017,7282
+00530,Kallio (Helsinki),2017,18612
+00540,Kalasatama - Sompasaari (Helsinki),2017,2521
+00550,Vallila - Hermanni (Helsinki),2017,9100
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2017,13770
+00570,Kulosaari (Helsinki),2017,3962
+00580,Kalasatama - Kyläsaari (Helsinki),2017,2948
+00590,Kruunuvuorenranta (Helsinki),2017,1184
+00600,Koskela (Helsinki),2017,4147
+00610,Käpylä (Helsinki),2017,8266
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2017,3348
+00630,Maunula (Helsinki),2017,8389
+00640,Oulunkylä - Patola (Helsinki),2017,8171
+00650,Veräjämäki (Helsinki),2017,4315
+00660,Länsi-Pakila (Helsinki),2017,6696
+00670,Paloheinä (Helsinki),2017,6025
+00680,Itä-Pakila (Helsinki),2017,3694
+00690,Torpparinmäki (Helsinki),2017,2762
+00700,Malmi (Helsinki),2017,13271
+00710,Pihlajamäki - Viikinmäki (Helsinki),2017,12521
+00720,Pukinmäki (Helsinki),2017,8574
+00730,Tapanila (Helsinki),2017,11192
+00740,Siltamäki (Helsinki),2017,10353
+00750,Tapulikaupunki (Helsinki),2017,9672
+00760,Puistola - Heikinlaakso (Helsinki),2017,7672
+00770,Jakomäki - Alppikylä (Helsinki),2017,7289
+00780,Tapaninvainio (Helsinki),2017,7079
+00790,Viikki (Helsinki),2017,11039
+00800,Länsi-Herttoniemi (Helsinki),2017,7190
+00810,Herttoniemenranta (Helsinki),2017,11584
+00820,Roihuvuori (Helsinki),2017,7265
+00830,Tammisalo (Helsinki),2017,2237
+00840,Yliskylä (Helsinki),2017,8206
+00850,Jollas (Helsinki),2017,3144
+00860,Santahamina (Helsinki),2017,395
+00870,Gunillanmäki - Hevossalmi (Helsinki),2017,5931
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2017,719
+00890,Östersundom (Helsinki),2017,2007
+00900,Puotinharju (Helsinki),2017,4248
+00910,Puotila (Helsinki),2017,6187
+00920,Myllypuro (Helsinki),2017,13019
+00930,Itäkeskus - Marjaniemi (Helsinki),2017,6830
+00940,Kontula - Vesala - Kivikko (Helsinki),2017,26173
+00950,Vartioharju (Helsinki),2017,5950
+00960,Pohjois-Vuosaari (Helsinki),2017,7201
+00970,Mellunmäki (Helsinki),2017,10641
+00980,Etelä-Vuosaari (Helsinki),2017,23055
+00990,Aurinkolahti (Helsinki),2017,8398
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2018,18427
+00120,Punavuori - Bulevardi (Helsinki),2018,7161
+00130,Kaartinkaupunki (Helsinki),2018,1523
+00140,Kaivopuisto - Ullanlinna (Helsinki),2018,7921
+00150,Punavuori - Eira - Hernesaari (Helsinki),2018,9385
+00160,Katajanokka (Helsinki),2018,4577
+00170,Kruununhaka (Helsinki),2018,7495
+00180,Kamppi - Ruoholahti (Helsinki),2018,14683
+00190,Suomenlinna (Helsinki),2018,707
+00200,Pohjois-Lauttasaari (Helsinki),2018,15817
+00210,Vattuniemi (Helsinki),2018,8509
+00220,Jätkäsaari (Helsinki),2018,6238
+00230,Helsinki postikeskus (Helsinki),2018,0
+00240,Länsi-Pasila (Helsinki),2018,5563
+00250,Taka-Töölö (Helsinki),2018,11359
+00260,Keski-Töölö (Helsinki),2018,5480
+00270,Pohjois-Meilahti (Helsinki),2018,7775
+00280,Ruskeasuo (Helsinki),2018,2990
+00290,Meilahden sairaala-alue (Helsinki),2018,148
+00300,Pikku Huopalahti (Helsinki),2018,5799
+00310,Kivihaka (Helsinki),2018,913
+00320,Etelä-Haaga (Helsinki),2018,10199
+00330,Munkkiniemi (Helsinki),2018,8818
+00340,Kuusisaari - Lehtisaari (Helsinki),2018,1767
+00350,Munkkivuori - Niemenmäki (Helsinki),2018,9280
+00360,Pajamäki (Helsinki),2018,1868
+00370,Reimarla (Helsinki),2018,6544
+00380,Pitäjänmäen yritysalue (Helsinki),2018,4547
+00390,Konala (Helsinki),2018,6510
+00400,Pohjois-Haaga (Helsinki),2018,9621
+00410,Malminkartano (Helsinki),2018,9338
+00420,Kannelmäki (Helsinki),2018,13691
+00430,Maununneva - Kuninkaantammi (Helsinki),2018,5834
+00440,Lassila (Helsinki),2018,4797
+00500,Sörnäinen - Harju (Helsinki),2018,12436
+00510,Alppila - Vallila (Helsinki),2018,9783
+00520,Itä- ja Keski-Pasila (Helsinki),2018,7259
+00530,Kallio (Helsinki),2018,18644
+00540,Kalasatama - Sompasaari (Helsinki),2018,2910
+00550,Vallila - Hermanni (Helsinki),2018,9049
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2018,14127
+00570,Kulosaari (Helsinki),2018,4004
+00580,Kalasatama - Kyläsaari (Helsinki),2018,2945
+00590,Kruunuvuorenranta (Helsinki),2018,2235
+00600,Koskela (Helsinki),2018,4153
+00610,Käpylä (Helsinki),2018,8183
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2018,3285
+00630,Maunula (Helsinki),2018,8316
+00640,Oulunkylä - Patola (Helsinki),2018,8185
+00650,Veräjämäki (Helsinki),2018,4276
+00660,Länsi-Pakila (Helsinki),2018,6639
+00670,Paloheinä (Helsinki),2018,5989
+00680,Itä-Pakila (Helsinki),2018,3663
+00690,Torpparinmäki (Helsinki),2018,2773
+00700,Malmi (Helsinki),2018,13359
+00710,Pihlajamäki - Viikinmäki (Helsinki),2018,12511
+00720,Pukinmäki (Helsinki),2018,8770
+00730,Tapanila (Helsinki),2018,11236
+00740,Siltamäki (Helsinki),2018,10499
+00750,Tapulikaupunki (Helsinki),2018,9674
+00760,Puistola - Heikinlaakso (Helsinki),2018,7644
+00770,Jakomäki - Alppikylä (Helsinki),2018,7506
+00780,Tapaninvainio (Helsinki),2018,6963
+00790,Viikki (Helsinki),2018,11114
+00800,Länsi-Herttoniemi (Helsinki),2018,7283
+00810,Herttoniemenranta (Helsinki),2018,11631
+00820,Roihuvuori (Helsinki),2018,7389
+00830,Tammisalo (Helsinki),2018,2255
+00840,Yliskylä (Helsinki),2018,8233
+00850,Jollas (Helsinki),2018,3148
+00860,Santahamina (Helsinki),2018,387
+00870,Gunillanmäki - Hevossalmi (Helsinki),2018,5954
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2018,741
+00890,Östersundom (Helsinki),2018,1944
+00900,Puotinharju (Helsinki),2018,4258
+00910,Puotila (Helsinki),2018,5853
+00920,Myllypuro (Helsinki),2018,13792
+00930,Itäkeskus - Marjaniemi (Helsinki),2018,6794
+00940,Kontula - Vesala - Kivikko (Helsinki),2018,26010
+00950,Vartioharju (Helsinki),2018,6042
+00960,Pohjois-Vuosaari (Helsinki),2018,7192
+00970,Mellunmäki (Helsinki),2018,10651
+00980,Etelä-Vuosaari (Helsinki),2018,23183
+00990,Aurinkolahti (Helsinki),2018,8587
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2019,18334
+00120,Punavuori - Bulevardi (Helsinki),2019,7140
+00130,Kaartinkaupunki (Helsinki),2019,1582
+00140,Kaivopuisto - Ullanlinna (Helsinki),2019,7958
+00150,Punavuori - Eira - Hernesaari (Helsinki),2019,9420
+00160,Katajanokka (Helsinki),2019,4832
+00170,Kruununhaka (Helsinki),2019,7489
+00180,Kamppi - Ruoholahti (Helsinki),2019,14883
+00190,Suomenlinna (Helsinki),2019,748
+00200,Pohjois-Lauttasaari (Helsinki),2019,15904
+00210,Vattuniemi (Helsinki),2019,8563
+00220,Jätkäsaari (Helsinki),2019,6937
+00230,Helsinki postikeskus (Helsinki),2019,0
+00240,Länsi-Pasila (Helsinki),2019,5477
+00250,Taka-Töölö (Helsinki),2019,11503
+00260,Keski-Töölö (Helsinki),2019,5603
+00270,Pohjois-Meilahti (Helsinki),2019,7801
+00280,Ruskeasuo (Helsinki),2019,2992
+00290,Meilahden sairaala-alue (Helsinki),2019,145
+00300,Pikku Huopalahti (Helsinki),2019,5764
+00310,Kivihaka (Helsinki),2019,911
+00320,Etelä-Haaga (Helsinki),2019,10344
+00330,Munkkiniemi (Helsinki),2019,9122
+00340,Kuusisaari - Lehtisaari (Helsinki),2019,1776
+00350,Munkkivuori - Niemenmäki (Helsinki),2019,9223
+00360,Pajamäki (Helsinki),2019,1858
+00370,Reimarla (Helsinki),2019,6598
+00380,Pitäjänmäen yritysalue (Helsinki),2019,4581
+00390,Konala (Helsinki),2019,6451
+00400,Pohjois-Haaga (Helsinki),2019,9641
+00410,Malminkartano (Helsinki),2019,9556
+00420,Kannelmäki (Helsinki),2019,13612
+00430,Maununneva - Kuninkaantammi (Helsinki),2019,6894
+00440,Lassila (Helsinki),2019,4544
+00500,Sörnäinen - Harju (Helsinki),2019,12297
+00510,Alppila - Vallila (Helsinki),2019,9814
+00520,Itä- ja Keski-Pasila (Helsinki),2019,7366
+00530,Kallio (Helsinki),2019,18616
+00540,Kalasatama - Sompasaari (Helsinki),2019,4044
+00550,Vallila - Hermanni (Helsinki),2019,9028
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2019,14089
+00570,Kulosaari (Helsinki),2019,3988
+00580,Kalasatama - Kyläsaari (Helsinki),2019,3479
+00590,Kruunuvuorenranta (Helsinki),2019,2570
+00600,Koskela (Helsinki),2019,3976
+00610,Käpylä (Helsinki),2019,8140
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2019,3277
+00630,Maunula (Helsinki),2019,8334
+00640,Oulunkylä - Patola (Helsinki),2019,8542
+00650,Veräjämäki (Helsinki),2019,4244
+00660,Länsi-Pakila (Helsinki),2019,6643
+00670,Paloheinä (Helsinki),2019,5984
+00680,Itä-Pakila (Helsinki),2019,3670
+00690,Torpparinmäki (Helsinki),2019,2828
+00700,Malmi (Helsinki),2019,13367
+00710,Pihlajamäki - Viikinmäki (Helsinki),2019,12656
+00720,Pukinmäki (Helsinki),2019,8915
+00730,Tapanila (Helsinki),2019,11268
+00740,Siltamäki (Helsinki),2019,10575
+00750,Tapulikaupunki (Helsinki),2019,9606
+00760,Puistola - Heikinlaakso (Helsinki),2019,7603
+00770,Jakomäki - Alppikylä (Helsinki),2019,7492
+00780,Tapaninvainio (Helsinki),2019,6961
+00790,Viikki (Helsinki),2019,10968
+00800,Länsi-Herttoniemi (Helsinki),2019,7229
+00810,Herttoniemenranta (Helsinki),2019,12432
+00820,Roihuvuori (Helsinki),2019,7583
+00830,Tammisalo (Helsinki),2019,2301
+00840,Yliskylä (Helsinki),2019,8263
+00850,Jollas (Helsinki),2019,3140
+00860,Santahamina (Helsinki),2019,371
+00870,Gunillanmäki - Hevossalmi (Helsinki),2019,6064
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2019,719
+00890,Östersundom (Helsinki),2019,1866
+00900,Puotinharju (Helsinki),2019,4203
+00910,Puotila (Helsinki),2019,5912
+00920,Myllypuro (Helsinki),2019,13984
+00930,Itäkeskus - Marjaniemi (Helsinki),2019,6813
+00940,Kontula - Vesala - Kivikko (Helsinki),2019,25772
+00950,Vartioharju (Helsinki),2019,6233
+00960,Pohjois-Vuosaari (Helsinki),2019,7246
+00970,Mellunmäki (Helsinki),2019,10735
+00980,Etelä-Vuosaari (Helsinki),2019,23223
+00990,Aurinkolahti (Helsinki),2019,8555
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2020,18373
+00120,Punavuori - Bulevardi (Helsinki),2020,7216
+00130,Kaartinkaupunki (Helsinki),2020,1721
+00140,Kaivopuisto - Ullanlinna (Helsinki),2020,7995
+00150,Punavuori - Eira - Hernesaari (Helsinki),2020,9440
+00160,Katajanokka (Helsinki),2020,4995
+00170,Kruununhaka (Helsinki),2020,7238
+00180,Kamppi - Ruoholahti (Helsinki),2020,14815
+00190,Suomenlinna (Helsinki),2020,723
+00200,Pohjois-Lauttasaari (Helsinki),2020,16005
+00210,Vattuniemi (Helsinki),2020,8817
+00220,Jätkäsaari (Helsinki),2020,8488
+00230,Helsinki postikeskus (Helsinki),2020,0
+00240,Länsi-Pasila (Helsinki),2020,5751
+00250,Taka-Töölö (Helsinki),2020,11299
+00260,Keski-Töölö (Helsinki),2020,5581
+00270,Pohjois-Meilahti (Helsinki),2020,7601
+00280,Ruskeasuo (Helsinki),2020,2908
+00290,Meilahden sairaala-alue (Helsinki),2020,141
+00300,Pikku Huopalahti (Helsinki),2020,5555
+00310,Kivihaka (Helsinki),2020,899
+00320,Etelä-Haaga (Helsinki),2020,10391
+00330,Munkkiniemi (Helsinki),2020,9274
+00340,Kuusisaari - Lehtisaari (Helsinki),2020,1783
+00350,Munkkivuori - Niemenmäki (Helsinki),2020,9380
+00360,Pajamäki (Helsinki),2020,1884
+00370,Reimarla (Helsinki),2020,6357
+00380,Pitäjänmäen yritysalue (Helsinki),2020,4648
+00390,Konala (Helsinki),2020,6365
+00400,Pohjois-Haaga (Helsinki),2020,9616
+00410,Malminkartano (Helsinki),2020,9172
+00420,Kannelmäki (Helsinki),2020,13560
+00430,Maununneva - Kuninkaantammi (Helsinki),2020,7646
+00440,Lassila (Helsinki),2020,4715
+00500,Sörnäinen - Harju (Helsinki),2020,11997
+00510,Alppila - Vallila (Helsinki),2020,9804
+00520,Itä- ja Keski-Pasila (Helsinki),2020,7953
+00530,Kallio (Helsinki),2020,18164
+00540,Kalasatama - Sompasaari (Helsinki),2020,4684
+00550,Vallila - Hermanni (Helsinki),2020,8890
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2020,13904
+00570,Kulosaari (Helsinki),2020,4124
+00580,Kalasatama - Kyläsaari (Helsinki),2020,4748
+00590,Kruunuvuorenranta (Helsinki),2020,3289
+00600,Koskela (Helsinki),2020,3994
+00610,Käpylä (Helsinki),2020,8156
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2020,3276
+00630,Maunula (Helsinki),2020,8508
+00640,Oulunkylä - Patola (Helsinki),2020,8522
+00650,Veräjämäki (Helsinki),2020,4082
+00660,Länsi-Pakila (Helsinki),2020,6616
+00670,Paloheinä (Helsinki),2020,5965
+00680,Itä-Pakila (Helsinki),2020,3648
+00690,Torpparinmäki (Helsinki),2020,2855
+00700,Malmi (Helsinki),2020,13611
+00710,Pihlajamäki - Viikinmäki (Helsinki),2020,12534
+00720,Pukinmäki (Helsinki),2020,8983
+00730,Tapanila (Helsinki),2020,11221
+00740,Siltamäki (Helsinki),2020,10414
+00750,Tapulikaupunki (Helsinki),2020,9649
+00760,Puistola - Heikinlaakso (Helsinki),2020,7588
+00770,Jakomäki - Alppikylä (Helsinki),2020,7498
+00780,Tapaninvainio (Helsinki),2020,6893
+00790,Viikki (Helsinki),2020,10800
+00800,Länsi-Herttoniemi (Helsinki),2020,7277
+00810,Herttoniemenranta (Helsinki),2020,12169
+00820,Roihuvuori (Helsinki),2020,8188
+00830,Tammisalo (Helsinki),2020,2291
+00840,Yliskylä (Helsinki),2020,8589
+00850,Jollas (Helsinki),2020,3072
+00860,Santahamina (Helsinki),2020,359
+00870,Gunillanmäki - Hevossalmi (Helsinki),2020,6143
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2020,770
+00890,Östersundom (Helsinki),2020,1830
+00900,Puotinharju (Helsinki),2020,4232
+00910,Puotila (Helsinki),2020,5759
+00920,Myllypuro (Helsinki),2020,13901
+00930,Itäkeskus - Marjaniemi (Helsinki),2020,6630
+00940,Kontula - Vesala - Kivikko (Helsinki),2020,25932
+00950,Vartioharju (Helsinki),2020,6364
+00960,Pohjois-Vuosaari (Helsinki),2020,7361
+00970,Mellunmäki (Helsinki),2020,10746
+00980,Etelä-Vuosaari (Helsinki),2020,23019
+00990,Aurinkolahti (Helsinki),2020,8581
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2021,17893
+00120,Punavuori - Bulevardi (Helsinki),2021,7230
+00130,Kaartinkaupunki (Helsinki),2021,1716
+00140,Kaivopuisto - Ullanlinna (Helsinki),2021,7845
+00150,Punavuori - Eira - Hernesaari (Helsinki),2021,9368
+00160,Katajanokka (Helsinki),2021,4932
+00170,Kruununhaka (Helsinki),2021,7191
+00180,Kamppi - Ruoholahti (Helsinki),2021,14440
+00190,Suomenlinna (Helsinki),2021,694
+00200,Pohjois-Lauttasaari (Helsinki),2021,15970
+00210,Vattuniemi (Helsinki),2021,8766
+00220,Jätkäsaari (Helsinki),2021,9868
+00230,Helsinki postikeskus (Helsinki),2021,0
+00240,Länsi-Pasila (Helsinki),2021,6561
+00250,Taka-Töölö (Helsinki),2021,11091
+00260,Keski-Töölö (Helsinki),2021,5556
+00270,Pohjois-Meilahti (Helsinki),2021,7426
+00280,Ruskeasuo (Helsinki),2021,2888
+00290,Meilahden sairaala-alue (Helsinki),2021,134
+00300,Pikku Huopalahti (Helsinki),2021,5451
+00310,Kivihaka (Helsinki),2021,859
+00320,Etelä-Haaga (Helsinki),2021,10593
+00330,Munkkiniemi (Helsinki),2021,9212
+00340,Kuusisaari - Lehtisaari (Helsinki),2021,1774
+00350,Munkkivuori - Niemenmäki (Helsinki),2021,9561
+00360,Pajamäki (Helsinki),2021,1855
+00370,Reimarla (Helsinki),2021,6203
+00380,Pitäjänmäen yritysalue (Helsinki),2021,4750
+00390,Konala (Helsinki),2021,6548
+00400,Pohjois-Haaga (Helsinki),2021,9439
+00410,Malminkartano (Helsinki),2021,9396
+00420,Kannelmäki (Helsinki),2021,13500
+00430,Maununneva - Kuninkaantammi (Helsinki),2021,7771
+00440,Lassila (Helsinki),2021,4700
+00500,Sörnäinen - Harju (Helsinki),2021,11602
+00510,Alppila - Vallila (Helsinki),2021,9536
+00520,Itä- ja Keski-Pasila (Helsinki),2021,8116
+00530,Kallio (Helsinki),2021,17872
+00540,Kalasatama - Sompasaari (Helsinki),2021,5342
+00550,Vallila - Hermanni (Helsinki),2021,8948
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2021,13837
+00570,Kulosaari (Helsinki),2021,4050
+00580,Kalasatama - Kyläsaari (Helsinki),2021,5749
+00590,Kruunuvuorenranta (Helsinki),2021,4007
+00600,Koskela (Helsinki),2021,4556
+00610,Käpylä (Helsinki),2021,7979
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2021,3355
+00630,Maunula (Helsinki),2021,8240
+00640,Oulunkylä - Patola (Helsinki),2021,8412
+00650,Veräjämäki (Helsinki),2021,4098
+00660,Länsi-Pakila (Helsinki),2021,6665
+00670,Paloheinä (Helsinki),2021,5951
+00680,Itä-Pakila (Helsinki),2021,3640
+00690,Torpparinmäki (Helsinki),2021,2820
+00700,Malmi (Helsinki),2021,13797
+00710,Pihlajamäki - Viikinmäki (Helsinki),2021,12374
+00720,Pukinmäki (Helsinki),2021,8962
+00730,Tapanila (Helsinki),2021,11057
+00740,Siltamäki (Helsinki),2021,10285
+00750,Tapulikaupunki (Helsinki),2021,9495
+00760,Puistola - Heikinlaakso (Helsinki),2021,7497
+00770,Jakomäki - Alppikylä (Helsinki),2021,7357
+00780,Tapaninvainio (Helsinki),2021,6783
+00790,Viikki (Helsinki),2021,10644
+00800,Länsi-Herttoniemi (Helsinki),2021,7589
+00810,Herttoniemenranta (Helsinki),2021,12005
+00820,Roihuvuori (Helsinki),2021,7919
+00830,Tammisalo (Helsinki),2021,2307
+00840,Yliskylä (Helsinki),2021,8845
+00850,Jollas (Helsinki),2021,2977
+00860,Santahamina (Helsinki),2021,316
+00870,Gunillanmäki - Hevossalmi (Helsinki),2021,5999
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2021,1127
+00890,Östersundom (Helsinki),2021,1809
+00900,Puotinharju (Helsinki),2021,4198
+00910,Puotila (Helsinki),2021,5684
+00920,Myllypuro (Helsinki),2021,14031
+00930,Itäkeskus - Marjaniemi (Helsinki),2021,6535
+00940,Kontula - Vesala - Kivikko (Helsinki),2021,26068
+00950,Vartioharju (Helsinki),2021,6384
+00960,Pohjois-Vuosaari (Helsinki),2021,7303
+00970,Mellunmäki (Helsinki),2021,10936
+00980,Etelä-Vuosaari (Helsinki),2021,22840
+00990,Aurinkolahti (Helsinki),2021,8514
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2022,18030
+00120,Punavuori - Bulevardi (Helsinki),2022,7192
+00130,Kaartinkaupunki (Helsinki),2022,1731
+00140,Kaivopuisto - Ullanlinna (Helsinki),2022,7729
+00150,Punavuori - Eira - Hernesaari (Helsinki),2022,9239
+00160,Katajanokka (Helsinki),2022,5096
+00170,Kruununhaka (Helsinki),2022,7238
+00180,Kamppi - Ruoholahti (Helsinki),2022,14461
+00190,Suomenlinna (Helsinki),2022,673
+00200,Pohjois-Lauttasaari (Helsinki),2022,15928
+00210,Vattuniemi (Helsinki),2022,8815
+00220,Jätkäsaari (Helsinki),2022,10412
+00230,Helsinki postikeskus (Helsinki),2022,0
+00240,Länsi-Pasila (Helsinki),2022,7719
+00250,Taka-Töölö (Helsinki),2022,11267
+00260,Keski-Töölö (Helsinki),2022,5666
+00270,Pohjois-Meilahti (Helsinki),2022,7314
+00280,Ruskeasuo (Helsinki),2022,2798
+00290,Meilahden sairaala-alue (Helsinki),2022,132
+00300,Pikku Huopalahti (Helsinki),2022,5321
+00310,Kivihaka (Helsinki),2022,769
+00320,Etelä-Haaga (Helsinki),2022,10590
+00330,Munkkiniemi (Helsinki),2022,9280
+00340,Kuusisaari - Lehtisaari (Helsinki),2022,1837
+00350,Munkkivuori - Niemenmäki (Helsinki),2022,9414
+00360,Pajamäki (Helsinki),2022,1864
+00370,Reimarla (Helsinki),2022,6335
+00380,Pitäjänmäen yritysalue (Helsinki),2022,4876
+00390,Konala (Helsinki),2022,6517
+00400,Pohjois-Haaga (Helsinki),2022,9180
+00410,Malminkartano (Helsinki),2022,9656
+00420,Kannelmäki (Helsinki),2022,13726
+00430,Maununneva - Kuninkaantammi (Helsinki),2022,7825
+00440,Lassila (Helsinki),2022,4728
+00500,Sörnäinen - Harju (Helsinki),2022,11486
+00510,Alppila - Vallila (Helsinki),2022,9461
+00520,Itä- ja Keski-Pasila (Helsinki),2022,8394
+00530,Kallio (Helsinki),2022,17777
+00540,Kalasatama - Sompasaari (Helsinki),2022,5464
+00550,Vallila - Hermanni (Helsinki),2022,9131
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2022,13790
+00570,Kulosaari (Helsinki),2022,4073
+00580,Kalasatama - Kyläsaari (Helsinki),2022,7020
+00590,Kruunuvuorenranta (Helsinki),2022,4266
+00600,Koskela (Helsinki),2022,4660
+00610,Käpylä (Helsinki),2022,7887
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2022,3383
+00630,Maunula (Helsinki),2022,8102
+00640,Oulunkylä - Patola (Helsinki),2022,8345
+00650,Veräjämäki (Helsinki),2022,4352
+00660,Länsi-Pakila (Helsinki),2022,6670
+00670,Paloheinä (Helsinki),2022,5922
+00680,Itä-Pakila (Helsinki),2022,3670
+00690,Torpparinmäki (Helsinki),2022,2816
+00700,Malmi (Helsinki),2022,13991
+00710,Pihlajamäki - Viikinmäki (Helsinki),2022,12678
+00720,Pukinmäki (Helsinki),2022,8825
+00730,Tapanila (Helsinki),2022,11390
+00740,Siltamäki (Helsinki),2022,10328
+00750,Tapulikaupunki (Helsinki),2022,9449
+00760,Puistola - Heikinlaakso (Helsinki),2022,7464
+00770,Jakomäki - Alppikylä (Helsinki),2022,7166
+00780,Tapaninvainio (Helsinki),2022,6789
+00790,Viikki (Helsinki),2022,10585
+00800,Länsi-Herttoniemi (Helsinki),2022,7558
+00810,Herttoniemenranta (Helsinki),2022,11937
+00820,Roihuvuori (Helsinki),2022,7794
+00830,Tammisalo (Helsinki),2022,2257
+00840,Yliskylä (Helsinki),2022,8916
+00850,Jollas (Helsinki),2022,3112
+00860,Santahamina (Helsinki),2022,293
+00870,Gunillanmäki - Hevossalmi (Helsinki),2022,6125
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2022,1383
+00890,Östersundom (Helsinki),2022,1785
+00900,Puotinharju (Helsinki),2022,4186
+00910,Puotila (Helsinki),2022,5894
+00920,Myllypuro (Helsinki),2022,14035
+00930,Itäkeskus - Marjaniemi (Helsinki),2022,6600
+00940,Kontula - Vesala - Kivikko (Helsinki),2022,26070
+00950,Vartioharju (Helsinki),2022,6395
+00960,Pohjois-Vuosaari (Helsinki),2022,7199
+00970,Mellunmäki (Helsinki),2022,10859
+00980,Etelä-Vuosaari (Helsinki),2022,22890
+00990,Aurinkolahti (Helsinki),2022,8701
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2023,18462
+00120,Punavuori - Bulevardi (Helsinki),2023,7192
+00130,Kaartinkaupunki (Helsinki),2023,1701
+00140,Kaivopuisto - Ullanlinna (Helsinki),2023,7604
+00150,Punavuori - Eira - Hernesaari (Helsinki),2023,9513
+00160,Katajanokka (Helsinki),2023,5083
+00170,Kruununhaka (Helsinki),2023,7387
+00180,Kamppi - Ruoholahti (Helsinki),2023,14461
+00190,Suomenlinna (Helsinki),2023,661
+00200,Pohjois-Lauttasaari (Helsinki),2023,15930
+00210,Vattuniemi (Helsinki),2023,8947
+00220,Jätkäsaari (Helsinki),2023,11001
+00230,Helsinki postikeskus (Helsinki),2023,0
+00240,Länsi-Pasila (Helsinki),2023,9003
+00250,Taka-Töölö (Helsinki),2023,11480
+00260,Keski-Töölö (Helsinki),2023,5746
+00270,Pohjois-Meilahti (Helsinki),2023,7289
+00280,Ruskeasuo (Helsinki),2023,2860
+00290,Meilahden sairaala-alue (Helsinki),2023,154
+00300,Pikku Huopalahti (Helsinki),2023,5400
+00310,Kivihaka (Helsinki),2023,759
+00320,Etelä-Haaga (Helsinki),2023,10639
+00330,Munkkiniemi (Helsinki),2023,9290
+00340,Kuusisaari - Lehtisaari (Helsinki),2023,1970
+00350,Munkkivuori - Niemenmäki (Helsinki),2023,9644
+00360,Pajamäki (Helsinki),2023,1827
+00370,Reimarla (Helsinki),2023,6702
+00380,Pitäjänmäen yritysalue (Helsinki),2023,4811
+00390,Konala (Helsinki),2023,6579
+00400,Pohjois-Haaga (Helsinki),2023,9286
+00410,Malminkartano (Helsinki),2023,9830
+00420,Kannelmäki (Helsinki),2023,14030
+00430,Maununneva - Kuninkaantammi (Helsinki),2023,7987
+00440,Lassila (Helsinki),2023,4715
+00500,Sörnäinen - Harju (Helsinki),2023,11620
+00510,Alppila - Vallila (Helsinki),2023,9439
+00520,Itä- ja Keski-Pasila (Helsinki),2023,8587
+00530,Kallio (Helsinki),2023,17887
+00540,Kalasatama - Sompasaari (Helsinki),2023,5783
+00550,Vallila - Hermanni (Helsinki),2023,9127
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2023,13521
+00570,Kulosaari (Helsinki),2023,4156
+00580,Kalasatama - Kyläsaari (Helsinki),2023,7231
+00590,Kruunuvuorenranta (Helsinki),2023,4780
+00600,Koskela (Helsinki),2023,5215
+00610,Käpylä (Helsinki),2023,7992
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2023,3389
+00630,Maunula (Helsinki),2023,8271
+00640,Oulunkylä - Patola (Helsinki),2023,8451
+00650,Veräjämäki (Helsinki),2023,4930
+00660,Länsi-Pakila (Helsinki),2023,6765
+00670,Paloheinä (Helsinki),2023,5914
+00680,Itä-Pakila (Helsinki),2023,3620
+00690,Torpparinmäki (Helsinki),2023,2779
+00700,Malmi (Helsinki),2023,14264
+00710,Pihlajamäki - Viikinmäki (Helsinki),2023,13096
+00720,Pukinmäki (Helsinki),2023,8851
+00730,Tapanila (Helsinki),2023,11815
+00740,Siltamäki (Helsinki),2023,10455
+00750,Tapulikaupunki (Helsinki),2023,9525
+00760,Puistola - Heikinlaakso (Helsinki),2023,7452
+00770,Jakomäki - Alppikylä (Helsinki),2023,7310
+00780,Tapaninvainio (Helsinki),2023,6986
+00790,Viikki (Helsinki),2023,10479
+00800,Länsi-Herttoniemi (Helsinki),2023,7919
+00810,Herttoniemenranta (Helsinki),2023,11615
+00820,Roihuvuori (Helsinki),2023,7932
+00830,Tammisalo (Helsinki),2023,2305
+00840,Yliskylä (Helsinki),2023,8908
+00850,Jollas (Helsinki),2023,3080
+00860,Santahamina (Helsinki),2023,294
+00870,Gunillanmäki - Hevossalmi (Helsinki),2023,6245
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2023,1576
+00890,Östersundom (Helsinki),2023,1742
+00900,Puotinharju (Helsinki),2023,4137
+00910,Puotila (Helsinki),2023,5917
+00920,Myllypuro (Helsinki),2023,13885
+00930,Itäkeskus - Marjaniemi (Helsinki),2023,7229
+00940,Kontula - Vesala - Kivikko (Helsinki),2023,26181
+00950,Vartioharju (Helsinki),2023,6721
+00960,Pohjois-Vuosaari (Helsinki),2023,7100
+00970,Mellunmäki (Helsinki),2023,10842
+00980,Etelä-Vuosaari (Helsinki),2023,22688
+00990,Aurinkolahti (Helsinki),2023,9288
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2024,18492
+00120,Punavuori - Bulevardi (Helsinki),2024,7297
+00130,Kaartinkaupunki (Helsinki),2024,1731
+00140,Kaivopuisto - Ullanlinna (Helsinki),2024,7721
+00150,Punavuori - Eira - Hernesaari (Helsinki),2024,9720
+00160,Katajanokka (Helsinki),2024,5145
+00170,Kruununhaka (Helsinki),2024,7385
+00180,Kamppi - Ruoholahti (Helsinki),2024,14784
+00190,Suomenlinna (Helsinki),2024,677
+00200,Pohjois-Lauttasaari (Helsinki),2024,16169
+00210,Vattuniemi (Helsinki),2024,9156
+00220,Jätkäsaari (Helsinki),2024,11152
+00230,Helsinki postikeskus (Helsinki),2024,0
+00240,Länsi-Pasila (Helsinki),2024,10171
+00250,Taka-Töölö (Helsinki),2024,11597
+00260,Keski-Töölö (Helsinki),2024,5903
+00270,Pohjois-Meilahti (Helsinki),2024,7220
+00280,Ruskeasuo (Helsinki),2024,3155
+00290,Meilahden sairaala-alue (Helsinki),2024,152
+00300,Pikku Huopalahti (Helsinki),2024,5459
+00310,Kivihaka (Helsinki),2024,872
+00320,Etelä-Haaga (Helsinki),2024,10897
+00330,Munkkiniemi (Helsinki),2024,9280
+00340,Kuusisaari - Lehtisaari (Helsinki),2024,2028
+00350,Munkkivuori - Niemenmäki (Helsinki),2024,9914
+00360,Pajamäki (Helsinki),2024,1873
+00370,Reimarla (Helsinki),2024,6666
+00380,Pitäjänmäen yritysalue (Helsinki),2024,4741
+00390,Konala (Helsinki),2024,6594
+00400,Pohjois-Haaga (Helsinki),2024,9187
+00410,Malminkartano (Helsinki),2024,10016
+00420,Kannelmäki (Helsinki),2024,13973
+00430,Maununneva - Kuninkaantammi (Helsinki),2024,8691
+00440,Lassila (Helsinki),2024,4740
+00500,Sörnäinen - Harju (Helsinki),2024,11698
+00510,Alppila - Vallila (Helsinki),2024,9407
+00520,Itä- ja Keski-Pasila (Helsinki),2024,8732
+00530,Kallio (Helsinki),2024,17951
+00540,Kalasatama - Sompasaari (Helsinki),2024,6450
+00550,Vallila - Hermanni (Helsinki),2024,8808
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2024,13616
+00570,Kulosaari (Helsinki),2024,4193
+00580,Kalasatama - Kyläsaari (Helsinki),2024,8148
+00590,Kruunuvuorenranta (Helsinki),2024,4958
+00600,Koskela (Helsinki),2024,4722
+00610,Käpylä (Helsinki),2024,7993
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2024,3450
+00630,Maunula (Helsinki),2024,8536
+00640,Oulunkylä - Patola (Helsinki),2024,8719
+00650,Veräjämäki (Helsinki),2024,5145
+00660,Länsi-Pakila (Helsinki),2024,6974
+00670,Paloheinä (Helsinki),2024,5898
+00680,Itä-Pakila (Helsinki),2024,3610
+00690,Torpparinmäki (Helsinki),2024,2818
+00700,Malmi (Helsinki),2024,14539
+00710,Pihlajamäki - Viikinmäki (Helsinki),2024,13250
+00720,Pukinmäki (Helsinki),2024,9079
+00730,Tapanila (Helsinki),2024,11738
+00740,Siltamäki (Helsinki),2024,10514
+00750,Tapulikaupunki (Helsinki),2024,9389
+00760,Puistola - Heikinlaakso (Helsinki),2024,7453
+00770,Jakomäki - Alppikylä (Helsinki),2024,7367
+00780,Tapaninvainio (Helsinki),2024,6949
+00790,Viikki (Helsinki),2024,10588
+00800,Länsi-Herttoniemi (Helsinki),2024,8084
+00810,Herttoniemenranta (Helsinki),2024,11682
+00820,Roihuvuori (Helsinki),2024,7826
+00830,Tammisalo (Helsinki),2024,2329
+00840,Yliskylä (Helsinki),2024,8922
+00850,Jollas (Helsinki),2024,3092
+00860,Santahamina (Helsinki),2024,278
+00870,Gunillanmäki - Hevossalmi (Helsinki),2024,6666
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2024,1934
+00890,Östersundom (Helsinki),2024,1755
+00900,Puotinharju (Helsinki),2024,4302
+00910,Puotila (Helsinki),2024,6135
+00920,Myllypuro (Helsinki),2024,13535
+00930,Itäkeskus - Marjaniemi (Helsinki),2024,7175
+00940,Kontula - Vesala - Kivikko (Helsinki),2024,26432
+00950,Vartioharju (Helsinki),2024,6707
+00960,Pohjois-Vuosaari (Helsinki),2024,6954
+00970,Mellunmäki (Helsinki),2024,10777
+00980,Etelä-Vuosaari (Helsinki),2024,22693
+00990,Aurinkolahti (Helsinki),2024,9673

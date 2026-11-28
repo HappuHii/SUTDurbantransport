@@ -1,0 +1,1695 @@
+counter,year,own_postal_code,postal_code_included,area_role,median_disposable_income_eur,income_available
+Auroransilta,2014,00250,00100,adjacent,25607.0,True
+Auroransilta,2014,00250,00200,adjacent,25945.0,True
+Auroransilta,2014,00250,00240,adjacent,22224.0,True
+Auroransilta,2014,00250,00260,adjacent,25427.0,True
+Auroransilta,2014,00250,00270,adjacent,23397.0,True
+Auroransilta,2014,00250,00290,adjacent,27085.0,True
+Auroransilta,2014,00250,00330,adjacent,26686.0,True
+Auroransilta,2014,00250,00340,adjacent,32384.0,True
+Auroransilta,2014,00250,00510,adjacent,20798.0,True
+Auroransilta,2014,00250,00520,adjacent,20956.0,True
+Auroransilta,2014,00250,00530,adjacent,21300.0,True
+Auroransilta,2014,00250,00250,own,24332.0,True
+Auroransilta,2015,00250,00100,adjacent,25986.0,True
+Auroransilta,2015,00250,00200,adjacent,26153.0,True
+Auroransilta,2015,00250,00240,adjacent,22501.0,True
+Auroransilta,2015,00250,00260,adjacent,25499.0,True
+Auroransilta,2015,00250,00270,adjacent,23742.0,True
+Auroransilta,2015,00250,00290,adjacent,26642.0,True
+Auroransilta,2015,00250,00330,adjacent,27081.0,True
+Auroransilta,2015,00250,00340,adjacent,32520.0,True
+Auroransilta,2015,00250,00510,adjacent,21080.0,True
+Auroransilta,2015,00250,00520,adjacent,21249.0,True
+Auroransilta,2015,00250,00530,adjacent,21531.0,True
+Auroransilta,2015,00250,00250,own,24745.0,True
+Auroransilta,2016,00250,00100,adjacent,26642.0,True
+Auroransilta,2016,00250,00200,adjacent,26671.0,True
+Auroransilta,2016,00250,00240,adjacent,22600.0,True
+Auroransilta,2016,00250,00260,adjacent,25818.0,True
+Auroransilta,2016,00250,00270,adjacent,24057.0,True
+Auroransilta,2016,00250,00290,adjacent,27946.0,True
+Auroransilta,2016,00250,00330,adjacent,27409.0,True
+Auroransilta,2016,00250,00340,adjacent,32171.0,True
+Auroransilta,2016,00250,00510,adjacent,22230.0,True
+Auroransilta,2016,00250,00520,adjacent,21611.0,True
+Auroransilta,2016,00250,00530,adjacent,22058.0,True
+Auroransilta,2016,00250,00250,own,25197.0,True
+Auroransilta,2017,00250,00100,adjacent,27577.0,True
+Auroransilta,2017,00250,00200,adjacent,27378.0,True
+Auroransilta,2017,00250,00240,adjacent,23038.0,True
+Auroransilta,2017,00250,00260,adjacent,27025.0,True
+Auroransilta,2017,00250,00270,adjacent,24382.0,True
+Auroransilta,2017,00250,00290,adjacent,29092.0,True
+Auroransilta,2017,00250,00330,adjacent,27897.0,True
+Auroransilta,2017,00250,00340,adjacent,33281.0,True
+Auroransilta,2017,00250,00510,adjacent,22916.0,True
+Auroransilta,2017,00250,00520,adjacent,22344.0,True
+Auroransilta,2017,00250,00530,adjacent,22939.0,True
+Auroransilta,2017,00250,00250,own,25958.0,True
+Auroransilta,2018,00250,00100,adjacent,28694.0,True
+Auroransilta,2018,00250,00200,adjacent,28581.0,True
+Auroransilta,2018,00250,00240,adjacent,24146.0,True
+Auroransilta,2018,00250,00260,adjacent,28096.0,True
+Auroransilta,2018,00250,00270,adjacent,25312.0,True
+Auroransilta,2018,00250,00290,adjacent,29589.0,True
+Auroransilta,2018,00250,00330,adjacent,29135.0,True
+Auroransilta,2018,00250,00340,adjacent,33601.0,True
+Auroransilta,2018,00250,00510,adjacent,24021.0,True
+Auroransilta,2018,00250,00520,adjacent,23191.0,True
+Auroransilta,2018,00250,00530,adjacent,23784.0,True
+Auroransilta,2018,00250,00250,own,26636.0,True
+Auroransilta,2019,00250,00100,adjacent,29706.0,True
+Auroransilta,2019,00250,00200,adjacent,29703.0,True
+Auroransilta,2019,00250,00240,adjacent,25322.0,True
+Auroransilta,2019,00250,00260,adjacent,28959.0,True
+Auroransilta,2019,00250,00270,adjacent,26245.0,True
+Auroransilta,2019,00250,00290,adjacent,32443.0,True
+Auroransilta,2019,00250,00330,adjacent,30028.0,True
+Auroransilta,2019,00250,00340,adjacent,34641.0,True
+Auroransilta,2019,00250,00510,adjacent,25000.0,True
+Auroransilta,2019,00250,00520,adjacent,24333.0,True
+Auroransilta,2019,00250,00530,adjacent,24551.0,True
+Auroransilta,2019,00250,00250,own,27726.0,True
+Auroransilta,2020,00250,00100,adjacent,29258.0,True
+Auroransilta,2020,00250,00200,adjacent,29864.0,True
+Auroransilta,2020,00250,00240,adjacent,25607.0,True
+Auroransilta,2020,00250,00260,adjacent,28647.0,True
+Auroransilta,2020,00250,00270,adjacent,26461.0,True
+Auroransilta,2020,00250,00290,adjacent,31031.0,True
+Auroransilta,2020,00250,00330,adjacent,30423.0,True
+Auroransilta,2020,00250,00340,adjacent,34465.0,True
+Auroransilta,2020,00250,00510,adjacent,24667.0,True
+Auroransilta,2020,00250,00520,adjacent,25200.0,True
+Auroransilta,2020,00250,00530,adjacent,24099.0,True
+Auroransilta,2020,00250,00250,own,27627.0,True
+Auroransilta,2021,00250,00100,adjacent,30659.0,True
+Auroransilta,2021,00250,00200,adjacent,31067.0,True
+Auroransilta,2021,00250,00240,adjacent,26616.0,True
+Auroransilta,2021,00250,00260,adjacent,29899.0,True
+Auroransilta,2021,00250,00270,adjacent,27120.0,True
+Auroransilta,2021,00250,00290,adjacent,32243.0,True
+Auroransilta,2021,00250,00330,adjacent,31591.0,True
+Auroransilta,2021,00250,00340,adjacent,36661.0,True
+Auroransilta,2021,00250,00510,adjacent,25688.0,True
+Auroransilta,2021,00250,00520,adjacent,26729.0,True
+Auroransilta,2021,00250,00530,adjacent,24884.0,True
+Auroransilta,2021,00250,00250,own,28321.0,True
+Auroransilta,2022,00250,00100,adjacent,31186.0,True
+Auroransilta,2022,00250,00200,adjacent,32303.0,True
+Auroransilta,2022,00250,00240,adjacent,27703.0,True
+Auroransilta,2022,00250,00260,adjacent,31036.0,True
+Auroransilta,2022,00250,00270,adjacent,28455.0,True
+Auroransilta,2022,00250,00290,adjacent,32532.0,True
+Auroransilta,2022,00250,00330,adjacent,33029.0,True
+Auroransilta,2022,00250,00340,adjacent,38583.0,True
+Auroransilta,2022,00250,00510,adjacent,26761.0,True
+Auroransilta,2022,00250,00520,adjacent,27536.0,True
+Auroransilta,2022,00250,00530,adjacent,25920.0,True
+Auroransilta,2022,00250,00250,own,29419.0,True
+Auroransilta,2023,00250,00100,adjacent,32509.0,True
+Auroransilta,2023,00250,00200,adjacent,33780.0,True
+Auroransilta,2023,00250,00240,adjacent,29348.0,True
+Auroransilta,2023,00250,00260,adjacent,32342.0,True
+Auroransilta,2023,00250,00270,adjacent,30080.0,True
+Auroransilta,2023,00250,00290,adjacent,33565.0,True
+Auroransilta,2023,00250,00330,adjacent,34225.0,True
+Auroransilta,2023,00250,00340,adjacent,38705.0,True
+Auroransilta,2023,00250,00510,adjacent,27823.0,True
+Auroransilta,2023,00250,00520,adjacent,28836.0,True
+Auroransilta,2023,00250,00530,adjacent,27159.0,True
+Auroransilta,2023,00250,00250,own,30713.0,True
+Auroransilta,2024,00250,00100,adjacent,34408.0,True
+Auroransilta,2024,00250,00200,adjacent,35619.0,True
+Auroransilta,2024,00250,00240,adjacent,30182.0,True
+Auroransilta,2024,00250,00260,adjacent,33827.0,True
+Auroransilta,2024,00250,00270,adjacent,31224.0,True
+Auroransilta,2024,00250,00290,adjacent,33907.0,True
+Auroransilta,2024,00250,00330,adjacent,36005.0,True
+Auroransilta,2024,00250,00340,adjacent,40673.0,True
+Auroransilta,2024,00250,00510,adjacent,28727.0,True
+Auroransilta,2024,00250,00520,adjacent,29589.0,True
+Auroransilta,2024,00250,00530,adjacent,28216.0,True
+Auroransilta,2024,00250,00250,own,32339.0,True
+Baana,2014,00100,00120,adjacent,26219.0,True
+Baana,2014,00100,00130,adjacent,28113.0,True
+Baana,2014,00100,00170,adjacent,27199.0,True
+Baana,2014,00100,00180,adjacent,23902.0,True
+Baana,2014,00100,00200,adjacent,25945.0,True
+Baana,2014,00100,00250,adjacent,24332.0,True
+Baana,2014,00100,00260,adjacent,25427.0,True
+Baana,2014,00100,00530,adjacent,21300.0,True
+Baana,2014,00100,00100,own,25607.0,True
+Baana,2015,00100,00120,adjacent,26284.0,True
+Baana,2015,00100,00130,adjacent,28357.0,True
+Baana,2015,00100,00170,adjacent,27358.0,True
+Baana,2015,00100,00180,adjacent,24243.0,True
+Baana,2015,00100,00200,adjacent,26153.0,True
+Baana,2015,00100,00250,adjacent,24745.0,True
+Baana,2015,00100,00260,adjacent,25499.0,True
+Baana,2015,00100,00530,adjacent,21531.0,True
+Baana,2015,00100,00100,own,25986.0,True
+Baana,2016,00100,00120,adjacent,27107.0,True
+Baana,2016,00100,00130,adjacent,28641.0,True
+Baana,2016,00100,00170,adjacent,27846.0,True
+Baana,2016,00100,00180,adjacent,24898.0,True
+Baana,2016,00100,00200,adjacent,26671.0,True
+Baana,2016,00100,00250,adjacent,25197.0,True
+Baana,2016,00100,00260,adjacent,25818.0,True
+Baana,2016,00100,00530,adjacent,22058.0,True
+Baana,2016,00100,00100,own,26642.0,True
+Baana,2017,00100,00120,adjacent,27518.0,True
+Baana,2017,00100,00130,adjacent,30479.0,True
+Baana,2017,00100,00170,adjacent,28489.0,True
+Baana,2017,00100,00180,adjacent,25492.0,True
+Baana,2017,00100,00200,adjacent,27378.0,True
+Baana,2017,00100,00250,adjacent,25958.0,True
+Baana,2017,00100,00260,adjacent,27025.0,True
+Baana,2017,00100,00530,adjacent,22939.0,True
+Baana,2017,00100,00100,own,27577.0,True
+Baana,2018,00100,00120,adjacent,28726.0,True
+Baana,2018,00100,00130,adjacent,32121.0,True
+Baana,2018,00100,00170,adjacent,29627.0,True
+Baana,2018,00100,00180,adjacent,26340.0,True
+Baana,2018,00100,00200,adjacent,28581.0,True
+Baana,2018,00100,00250,adjacent,26636.0,True
+Baana,2018,00100,00260,adjacent,28096.0,True
+Baana,2018,00100,00530,adjacent,23784.0,True
+Baana,2018,00100,00100,own,28694.0,True
+Baana,2019,00100,00120,adjacent,29816.0,True
+Baana,2019,00100,00130,adjacent,32894.0,True
+Baana,2019,00100,00170,adjacent,30720.0,True
+Baana,2019,00100,00180,adjacent,27075.0,True
+Baana,2019,00100,00200,adjacent,29703.0,True
+Baana,2019,00100,00250,adjacent,27726.0,True
+Baana,2019,00100,00260,adjacent,28959.0,True
+Baana,2019,00100,00530,adjacent,24551.0,True
+Baana,2019,00100,00100,own,29706.0,True
+Baana,2020,00100,00120,adjacent,29684.0,True
+Baana,2020,00100,00130,adjacent,31558.0,True
+Baana,2020,00100,00170,adjacent,30591.0,True
+Baana,2020,00100,00180,adjacent,26765.0,True
+Baana,2020,00100,00200,adjacent,29864.0,True
+Baana,2020,00100,00250,adjacent,27627.0,True
+Baana,2020,00100,00260,adjacent,28647.0,True
+Baana,2020,00100,00530,adjacent,24099.0,True
+Baana,2020,00100,00100,own,29258.0,True
+Baana,2021,00100,00120,adjacent,30668.0,True
+Baana,2021,00100,00130,adjacent,34786.0,True
+Baana,2021,00100,00170,adjacent,31048.0,True
+Baana,2021,00100,00180,adjacent,27306.0,True
+Baana,2021,00100,00200,adjacent,31067.0,True
+Baana,2021,00100,00250,adjacent,28321.0,True
+Baana,2021,00100,00260,adjacent,29899.0,True
+Baana,2021,00100,00530,adjacent,24884.0,True
+Baana,2021,00100,00100,own,30659.0,True
+Baana,2022,00100,00120,adjacent,32491.0,True
+Baana,2022,00100,00130,adjacent,35684.0,True
+Baana,2022,00100,00170,adjacent,32359.0,True
+Baana,2022,00100,00180,adjacent,28458.0,True
+Baana,2022,00100,00200,adjacent,32303.0,True
+Baana,2022,00100,00250,adjacent,29419.0,True
+Baana,2022,00100,00260,adjacent,31036.0,True
+Baana,2022,00100,00530,adjacent,25920.0,True
+Baana,2022,00100,00100,own,31186.0,True
+Baana,2023,00100,00120,adjacent,33557.0,True
+Baana,2023,00100,00130,adjacent,35917.0,True
+Baana,2023,00100,00170,adjacent,33593.0,True
+Baana,2023,00100,00180,adjacent,29759.0,True
+Baana,2023,00100,00200,adjacent,33780.0,True
+Baana,2023,00100,00250,adjacent,30713.0,True
+Baana,2023,00100,00260,adjacent,32342.0,True
+Baana,2023,00100,00530,adjacent,27159.0,True
+Baana,2023,00100,00100,own,32509.0,True
+Baana,2024,00100,00120,adjacent,35106.0,True
+Baana,2024,00100,00130,adjacent,38690.0,True
+Baana,2024,00100,00170,adjacent,35405.0,True
+Baana,2024,00100,00180,adjacent,30624.0,True
+Baana,2024,00100,00200,adjacent,35619.0,True
+Baana,2024,00100,00250,adjacent,32339.0,True
+Baana,2024,00100,00260,adjacent,33827.0,True
+Baana,2024,00100,00530,adjacent,28216.0,True
+Baana,2024,00100,00100,own,34408.0,True
+Eteläesplanadi,2014,00130,00100,adjacent,25607.0,True
+Eteläesplanadi,2014,00130,00120,adjacent,26219.0,True
+Eteläesplanadi,2014,00130,00140,adjacent,27597.0,True
+Eteläesplanadi,2014,00130,00160,adjacent,26665.0,True
+Eteläesplanadi,2014,00130,00170,adjacent,27199.0,True
+Eteläesplanadi,2014,00130,00130,own,28113.0,True
+Eteläesplanadi,2015,00130,00100,adjacent,25986.0,True
+Eteläesplanadi,2015,00130,00120,adjacent,26284.0,True
+Eteläesplanadi,2015,00130,00140,adjacent,27696.0,True
+Eteläesplanadi,2015,00130,00160,adjacent,27188.0,True
+Eteläesplanadi,2015,00130,00170,adjacent,27358.0,True
+Eteläesplanadi,2015,00130,00130,own,28357.0,True
+Eteläesplanadi,2016,00130,00100,adjacent,26642.0,True
+Eteläesplanadi,2016,00130,00120,adjacent,27107.0,True
+Eteläesplanadi,2016,00130,00140,adjacent,28114.0,True
+Eteläesplanadi,2016,00130,00160,adjacent,27264.0,True
+Eteläesplanadi,2016,00130,00170,adjacent,27846.0,True
+Eteläesplanadi,2016,00130,00130,own,28641.0,True
+Eteläesplanadi,2017,00130,00100,adjacent,27577.0,True
+Eteläesplanadi,2017,00130,00120,adjacent,27518.0,True
+Eteläesplanadi,2017,00130,00140,adjacent,29439.0,True
+Eteläesplanadi,2017,00130,00160,adjacent,28092.0,True
+Eteläesplanadi,2017,00130,00170,adjacent,28489.0,True
+Eteläesplanadi,2017,00130,00130,own,30479.0,True
+Eteläesplanadi,2018,00130,00100,adjacent,28694.0,True
+Eteläesplanadi,2018,00130,00120,adjacent,28726.0,True
+Eteläesplanadi,2018,00130,00140,adjacent,30411.0,True
+Eteläesplanadi,2018,00130,00160,adjacent,28971.0,True
+Eteläesplanadi,2018,00130,00170,adjacent,29627.0,True
+Eteläesplanadi,2018,00130,00130,own,32121.0,True
+Eteläesplanadi,2019,00130,00100,adjacent,29706.0,True
+Eteläesplanadi,2019,00130,00120,adjacent,29816.0,True
+Eteläesplanadi,2019,00130,00140,adjacent,31718.0,True
+Eteläesplanadi,2019,00130,00160,adjacent,30168.0,True
+Eteläesplanadi,2019,00130,00170,adjacent,30720.0,True
+Eteläesplanadi,2019,00130,00130,own,32894.0,True
+Eteläesplanadi,2020,00130,00100,adjacent,29258.0,True
+Eteläesplanadi,2020,00130,00120,adjacent,29684.0,True
+Eteläesplanadi,2020,00130,00140,adjacent,31333.0,True
+Eteläesplanadi,2020,00130,00160,adjacent,30270.0,True
+Eteläesplanadi,2020,00130,00170,adjacent,30591.0,True
+Eteläesplanadi,2020,00130,00130,own,31558.0,True
+Eteläesplanadi,2021,00130,00100,adjacent,30659.0,True
+Eteläesplanadi,2021,00130,00120,adjacent,30668.0,True
+Eteläesplanadi,2021,00130,00140,adjacent,32537.0,True
+Eteläesplanadi,2021,00130,00160,adjacent,30520.0,True
+Eteläesplanadi,2021,00130,00170,adjacent,31048.0,True
+Eteläesplanadi,2021,00130,00130,own,34786.0,True
+Eteläesplanadi,2022,00130,00100,adjacent,31186.0,True
+Eteläesplanadi,2022,00130,00120,adjacent,32491.0,True
+Eteläesplanadi,2022,00130,00140,adjacent,33228.0,True
+Eteläesplanadi,2022,00130,00160,adjacent,31641.0,True
+Eteläesplanadi,2022,00130,00170,adjacent,32359.0,True
+Eteläesplanadi,2022,00130,00130,own,35684.0,True
+Eteläesplanadi,2023,00130,00100,adjacent,32509.0,True
+Eteläesplanadi,2023,00130,00120,adjacent,33557.0,True
+Eteläesplanadi,2023,00130,00140,adjacent,34775.0,True
+Eteläesplanadi,2023,00130,00160,adjacent,33207.0,True
+Eteläesplanadi,2023,00130,00170,adjacent,33593.0,True
+Eteläesplanadi,2023,00130,00130,own,35917.0,True
+Eteläesplanadi,2024,00130,00100,adjacent,34408.0,True
+Eteläesplanadi,2024,00130,00120,adjacent,35106.0,True
+Eteläesplanadi,2024,00130,00140,adjacent,36332.0,True
+Eteläesplanadi,2024,00130,00160,adjacent,34808.0,True
+Eteläesplanadi,2024,00130,00170,adjacent,35405.0,True
+Eteläesplanadi,2024,00130,00130,own,38690.0,True
+Hesperian puisto/Ooppera,2014,00260,00100,adjacent,25607.0,True
+Hesperian puisto/Ooppera,2014,00260,00250,adjacent,24332.0,True
+Hesperian puisto/Ooppera,2014,00260,00530,adjacent,21300.0,True
+Hesperian puisto/Ooppera,2014,00260,00260,own,25427.0,True
+Hesperian puisto/Ooppera,2015,00260,00100,adjacent,25986.0,True
+Hesperian puisto/Ooppera,2015,00260,00250,adjacent,24745.0,True
+Hesperian puisto/Ooppera,2015,00260,00530,adjacent,21531.0,True
+Hesperian puisto/Ooppera,2015,00260,00260,own,25499.0,True
+Hesperian puisto/Ooppera,2016,00260,00100,adjacent,26642.0,True
+Hesperian puisto/Ooppera,2016,00260,00250,adjacent,25197.0,True
+Hesperian puisto/Ooppera,2016,00260,00530,adjacent,22058.0,True
+Hesperian puisto/Ooppera,2016,00260,00260,own,25818.0,True
+Hesperian puisto/Ooppera,2017,00260,00100,adjacent,27577.0,True
+Hesperian puisto/Ooppera,2017,00260,00250,adjacent,25958.0,True
+Hesperian puisto/Ooppera,2017,00260,00530,adjacent,22939.0,True
+Hesperian puisto/Ooppera,2017,00260,00260,own,27025.0,True
+Hesperian puisto/Ooppera,2018,00260,00100,adjacent,28694.0,True
+Hesperian puisto/Ooppera,2018,00260,00250,adjacent,26636.0,True
+Hesperian puisto/Ooppera,2018,00260,00530,adjacent,23784.0,True
+Hesperian puisto/Ooppera,2018,00260,00260,own,28096.0,True
+Hesperian puisto/Ooppera,2019,00260,00100,adjacent,29706.0,True
+Hesperian puisto/Ooppera,2019,00260,00250,adjacent,27726.0,True
+Hesperian puisto/Ooppera,2019,00260,00530,adjacent,24551.0,True
+Hesperian puisto/Ooppera,2019,00260,00260,own,28959.0,True
+Hesperian puisto/Ooppera,2020,00260,00100,adjacent,29258.0,True
+Hesperian puisto/Ooppera,2020,00260,00250,adjacent,27627.0,True
+Hesperian puisto/Ooppera,2020,00260,00530,adjacent,24099.0,True
+Hesperian puisto/Ooppera,2020,00260,00260,own,28647.0,True
+Hesperian puisto/Ooppera,2021,00260,00100,adjacent,30659.0,True
+Hesperian puisto/Ooppera,2021,00260,00250,adjacent,28321.0,True
+Hesperian puisto/Ooppera,2021,00260,00530,adjacent,24884.0,True
+Hesperian puisto/Ooppera,2021,00260,00260,own,29899.0,True
+Hesperian puisto/Ooppera,2022,00260,00100,adjacent,31186.0,True
+Hesperian puisto/Ooppera,2022,00260,00250,adjacent,29419.0,True
+Hesperian puisto/Ooppera,2022,00260,00530,adjacent,25920.0,True
+Hesperian puisto/Ooppera,2022,00260,00260,own,31036.0,True
+Hesperian puisto/Ooppera,2023,00260,00100,adjacent,32509.0,True
+Hesperian puisto/Ooppera,2023,00260,00250,adjacent,30713.0,True
+Hesperian puisto/Ooppera,2023,00260,00530,adjacent,27159.0,True
+Hesperian puisto/Ooppera,2023,00260,00260,own,32342.0,True
+Hesperian puisto/Ooppera,2024,00260,00100,adjacent,34408.0,True
+Hesperian puisto/Ooppera,2024,00260,00250,adjacent,32339.0,True
+Hesperian puisto/Ooppera,2024,00260,00530,adjacent,28216.0,True
+Hesperian puisto/Ooppera,2024,00260,00260,own,33827.0,True
+Huopalahti (asema),2014,00320,00230,adjacent,,False
+Huopalahti (asema),2014,00320,00300,adjacent,23612.0,True
+Huopalahti (asema),2014,00320,00310,adjacent,23344.0,True
+Huopalahti (asema),2014,00320,00350,adjacent,22893.0,True
+Huopalahti (asema),2014,00320,00370,adjacent,22716.0,True
+Huopalahti (asema),2014,00320,00380,adjacent,23191.0,True
+Huopalahti (asema),2014,00320,00400,adjacent,20504.0,True
+Huopalahti (asema),2014,00320,00440,adjacent,21070.0,True
+Huopalahti (asema),2014,00320,00620,adjacent,24099.0,True
+Huopalahti (asema),2014,00320,00320,own,23136.0,True
+Huopalahti (asema),2015,00320,00230,adjacent,,False
+Huopalahti (asema),2015,00320,00300,adjacent,23736.0,True
+Huopalahti (asema),2015,00320,00310,adjacent,23346.0,True
+Huopalahti (asema),2015,00320,00350,adjacent,23383.0,True
+Huopalahti (asema),2015,00320,00370,adjacent,22751.0,True
+Huopalahti (asema),2015,00320,00380,adjacent,23384.0,True
+Huopalahti (asema),2015,00320,00400,adjacent,20909.0,True
+Huopalahti (asema),2015,00320,00440,adjacent,21435.0,True
+Huopalahti (asema),2015,00320,00620,adjacent,24457.0,True
+Huopalahti (asema),2015,00320,00320,own,23266.0,True
+Huopalahti (asema),2016,00320,00230,adjacent,,False
+Huopalahti (asema),2016,00320,00300,adjacent,24120.0,True
+Huopalahti (asema),2016,00320,00310,adjacent,23744.0,True
+Huopalahti (asema),2016,00320,00350,adjacent,23811.0,True
+Huopalahti (asema),2016,00320,00370,adjacent,22813.0,True
+Huopalahti (asema),2016,00320,00380,adjacent,23516.0,True
+Huopalahti (asema),2016,00320,00400,adjacent,21185.0,True
+Huopalahti (asema),2016,00320,00440,adjacent,21449.0,True
+Huopalahti (asema),2016,00320,00620,adjacent,25230.0,True
+Huopalahti (asema),2016,00320,00320,own,23841.0,True
+Huopalahti (asema),2017,00320,00230,adjacent,,False
+Huopalahti (asema),2017,00320,00300,adjacent,24187.0,True
+Huopalahti (asema),2017,00320,00310,adjacent,24419.0,True
+Huopalahti (asema),2017,00320,00350,adjacent,24176.0,True
+Huopalahti (asema),2017,00320,00370,adjacent,23333.0,True
+Huopalahti (asema),2017,00320,00380,adjacent,24047.0,True
+Huopalahti (asema),2017,00320,00400,adjacent,21470.0,True
+Huopalahti (asema),2017,00320,00440,adjacent,22065.0,True
+Huopalahti (asema),2017,00320,00620,adjacent,24966.0,True
+Huopalahti (asema),2017,00320,00320,own,24399.0,True
+Huopalahti (asema),2018,00320,00230,adjacent,,False
+Huopalahti (asema),2018,00320,00300,adjacent,24733.0,True
+Huopalahti (asema),2018,00320,00310,adjacent,24805.0,True
+Huopalahti (asema),2018,00320,00350,adjacent,25182.0,True
+Huopalahti (asema),2018,00320,00370,adjacent,23930.0,True
+Huopalahti (asema),2018,00320,00380,adjacent,24334.0,True
+Huopalahti (asema),2018,00320,00400,adjacent,22152.0,True
+Huopalahti (asema),2018,00320,00440,adjacent,22781.0,True
+Huopalahti (asema),2018,00320,00620,adjacent,26581.0,True
+Huopalahti (asema),2018,00320,00320,own,25297.0,True
+Huopalahti (asema),2019,00320,00230,adjacent,,False
+Huopalahti (asema),2019,00320,00300,adjacent,25499.0,True
+Huopalahti (asema),2019,00320,00310,adjacent,24998.0,True
+Huopalahti (asema),2019,00320,00350,adjacent,25879.0,True
+Huopalahti (asema),2019,00320,00370,adjacent,24608.0,True
+Huopalahti (asema),2019,00320,00380,adjacent,25110.0,True
+Huopalahti (asema),2019,00320,00400,adjacent,22870.0,True
+Huopalahti (asema),2019,00320,00440,adjacent,24153.0,True
+Huopalahti (asema),2019,00320,00620,adjacent,27418.0,True
+Huopalahti (asema),2019,00320,00320,own,26496.0,True
+Huopalahti (asema),2020,00320,00230,adjacent,,False
+Huopalahti (asema),2020,00320,00300,adjacent,25549.0,True
+Huopalahti (asema),2020,00320,00310,adjacent,25047.0,True
+Huopalahti (asema),2020,00320,00350,adjacent,26348.0,True
+Huopalahti (asema),2020,00320,00370,adjacent,25133.0,True
+Huopalahti (asema),2020,00320,00380,adjacent,25697.0,True
+Huopalahti (asema),2020,00320,00400,adjacent,22750.0,True
+Huopalahti (asema),2020,00320,00440,adjacent,23842.0,True
+Huopalahti (asema),2020,00320,00620,adjacent,27748.0,True
+Huopalahti (asema),2020,00320,00320,own,26541.0,True
+Huopalahti (asema),2021,00320,00230,adjacent,,False
+Huopalahti (asema),2021,00320,00300,adjacent,25981.0,True
+Huopalahti (asema),2021,00320,00310,adjacent,26720.0,True
+Huopalahti (asema),2021,00320,00350,adjacent,27138.0,True
+Huopalahti (asema),2021,00320,00370,adjacent,25767.0,True
+Huopalahti (asema),2021,00320,00380,adjacent,26072.0,True
+Huopalahti (asema),2021,00320,00400,adjacent,23490.0,True
+Huopalahti (asema),2021,00320,00440,adjacent,24470.0,True
+Huopalahti (asema),2021,00320,00620,adjacent,28724.0,True
+Huopalahti (asema),2021,00320,00320,own,27524.0,True
+Huopalahti (asema),2022,00320,00230,adjacent,,False
+Huopalahti (asema),2022,00320,00300,adjacent,27364.0,True
+Huopalahti (asema),2022,00320,00310,adjacent,27644.0,True
+Huopalahti (asema),2022,00320,00350,adjacent,28171.0,True
+Huopalahti (asema),2022,00320,00370,adjacent,26331.0,True
+Huopalahti (asema),2022,00320,00380,adjacent,26855.0,True
+Huopalahti (asema),2022,00320,00400,adjacent,25011.0,True
+Huopalahti (asema),2022,00320,00440,adjacent,25009.0,True
+Huopalahti (asema),2022,00320,00620,adjacent,30102.0,True
+Huopalahti (asema),2022,00320,00320,own,28411.0,True
+Huopalahti (asema),2023,00320,00230,adjacent,,False
+Huopalahti (asema),2023,00320,00300,adjacent,28066.0,True
+Huopalahti (asema),2023,00320,00310,adjacent,29628.0,True
+Huopalahti (asema),2023,00320,00350,adjacent,29412.0,True
+Huopalahti (asema),2023,00320,00370,adjacent,27221.0,True
+Huopalahti (asema),2023,00320,00380,adjacent,28058.0,True
+Huopalahti (asema),2023,00320,00400,adjacent,26034.0,True
+Huopalahti (asema),2023,00320,00440,adjacent,26573.0,True
+Huopalahti (asema),2023,00320,00620,adjacent,30924.0,True
+Huopalahti (asema),2023,00320,00320,own,29788.0,True
+Huopalahti (asema),2024,00320,00230,adjacent,,False
+Huopalahti (asema),2024,00320,00300,adjacent,29037.0,True
+Huopalahti (asema),2024,00320,00310,adjacent,30188.0,True
+Huopalahti (asema),2024,00320,00350,adjacent,30611.0,True
+Huopalahti (asema),2024,00320,00370,adjacent,28411.0,True
+Huopalahti (asema),2024,00320,00380,adjacent,29048.0,True
+Huopalahti (asema),2024,00320,00400,adjacent,26909.0,True
+Huopalahti (asema),2024,00320,00440,adjacent,27029.0,True
+Huopalahti (asema),2024,00320,00620,adjacent,32683.0,True
+Huopalahti (asema),2024,00320,00320,own,31333.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00120,adjacent,26219.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00130,adjacent,28113.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00170,adjacent,27199.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00180,adjacent,23902.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00200,adjacent,25945.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00250,adjacent,24332.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00260,adjacent,25427.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00530,adjacent,21300.0,True
+Kaisaniemi/Eläintarhanlahti,2014,00100,00100,own,25607.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00120,adjacent,26284.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00130,adjacent,28357.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00170,adjacent,27358.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00180,adjacent,24243.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00200,adjacent,26153.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00250,adjacent,24745.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00260,adjacent,25499.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00530,adjacent,21531.0,True
+Kaisaniemi/Eläintarhanlahti,2015,00100,00100,own,25986.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00120,adjacent,27107.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00130,adjacent,28641.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00170,adjacent,27846.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00180,adjacent,24898.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00200,adjacent,26671.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00250,adjacent,25197.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00260,adjacent,25818.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00530,adjacent,22058.0,True
+Kaisaniemi/Eläintarhanlahti,2016,00100,00100,own,26642.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00120,adjacent,27518.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00130,adjacent,30479.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00170,adjacent,28489.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00180,adjacent,25492.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00200,adjacent,27378.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00250,adjacent,25958.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00260,adjacent,27025.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00530,adjacent,22939.0,True
+Kaisaniemi/Eläintarhanlahti,2017,00100,00100,own,27577.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00120,adjacent,28726.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00130,adjacent,32121.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00170,adjacent,29627.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00180,adjacent,26340.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00200,adjacent,28581.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00250,adjacent,26636.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00260,adjacent,28096.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00530,adjacent,23784.0,True
+Kaisaniemi/Eläintarhanlahti,2018,00100,00100,own,28694.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00120,adjacent,29816.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00130,adjacent,32894.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00170,adjacent,30720.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00180,adjacent,27075.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00200,adjacent,29703.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00250,adjacent,27726.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00260,adjacent,28959.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00530,adjacent,24551.0,True
+Kaisaniemi/Eläintarhanlahti,2019,00100,00100,own,29706.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00120,adjacent,29684.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00130,adjacent,31558.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00170,adjacent,30591.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00180,adjacent,26765.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00200,adjacent,29864.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00250,adjacent,27627.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00260,adjacent,28647.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00530,adjacent,24099.0,True
+Kaisaniemi/Eläintarhanlahti,2020,00100,00100,own,29258.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00120,adjacent,30668.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00130,adjacent,34786.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00170,adjacent,31048.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00180,adjacent,27306.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00200,adjacent,31067.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00250,adjacent,28321.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00260,adjacent,29899.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00530,adjacent,24884.0,True
+Kaisaniemi/Eläintarhanlahti,2021,00100,00100,own,30659.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00120,adjacent,32491.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00130,adjacent,35684.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00170,adjacent,32359.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00180,adjacent,28458.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00200,adjacent,32303.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00250,adjacent,29419.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00260,adjacent,31036.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00530,adjacent,25920.0,True
+Kaisaniemi/Eläintarhanlahti,2022,00100,00100,own,31186.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00120,adjacent,33557.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00130,adjacent,35917.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00170,adjacent,33593.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00180,adjacent,29759.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00200,adjacent,33780.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00250,adjacent,30713.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00260,adjacent,32342.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00530,adjacent,27159.0,True
+Kaisaniemi/Eläintarhanlahti,2023,00100,00100,own,32509.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00120,adjacent,35106.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00130,adjacent,38690.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00170,adjacent,35405.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00180,adjacent,30624.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00200,adjacent,35619.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00250,adjacent,32339.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00260,adjacent,33827.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00530,adjacent,28216.0,True
+Kaisaniemi/Eläintarhanlahti,2024,00100,00100,own,34408.0,True
+Kaivokatu,2014,00100,00120,adjacent,26219.0,True
+Kaivokatu,2014,00100,00130,adjacent,28113.0,True
+Kaivokatu,2014,00100,00170,adjacent,27199.0,True
+Kaivokatu,2014,00100,00180,adjacent,23902.0,True
+Kaivokatu,2014,00100,00200,adjacent,25945.0,True
+Kaivokatu,2014,00100,00250,adjacent,24332.0,True
+Kaivokatu,2014,00100,00260,adjacent,25427.0,True
+Kaivokatu,2014,00100,00530,adjacent,21300.0,True
+Kaivokatu,2014,00100,00100,own,25607.0,True
+Kaivokatu,2015,00100,00120,adjacent,26284.0,True
+Kaivokatu,2015,00100,00130,adjacent,28357.0,True
+Kaivokatu,2015,00100,00170,adjacent,27358.0,True
+Kaivokatu,2015,00100,00180,adjacent,24243.0,True
+Kaivokatu,2015,00100,00200,adjacent,26153.0,True
+Kaivokatu,2015,00100,00250,adjacent,24745.0,True
+Kaivokatu,2015,00100,00260,adjacent,25499.0,True
+Kaivokatu,2015,00100,00530,adjacent,21531.0,True
+Kaivokatu,2015,00100,00100,own,25986.0,True
+Kaivokatu,2016,00100,00120,adjacent,27107.0,True
+Kaivokatu,2016,00100,00130,adjacent,28641.0,True
+Kaivokatu,2016,00100,00170,adjacent,27846.0,True
+Kaivokatu,2016,00100,00180,adjacent,24898.0,True
+Kaivokatu,2016,00100,00200,adjacent,26671.0,True
+Kaivokatu,2016,00100,00250,adjacent,25197.0,True
+Kaivokatu,2016,00100,00260,adjacent,25818.0,True
+Kaivokatu,2016,00100,00530,adjacent,22058.0,True
+Kaivokatu,2016,00100,00100,own,26642.0,True
+Kaivokatu,2017,00100,00120,adjacent,27518.0,True
+Kaivokatu,2017,00100,00130,adjacent,30479.0,True
+Kaivokatu,2017,00100,00170,adjacent,28489.0,True
+Kaivokatu,2017,00100,00180,adjacent,25492.0,True
+Kaivokatu,2017,00100,00200,adjacent,27378.0,True
+Kaivokatu,2017,00100,00250,adjacent,25958.0,True
+Kaivokatu,2017,00100,00260,adjacent,27025.0,True
+Kaivokatu,2017,00100,00530,adjacent,22939.0,True
+Kaivokatu,2017,00100,00100,own,27577.0,True
+Kaivokatu,2018,00100,00120,adjacent,28726.0,True
+Kaivokatu,2018,00100,00130,adjacent,32121.0,True
+Kaivokatu,2018,00100,00170,adjacent,29627.0,True
+Kaivokatu,2018,00100,00180,adjacent,26340.0,True
+Kaivokatu,2018,00100,00200,adjacent,28581.0,True
+Kaivokatu,2018,00100,00250,adjacent,26636.0,True
+Kaivokatu,2018,00100,00260,adjacent,28096.0,True
+Kaivokatu,2018,00100,00530,adjacent,23784.0,True
+Kaivokatu,2018,00100,00100,own,28694.0,True
+Kaivokatu,2019,00100,00120,adjacent,29816.0,True
+Kaivokatu,2019,00100,00130,adjacent,32894.0,True
+Kaivokatu,2019,00100,00170,adjacent,30720.0,True
+Kaivokatu,2019,00100,00180,adjacent,27075.0,True
+Kaivokatu,2019,00100,00200,adjacent,29703.0,True
+Kaivokatu,2019,00100,00250,adjacent,27726.0,True
+Kaivokatu,2019,00100,00260,adjacent,28959.0,True
+Kaivokatu,2019,00100,00530,adjacent,24551.0,True
+Kaivokatu,2019,00100,00100,own,29706.0,True
+Kaivokatu,2020,00100,00120,adjacent,29684.0,True
+Kaivokatu,2020,00100,00130,adjacent,31558.0,True
+Kaivokatu,2020,00100,00170,adjacent,30591.0,True
+Kaivokatu,2020,00100,00180,adjacent,26765.0,True
+Kaivokatu,2020,00100,00200,adjacent,29864.0,True
+Kaivokatu,2020,00100,00250,adjacent,27627.0,True
+Kaivokatu,2020,00100,00260,adjacent,28647.0,True
+Kaivokatu,2020,00100,00530,adjacent,24099.0,True
+Kaivokatu,2020,00100,00100,own,29258.0,True
+Kaivokatu,2021,00100,00120,adjacent,30668.0,True
+Kaivokatu,2021,00100,00130,adjacent,34786.0,True
+Kaivokatu,2021,00100,00170,adjacent,31048.0,True
+Kaivokatu,2021,00100,00180,adjacent,27306.0,True
+Kaivokatu,2021,00100,00200,adjacent,31067.0,True
+Kaivokatu,2021,00100,00250,adjacent,28321.0,True
+Kaivokatu,2021,00100,00260,adjacent,29899.0,True
+Kaivokatu,2021,00100,00530,adjacent,24884.0,True
+Kaivokatu,2021,00100,00100,own,30659.0,True
+Kaivokatu,2022,00100,00120,adjacent,32491.0,True
+Kaivokatu,2022,00100,00130,adjacent,35684.0,True
+Kaivokatu,2022,00100,00170,adjacent,32359.0,True
+Kaivokatu,2022,00100,00180,adjacent,28458.0,True
+Kaivokatu,2022,00100,00200,adjacent,32303.0,True
+Kaivokatu,2022,00100,00250,adjacent,29419.0,True
+Kaivokatu,2022,00100,00260,adjacent,31036.0,True
+Kaivokatu,2022,00100,00530,adjacent,25920.0,True
+Kaivokatu,2022,00100,00100,own,31186.0,True
+Kaivokatu,2023,00100,00120,adjacent,33557.0,True
+Kaivokatu,2023,00100,00130,adjacent,35917.0,True
+Kaivokatu,2023,00100,00170,adjacent,33593.0,True
+Kaivokatu,2023,00100,00180,adjacent,29759.0,True
+Kaivokatu,2023,00100,00200,adjacent,33780.0,True
+Kaivokatu,2023,00100,00250,adjacent,30713.0,True
+Kaivokatu,2023,00100,00260,adjacent,32342.0,True
+Kaivokatu,2023,00100,00530,adjacent,27159.0,True
+Kaivokatu,2023,00100,00100,own,32509.0,True
+Kaivokatu,2024,00100,00120,adjacent,35106.0,True
+Kaivokatu,2024,00100,00130,adjacent,38690.0,True
+Kaivokatu,2024,00100,00170,adjacent,35405.0,True
+Kaivokatu,2024,00100,00180,adjacent,30624.0,True
+Kaivokatu,2024,00100,00200,adjacent,35619.0,True
+Kaivokatu,2024,00100,00250,adjacent,32339.0,True
+Kaivokatu,2024,00100,00260,adjacent,33827.0,True
+Kaivokatu,2024,00100,00530,adjacent,28216.0,True
+Kaivokatu,2024,00100,00100,own,34408.0,True
+Kulosaaren silta et.,2014,00570,00160,adjacent,26665.0,True
+Kulosaaren silta et.,2014,00570,00170,adjacent,27199.0,True
+Kulosaaren silta et.,2014,00570,00540,adjacent,22533.0,True
+Kulosaaren silta et.,2014,00570,00580,adjacent,23383.0,True
+Kulosaaren silta et.,2014,00570,00590,adjacent,32443.0,True
+Kulosaaren silta et.,2014,00570,00810,adjacent,23324.0,True
+Kulosaaren silta et.,2014,00570,00570,own,27050.0,True
+Kulosaaren silta et.,2015,00570,00160,adjacent,27188.0,True
+Kulosaaren silta et.,2015,00570,00170,adjacent,27358.0,True
+Kulosaaren silta et.,2015,00570,00540,adjacent,24339.0,True
+Kulosaaren silta et.,2015,00570,00580,adjacent,22858.0,True
+Kulosaaren silta et.,2015,00570,00590,adjacent,31935.0,True
+Kulosaaren silta et.,2015,00570,00810,adjacent,23560.0,True
+Kulosaaren silta et.,2015,00570,00570,own,27184.0,True
+Kulosaaren silta et.,2016,00570,00160,adjacent,27264.0,True
+Kulosaaren silta et.,2016,00570,00170,adjacent,27846.0,True
+Kulosaaren silta et.,2016,00570,00540,adjacent,25322.0,True
+Kulosaaren silta et.,2016,00570,00580,adjacent,23107.0,True
+Kulosaaren silta et.,2016,00570,00590,adjacent,26485.0,True
+Kulosaaren silta et.,2016,00570,00810,adjacent,23694.0,True
+Kulosaaren silta et.,2016,00570,00570,own,27294.0,True
+Kulosaaren silta et.,2017,00570,00160,adjacent,28092.0,True
+Kulosaaren silta et.,2017,00570,00170,adjacent,28489.0,True
+Kulosaaren silta et.,2017,00570,00540,adjacent,26242.0,True
+Kulosaaren silta et.,2017,00570,00580,adjacent,23940.0,True
+Kulosaaren silta et.,2017,00570,00590,adjacent,26907.0,True
+Kulosaaren silta et.,2017,00570,00810,adjacent,24300.0,True
+Kulosaaren silta et.,2017,00570,00570,own,28001.0,True
+Kulosaaren silta et.,2018,00570,00160,adjacent,28971.0,True
+Kulosaaren silta et.,2018,00570,00170,adjacent,29627.0,True
+Kulosaaren silta et.,2018,00570,00540,adjacent,28022.0,True
+Kulosaaren silta et.,2018,00570,00580,adjacent,24657.0,True
+Kulosaaren silta et.,2018,00570,00590,adjacent,26897.0,True
+Kulosaaren silta et.,2018,00570,00810,adjacent,25074.0,True
+Kulosaaren silta et.,2018,00570,00570,own,29353.0,True
+Kulosaaren silta et.,2019,00570,00160,adjacent,30168.0,True
+Kulosaaren silta et.,2019,00570,00170,adjacent,30720.0,True
+Kulosaaren silta et.,2019,00570,00540,adjacent,28509.0,True
+Kulosaaren silta et.,2019,00570,00580,adjacent,25874.0,True
+Kulosaaren silta et.,2019,00570,00590,adjacent,27448.0,True
+Kulosaaren silta et.,2019,00570,00810,adjacent,25547.0,True
+Kulosaaren silta et.,2019,00570,00570,own,30621.0,True
+Kulosaaren silta et.,2020,00570,00160,adjacent,30270.0,True
+Kulosaaren silta et.,2020,00570,00170,adjacent,30591.0,True
+Kulosaaren silta et.,2020,00570,00540,adjacent,28866.0,True
+Kulosaaren silta et.,2020,00570,00580,adjacent,26526.0,True
+Kulosaaren silta et.,2020,00570,00590,adjacent,27462.0,True
+Kulosaaren silta et.,2020,00570,00810,adjacent,25593.0,True
+Kulosaaren silta et.,2020,00570,00570,own,31067.0,True
+Kulosaaren silta et.,2021,00570,00160,adjacent,30520.0,True
+Kulosaaren silta et.,2021,00570,00170,adjacent,31048.0,True
+Kulosaaren silta et.,2021,00570,00540,adjacent,30132.0,True
+Kulosaaren silta et.,2021,00570,00580,adjacent,28782.0,True
+Kulosaaren silta et.,2021,00570,00590,adjacent,27812.0,True
+Kulosaaren silta et.,2021,00570,00810,adjacent,26304.0,True
+Kulosaaren silta et.,2021,00570,00570,own,32821.0,True
+Kulosaaren silta et.,2022,00570,00160,adjacent,31641.0,True
+Kulosaaren silta et.,2022,00570,00170,adjacent,32359.0,True
+Kulosaaren silta et.,2022,00570,00540,adjacent,30920.0,True
+Kulosaaren silta et.,2022,00570,00580,adjacent,29358.0,True
+Kulosaaren silta et.,2022,00570,00590,adjacent,29047.0,True
+Kulosaaren silta et.,2022,00570,00810,adjacent,27317.0,True
+Kulosaaren silta et.,2022,00570,00570,own,33680.0,True
+Kulosaaren silta et.,2023,00570,00160,adjacent,33207.0,True
+Kulosaaren silta et.,2023,00570,00170,adjacent,33593.0,True
+Kulosaaren silta et.,2023,00570,00540,adjacent,32405.0,True
+Kulosaaren silta et.,2023,00570,00580,adjacent,31063.0,True
+Kulosaaren silta et.,2023,00570,00590,adjacent,30529.0,True
+Kulosaaren silta et.,2023,00570,00810,adjacent,28512.0,True
+Kulosaaren silta et.,2023,00570,00570,own,34696.0,True
+Kulosaaren silta et.,2024,00570,00160,adjacent,34808.0,True
+Kulosaaren silta et.,2024,00570,00170,adjacent,35405.0,True
+Kulosaaren silta et.,2024,00570,00540,adjacent,33876.0,True
+Kulosaaren silta et.,2024,00570,00580,adjacent,31202.0,True
+Kulosaaren silta et.,2024,00570,00590,adjacent,31537.0,True
+Kulosaaren silta et.,2024,00570,00810,adjacent,29420.0,True
+Kulosaaren silta et.,2024,00570,00570,own,36639.0,True
+Kulosaaren silta po.,2014,00570,00160,adjacent,26665.0,True
+Kulosaaren silta po.,2014,00570,00170,adjacent,27199.0,True
+Kulosaaren silta po.,2014,00570,00540,adjacent,22533.0,True
+Kulosaaren silta po.,2014,00570,00580,adjacent,23383.0,True
+Kulosaaren silta po.,2014,00570,00590,adjacent,32443.0,True
+Kulosaaren silta po.,2014,00570,00810,adjacent,23324.0,True
+Kulosaaren silta po.,2014,00570,00570,own,27050.0,True
+Kulosaaren silta po.,2015,00570,00160,adjacent,27188.0,True
+Kulosaaren silta po.,2015,00570,00170,adjacent,27358.0,True
+Kulosaaren silta po.,2015,00570,00540,adjacent,24339.0,True
+Kulosaaren silta po.,2015,00570,00580,adjacent,22858.0,True
+Kulosaaren silta po.,2015,00570,00590,adjacent,31935.0,True
+Kulosaaren silta po.,2015,00570,00810,adjacent,23560.0,True
+Kulosaaren silta po.,2015,00570,00570,own,27184.0,True
+Kulosaaren silta po.,2016,00570,00160,adjacent,27264.0,True
+Kulosaaren silta po.,2016,00570,00170,adjacent,27846.0,True
+Kulosaaren silta po.,2016,00570,00540,adjacent,25322.0,True
+Kulosaaren silta po.,2016,00570,00580,adjacent,23107.0,True
+Kulosaaren silta po.,2016,00570,00590,adjacent,26485.0,True
+Kulosaaren silta po.,2016,00570,00810,adjacent,23694.0,True
+Kulosaaren silta po.,2016,00570,00570,own,27294.0,True
+Kulosaaren silta po.,2017,00570,00160,adjacent,28092.0,True
+Kulosaaren silta po.,2017,00570,00170,adjacent,28489.0,True
+Kulosaaren silta po.,2017,00570,00540,adjacent,26242.0,True
+Kulosaaren silta po.,2017,00570,00580,adjacent,23940.0,True
+Kulosaaren silta po.,2017,00570,00590,adjacent,26907.0,True
+Kulosaaren silta po.,2017,00570,00810,adjacent,24300.0,True
+Kulosaaren silta po.,2017,00570,00570,own,28001.0,True
+Kulosaaren silta po.,2018,00570,00160,adjacent,28971.0,True
+Kulosaaren silta po.,2018,00570,00170,adjacent,29627.0,True
+Kulosaaren silta po.,2018,00570,00540,adjacent,28022.0,True
+Kulosaaren silta po.,2018,00570,00580,adjacent,24657.0,True
+Kulosaaren silta po.,2018,00570,00590,adjacent,26897.0,True
+Kulosaaren silta po.,2018,00570,00810,adjacent,25074.0,True
+Kulosaaren silta po.,2018,00570,00570,own,29353.0,True
+Kulosaaren silta po.,2019,00570,00160,adjacent,30168.0,True
+Kulosaaren silta po.,2019,00570,00170,adjacent,30720.0,True
+Kulosaaren silta po.,2019,00570,00540,adjacent,28509.0,True
+Kulosaaren silta po.,2019,00570,00580,adjacent,25874.0,True
+Kulosaaren silta po.,2019,00570,00590,adjacent,27448.0,True
+Kulosaaren silta po.,2019,00570,00810,adjacent,25547.0,True
+Kulosaaren silta po.,2019,00570,00570,own,30621.0,True
+Kulosaaren silta po.,2020,00570,00160,adjacent,30270.0,True
+Kulosaaren silta po.,2020,00570,00170,adjacent,30591.0,True
+Kulosaaren silta po.,2020,00570,00540,adjacent,28866.0,True
+Kulosaaren silta po.,2020,00570,00580,adjacent,26526.0,True
+Kulosaaren silta po.,2020,00570,00590,adjacent,27462.0,True
+Kulosaaren silta po.,2020,00570,00810,adjacent,25593.0,True
+Kulosaaren silta po.,2020,00570,00570,own,31067.0,True
+Kulosaaren silta po.,2021,00570,00160,adjacent,30520.0,True
+Kulosaaren silta po.,2021,00570,00170,adjacent,31048.0,True
+Kulosaaren silta po.,2021,00570,00540,adjacent,30132.0,True
+Kulosaaren silta po.,2021,00570,00580,adjacent,28782.0,True
+Kulosaaren silta po.,2021,00570,00590,adjacent,27812.0,True
+Kulosaaren silta po.,2021,00570,00810,adjacent,26304.0,True
+Kulosaaren silta po.,2021,00570,00570,own,32821.0,True
+Kulosaaren silta po.,2022,00570,00160,adjacent,31641.0,True
+Kulosaaren silta po.,2022,00570,00170,adjacent,32359.0,True
+Kulosaaren silta po.,2022,00570,00540,adjacent,30920.0,True
+Kulosaaren silta po.,2022,00570,00580,adjacent,29358.0,True
+Kulosaaren silta po.,2022,00570,00590,adjacent,29047.0,True
+Kulosaaren silta po.,2022,00570,00810,adjacent,27317.0,True
+Kulosaaren silta po.,2022,00570,00570,own,33680.0,True
+Kulosaaren silta po.,2023,00570,00160,adjacent,33207.0,True
+Kulosaaren silta po.,2023,00570,00170,adjacent,33593.0,True
+Kulosaaren silta po.,2023,00570,00540,adjacent,32405.0,True
+Kulosaaren silta po.,2023,00570,00580,adjacent,31063.0,True
+Kulosaaren silta po.,2023,00570,00590,adjacent,30529.0,True
+Kulosaaren silta po.,2023,00570,00810,adjacent,28512.0,True
+Kulosaaren silta po.,2023,00570,00570,own,34696.0,True
+Kulosaaren silta po.,2024,00570,00160,adjacent,34808.0,True
+Kulosaaren silta po.,2024,00570,00170,adjacent,35405.0,True
+Kulosaaren silta po.,2024,00570,00540,adjacent,33876.0,True
+Kulosaaren silta po.,2024,00570,00580,adjacent,31202.0,True
+Kulosaaren silta po.,2024,00570,00590,adjacent,31537.0,True
+Kulosaaren silta po.,2024,00570,00810,adjacent,29420.0,True
+Kulosaaren silta po.,2024,00570,00570,own,36639.0,True
+Kuusisaarentie,2014,00330,00250,adjacent,24332.0,True
+Kuusisaarentie,2014,00330,00270,adjacent,23397.0,True
+Kuusisaarentie,2014,00330,00300,adjacent,23612.0,True
+Kuusisaarentie,2014,00330,00340,adjacent,32384.0,True
+Kuusisaarentie,2014,00330,00350,adjacent,22893.0,True
+Kuusisaarentie,2014,00330,00330,own,26686.0,True
+Kuusisaarentie,2015,00330,00250,adjacent,24745.0,True
+Kuusisaarentie,2015,00330,00270,adjacent,23742.0,True
+Kuusisaarentie,2015,00330,00300,adjacent,23736.0,True
+Kuusisaarentie,2015,00330,00340,adjacent,32520.0,True
+Kuusisaarentie,2015,00330,00350,adjacent,23383.0,True
+Kuusisaarentie,2015,00330,00330,own,27081.0,True
+Kuusisaarentie,2016,00330,00250,adjacent,25197.0,True
+Kuusisaarentie,2016,00330,00270,adjacent,24057.0,True
+Kuusisaarentie,2016,00330,00300,adjacent,24120.0,True
+Kuusisaarentie,2016,00330,00340,adjacent,32171.0,True
+Kuusisaarentie,2016,00330,00350,adjacent,23811.0,True
+Kuusisaarentie,2016,00330,00330,own,27409.0,True
+Kuusisaarentie,2017,00330,00250,adjacent,25958.0,True
+Kuusisaarentie,2017,00330,00270,adjacent,24382.0,True
+Kuusisaarentie,2017,00330,00300,adjacent,24187.0,True
+Kuusisaarentie,2017,00330,00340,adjacent,33281.0,True
+Kuusisaarentie,2017,00330,00350,adjacent,24176.0,True
+Kuusisaarentie,2017,00330,00330,own,27897.0,True
+Kuusisaarentie,2018,00330,00250,adjacent,26636.0,True
+Kuusisaarentie,2018,00330,00270,adjacent,25312.0,True
+Kuusisaarentie,2018,00330,00300,adjacent,24733.0,True
+Kuusisaarentie,2018,00330,00340,adjacent,33601.0,True
+Kuusisaarentie,2018,00330,00350,adjacent,25182.0,True
+Kuusisaarentie,2018,00330,00330,own,29135.0,True
+Kuusisaarentie,2019,00330,00250,adjacent,27726.0,True
+Kuusisaarentie,2019,00330,00270,adjacent,26245.0,True
+Kuusisaarentie,2019,00330,00300,adjacent,25499.0,True
+Kuusisaarentie,2019,00330,00340,adjacent,34641.0,True
+Kuusisaarentie,2019,00330,00350,adjacent,25879.0,True
+Kuusisaarentie,2019,00330,00330,own,30028.0,True
+Kuusisaarentie,2020,00330,00250,adjacent,27627.0,True
+Kuusisaarentie,2020,00330,00270,adjacent,26461.0,True
+Kuusisaarentie,2020,00330,00300,adjacent,25549.0,True
+Kuusisaarentie,2020,00330,00340,adjacent,34465.0,True
+Kuusisaarentie,2020,00330,00350,adjacent,26348.0,True
+Kuusisaarentie,2020,00330,00330,own,30423.0,True
+Kuusisaarentie,2021,00330,00250,adjacent,28321.0,True
+Kuusisaarentie,2021,00330,00270,adjacent,27120.0,True
+Kuusisaarentie,2021,00330,00300,adjacent,25981.0,True
+Kuusisaarentie,2021,00330,00340,adjacent,36661.0,True
+Kuusisaarentie,2021,00330,00350,adjacent,27138.0,True
+Kuusisaarentie,2021,00330,00330,own,31591.0,True
+Kuusisaarentie,2022,00330,00250,adjacent,29419.0,True
+Kuusisaarentie,2022,00330,00270,adjacent,28455.0,True
+Kuusisaarentie,2022,00330,00300,adjacent,27364.0,True
+Kuusisaarentie,2022,00330,00340,adjacent,38583.0,True
+Kuusisaarentie,2022,00330,00350,adjacent,28171.0,True
+Kuusisaarentie,2022,00330,00330,own,33029.0,True
+Kuusisaarentie,2023,00330,00250,adjacent,30713.0,True
+Kuusisaarentie,2023,00330,00270,adjacent,30080.0,True
+Kuusisaarentie,2023,00330,00300,adjacent,28066.0,True
+Kuusisaarentie,2023,00330,00340,adjacent,38705.0,True
+Kuusisaarentie,2023,00330,00350,adjacent,29412.0,True
+Kuusisaarentie,2023,00330,00330,own,34225.0,True
+Kuusisaarentie,2024,00330,00250,adjacent,32339.0,True
+Kuusisaarentie,2024,00330,00270,adjacent,31224.0,True
+Kuusisaarentie,2024,00330,00300,adjacent,29037.0,True
+Kuusisaarentie,2024,00330,00340,adjacent,40673.0,True
+Kuusisaarentie,2024,00330,00350,adjacent,30611.0,True
+Kuusisaarentie,2024,00330,00330,own,36005.0,True
+Käpylä - Pohjoisbaana,2014,00610,00240,adjacent,22224.0,True
+Käpylä - Pohjoisbaana,2014,00610,00520,adjacent,20956.0,True
+Käpylä - Pohjoisbaana,2014,00610,00560,adjacent,23497.0,True
+Käpylä - Pohjoisbaana,2014,00610,00600,adjacent,17919.0,True
+Käpylä - Pohjoisbaana,2014,00610,00620,adjacent,24099.0,True
+Käpylä - Pohjoisbaana,2014,00610,00610,own,23178.0,True
+Käpylä - Pohjoisbaana,2015,00610,00240,adjacent,22501.0,True
+Käpylä - Pohjoisbaana,2015,00610,00520,adjacent,21249.0,True
+Käpylä - Pohjoisbaana,2015,00610,00560,adjacent,23797.0,True
+Käpylä - Pohjoisbaana,2015,00610,00600,adjacent,18259.0,True
+Käpylä - Pohjoisbaana,2015,00610,00620,adjacent,24457.0,True
+Käpylä - Pohjoisbaana,2015,00610,00610,own,23464.0,True
+Käpylä - Pohjoisbaana,2016,00610,00240,adjacent,22600.0,True
+Käpylä - Pohjoisbaana,2016,00610,00520,adjacent,21611.0,True
+Käpylä - Pohjoisbaana,2016,00610,00560,adjacent,24297.0,True
+Käpylä - Pohjoisbaana,2016,00610,00600,adjacent,18418.0,True
+Käpylä - Pohjoisbaana,2016,00610,00620,adjacent,25230.0,True
+Käpylä - Pohjoisbaana,2016,00610,00610,own,23893.0,True
+Käpylä - Pohjoisbaana,2017,00610,00240,adjacent,23038.0,True
+Käpylä - Pohjoisbaana,2017,00610,00520,adjacent,22344.0,True
+Käpylä - Pohjoisbaana,2017,00610,00560,adjacent,24802.0,True
+Käpylä - Pohjoisbaana,2017,00610,00600,adjacent,18699.0,True
+Käpylä - Pohjoisbaana,2017,00610,00620,adjacent,24966.0,True
+Käpylä - Pohjoisbaana,2017,00610,00610,own,24240.0,True
+Käpylä - Pohjoisbaana,2018,00610,00240,adjacent,24146.0,True
+Käpylä - Pohjoisbaana,2018,00610,00520,adjacent,23191.0,True
+Käpylä - Pohjoisbaana,2018,00610,00560,adjacent,25315.0,True
+Käpylä - Pohjoisbaana,2018,00610,00600,adjacent,19268.0,True
+Käpylä - Pohjoisbaana,2018,00610,00620,adjacent,26581.0,True
+Käpylä - Pohjoisbaana,2018,00610,00610,own,25228.0,True
+Käpylä - Pohjoisbaana,2019,00610,00240,adjacent,25322.0,True
+Käpylä - Pohjoisbaana,2019,00610,00520,adjacent,24333.0,True
+Käpylä - Pohjoisbaana,2019,00610,00560,adjacent,26029.0,True
+Käpylä - Pohjoisbaana,2019,00610,00600,adjacent,19915.0,True
+Käpylä - Pohjoisbaana,2019,00610,00620,adjacent,27418.0,True
+Käpylä - Pohjoisbaana,2019,00610,00610,own,26276.0,True
+Käpylä - Pohjoisbaana,2020,00610,00240,adjacent,25607.0,True
+Käpylä - Pohjoisbaana,2020,00610,00520,adjacent,25200.0,True
+Käpylä - Pohjoisbaana,2020,00610,00560,adjacent,26175.0,True
+Käpylä - Pohjoisbaana,2020,00610,00600,adjacent,20769.0,True
+Käpylä - Pohjoisbaana,2020,00610,00620,adjacent,27748.0,True
+Käpylä - Pohjoisbaana,2020,00610,00610,own,26208.0,True
+Käpylä - Pohjoisbaana,2021,00610,00240,adjacent,26616.0,True
+Käpylä - Pohjoisbaana,2021,00610,00520,adjacent,26729.0,True
+Käpylä - Pohjoisbaana,2021,00610,00560,adjacent,26788.0,True
+Käpylä - Pohjoisbaana,2021,00610,00600,adjacent,21890.0,True
+Käpylä - Pohjoisbaana,2021,00610,00620,adjacent,28724.0,True
+Käpylä - Pohjoisbaana,2021,00610,00610,own,26924.0,True
+Käpylä - Pohjoisbaana,2022,00610,00240,adjacent,27703.0,True
+Käpylä - Pohjoisbaana,2022,00610,00520,adjacent,27536.0,True
+Käpylä - Pohjoisbaana,2022,00610,00560,adjacent,27584.0,True
+Käpylä - Pohjoisbaana,2022,00610,00600,adjacent,23372.0,True
+Käpylä - Pohjoisbaana,2022,00610,00620,adjacent,30102.0,True
+Käpylä - Pohjoisbaana,2022,00610,00610,own,27954.0,True
+Käpylä - Pohjoisbaana,2023,00610,00240,adjacent,29348.0,True
+Käpylä - Pohjoisbaana,2023,00610,00520,adjacent,28836.0,True
+Käpylä - Pohjoisbaana,2023,00610,00560,adjacent,29300.0,True
+Käpylä - Pohjoisbaana,2023,00610,00600,adjacent,24370.0,True
+Käpylä - Pohjoisbaana,2023,00610,00620,adjacent,30924.0,True
+Käpylä - Pohjoisbaana,2023,00610,00610,own,29176.0,True
+Käpylä - Pohjoisbaana,2024,00610,00240,adjacent,30182.0,True
+Käpylä - Pohjoisbaana,2024,00610,00520,adjacent,29589.0,True
+Käpylä - Pohjoisbaana,2024,00610,00560,adjacent,30416.0,True
+Käpylä - Pohjoisbaana,2024,00610,00600,adjacent,26753.0,True
+Käpylä - Pohjoisbaana,2024,00610,00620,adjacent,32683.0,True
+Käpylä - Pohjoisbaana,2024,00610,00610,own,30536.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00100,adjacent,25607.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00180,adjacent,23902.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00210,adjacent,29075.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00250,adjacent,24332.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00340,adjacent,32384.0,True
+Lauttasaaren silta eteläpuoli,2014,00200,00200,own,25945.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00100,adjacent,25986.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00180,adjacent,24243.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00210,adjacent,29616.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00250,adjacent,24745.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00340,adjacent,32520.0,True
+Lauttasaaren silta eteläpuoli,2015,00200,00200,own,26153.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00100,adjacent,26642.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00180,adjacent,24898.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00210,adjacent,30126.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00250,adjacent,25197.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00340,adjacent,32171.0,True
+Lauttasaaren silta eteläpuoli,2016,00200,00200,own,26671.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00100,adjacent,27577.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00180,adjacent,25492.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00210,adjacent,30676.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00250,adjacent,25958.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00340,adjacent,33281.0,True
+Lauttasaaren silta eteläpuoli,2017,00200,00200,own,27378.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00100,adjacent,28694.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00180,adjacent,26340.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00210,adjacent,32309.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00250,adjacent,26636.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00340,adjacent,33601.0,True
+Lauttasaaren silta eteläpuoli,2018,00200,00200,own,28581.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00100,adjacent,29706.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00180,adjacent,27075.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00210,adjacent,32861.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00250,adjacent,27726.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00340,adjacent,34641.0,True
+Lauttasaaren silta eteläpuoli,2019,00200,00200,own,29703.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00100,adjacent,29258.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00180,adjacent,26765.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00210,adjacent,32785.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00250,adjacent,27627.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00340,adjacent,34465.0,True
+Lauttasaaren silta eteläpuoli,2020,00200,00200,own,29864.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00100,adjacent,30659.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00180,adjacent,27306.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00210,adjacent,34267.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00250,adjacent,28321.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00340,adjacent,36661.0,True
+Lauttasaaren silta eteläpuoli,2021,00200,00200,own,31067.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00100,adjacent,31186.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00180,adjacent,28458.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00210,adjacent,35210.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00250,adjacent,29419.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00340,adjacent,38583.0,True
+Lauttasaaren silta eteläpuoli,2022,00200,00200,own,32303.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00100,adjacent,32509.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00180,adjacent,29759.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00210,adjacent,36562.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00250,adjacent,30713.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00340,adjacent,38705.0,True
+Lauttasaaren silta eteläpuoli,2023,00200,00200,own,33780.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00100,adjacent,34408.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00180,adjacent,30624.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00210,adjacent,37916.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00250,adjacent,32339.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00340,adjacent,40673.0,True
+Lauttasaaren silta eteläpuoli,2024,00200,00200,own,35619.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00100,adjacent,25607.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00120,adjacent,26219.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00200,adjacent,25945.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00210,adjacent,29075.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00220,adjacent,25466.0,True
+Lauttasaaren silta pohjoispuoli,2014,00180,00180,own,23902.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00100,adjacent,25986.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00120,adjacent,26284.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00200,adjacent,26153.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00210,adjacent,29616.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00220,adjacent,26238.0,True
+Lauttasaaren silta pohjoispuoli,2015,00180,00180,own,24243.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00100,adjacent,26642.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00120,adjacent,27107.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00200,adjacent,26671.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00210,adjacent,30126.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00220,adjacent,24899.0,True
+Lauttasaaren silta pohjoispuoli,2016,00180,00180,own,24898.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00100,adjacent,27577.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00120,adjacent,27518.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00200,adjacent,27378.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00210,adjacent,30676.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00220,adjacent,24816.0,True
+Lauttasaaren silta pohjoispuoli,2017,00180,00180,own,25492.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00100,adjacent,28694.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00120,adjacent,28726.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00200,adjacent,28581.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00210,adjacent,32309.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00220,adjacent,26031.0,True
+Lauttasaaren silta pohjoispuoli,2018,00180,00180,own,26340.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00100,adjacent,29706.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00120,adjacent,29816.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00200,adjacent,29703.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00210,adjacent,32861.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00220,adjacent,27295.0,True
+Lauttasaaren silta pohjoispuoli,2019,00180,00180,own,27075.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00100,adjacent,29258.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00120,adjacent,29684.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00200,adjacent,29864.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00210,adjacent,32785.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00220,adjacent,26993.0,True
+Lauttasaaren silta pohjoispuoli,2020,00180,00180,own,26765.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00100,adjacent,30659.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00120,adjacent,30668.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00200,adjacent,31067.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00210,adjacent,34267.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00220,adjacent,27679.0,True
+Lauttasaaren silta pohjoispuoli,2021,00180,00180,own,27306.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00100,adjacent,31186.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00120,adjacent,32491.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00200,adjacent,32303.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00210,adjacent,35210.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00220,adjacent,29126.0,True
+Lauttasaaren silta pohjoispuoli,2022,00180,00180,own,28458.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00100,adjacent,32509.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00120,adjacent,33557.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00200,adjacent,33780.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00210,adjacent,36562.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00220,adjacent,30362.0,True
+Lauttasaaren silta pohjoispuoli,2023,00180,00180,own,29759.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00100,adjacent,34408.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00120,adjacent,35106.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00200,adjacent,35619.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00210,adjacent,37916.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00220,adjacent,31735.0,True
+Lauttasaaren silta pohjoispuoli,2024,00180,00180,own,30624.0,True
+Merikannontie,2014,00260,00100,adjacent,25607.0,True
+Merikannontie,2014,00260,00250,adjacent,24332.0,True
+Merikannontie,2014,00260,00530,adjacent,21300.0,True
+Merikannontie,2014,00260,00260,own,25427.0,True
+Merikannontie,2015,00260,00100,adjacent,25986.0,True
+Merikannontie,2015,00260,00250,adjacent,24745.0,True
+Merikannontie,2015,00260,00530,adjacent,21531.0,True
+Merikannontie,2015,00260,00260,own,25499.0,True
+Merikannontie,2016,00260,00100,adjacent,26642.0,True
+Merikannontie,2016,00260,00250,adjacent,25197.0,True
+Merikannontie,2016,00260,00530,adjacent,22058.0,True
+Merikannontie,2016,00260,00260,own,25818.0,True
+Merikannontie,2017,00260,00100,adjacent,27577.0,True
+Merikannontie,2017,00260,00250,adjacent,25958.0,True
+Merikannontie,2017,00260,00530,adjacent,22939.0,True
+Merikannontie,2017,00260,00260,own,27025.0,True
+Merikannontie,2018,00260,00100,adjacent,28694.0,True
+Merikannontie,2018,00260,00250,adjacent,26636.0,True
+Merikannontie,2018,00260,00530,adjacent,23784.0,True
+Merikannontie,2018,00260,00260,own,28096.0,True
+Merikannontie,2019,00260,00100,adjacent,29706.0,True
+Merikannontie,2019,00260,00250,adjacent,27726.0,True
+Merikannontie,2019,00260,00530,adjacent,24551.0,True
+Merikannontie,2019,00260,00260,own,28959.0,True
+Merikannontie,2020,00260,00100,adjacent,29258.0,True
+Merikannontie,2020,00260,00250,adjacent,27627.0,True
+Merikannontie,2020,00260,00530,adjacent,24099.0,True
+Merikannontie,2020,00260,00260,own,28647.0,True
+Merikannontie,2021,00260,00100,adjacent,30659.0,True
+Merikannontie,2021,00260,00250,adjacent,28321.0,True
+Merikannontie,2021,00260,00530,adjacent,24884.0,True
+Merikannontie,2021,00260,00260,own,29899.0,True
+Merikannontie,2022,00260,00100,adjacent,31186.0,True
+Merikannontie,2022,00260,00250,adjacent,29419.0,True
+Merikannontie,2022,00260,00530,adjacent,25920.0,True
+Merikannontie,2022,00260,00260,own,31036.0,True
+Merikannontie,2023,00260,00100,adjacent,32509.0,True
+Merikannontie,2023,00260,00250,adjacent,30713.0,True
+Merikannontie,2023,00260,00530,adjacent,27159.0,True
+Merikannontie,2023,00260,00260,own,32342.0,True
+Merikannontie,2024,00260,00100,adjacent,34408.0,True
+Merikannontie,2024,00260,00250,adjacent,32339.0,True
+Merikannontie,2024,00260,00530,adjacent,28216.0,True
+Merikannontie,2024,00260,00260,own,33827.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00250,adjacent,24332.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00270,adjacent,23397.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00300,adjacent,23612.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00340,adjacent,32384.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00350,adjacent,22893.0,True
+Munkkiniemen silta eteläpuoli,2014,00330,00330,own,26686.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00250,adjacent,24745.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00270,adjacent,23742.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00300,adjacent,23736.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00340,adjacent,32520.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00350,adjacent,23383.0,True
+Munkkiniemen silta eteläpuoli,2015,00330,00330,own,27081.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00250,adjacent,25197.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00270,adjacent,24057.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00300,adjacent,24120.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00340,adjacent,32171.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00350,adjacent,23811.0,True
+Munkkiniemen silta eteläpuoli,2016,00330,00330,own,27409.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00250,adjacent,25958.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00270,adjacent,24382.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00300,adjacent,24187.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00340,adjacent,33281.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00350,adjacent,24176.0,True
+Munkkiniemen silta eteläpuoli,2017,00330,00330,own,27897.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00250,adjacent,26636.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00270,adjacent,25312.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00300,adjacent,24733.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00340,adjacent,33601.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00350,adjacent,25182.0,True
+Munkkiniemen silta eteläpuoli,2018,00330,00330,own,29135.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00250,adjacent,27726.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00270,adjacent,26245.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00300,adjacent,25499.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00340,adjacent,34641.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00350,adjacent,25879.0,True
+Munkkiniemen silta eteläpuoli,2019,00330,00330,own,30028.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00250,adjacent,27627.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00270,adjacent,26461.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00300,adjacent,25549.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00340,adjacent,34465.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00350,adjacent,26348.0,True
+Munkkiniemen silta eteläpuoli,2020,00330,00330,own,30423.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00250,adjacent,28321.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00270,adjacent,27120.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00300,adjacent,25981.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00340,adjacent,36661.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00350,adjacent,27138.0,True
+Munkkiniemen silta eteläpuoli,2021,00330,00330,own,31591.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00250,adjacent,29419.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00270,adjacent,28455.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00300,adjacent,27364.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00340,adjacent,38583.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00350,adjacent,28171.0,True
+Munkkiniemen silta eteläpuoli,2022,00330,00330,own,33029.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00250,adjacent,30713.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00270,adjacent,30080.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00300,adjacent,28066.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00340,adjacent,38705.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00350,adjacent,29412.0,True
+Munkkiniemen silta eteläpuoli,2023,00330,00330,own,34225.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00250,adjacent,32339.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00270,adjacent,31224.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00300,adjacent,29037.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00340,adjacent,40673.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00350,adjacent,30611.0,True
+Munkkiniemen silta eteläpuoli,2024,00330,00330,own,36005.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00250,adjacent,24332.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00270,adjacent,23397.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00300,adjacent,23612.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00340,adjacent,32384.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00350,adjacent,22893.0,True
+Munkkiniemi silta pohjoispuoli,2014,00330,00330,own,26686.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00250,adjacent,24745.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00270,adjacent,23742.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00300,adjacent,23736.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00340,adjacent,32520.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00350,adjacent,23383.0,True
+Munkkiniemi silta pohjoispuoli,2015,00330,00330,own,27081.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00250,adjacent,25197.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00270,adjacent,24057.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00300,adjacent,24120.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00340,adjacent,32171.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00350,adjacent,23811.0,True
+Munkkiniemi silta pohjoispuoli,2016,00330,00330,own,27409.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00250,adjacent,25958.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00270,adjacent,24382.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00300,adjacent,24187.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00340,adjacent,33281.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00350,adjacent,24176.0,True
+Munkkiniemi silta pohjoispuoli,2017,00330,00330,own,27897.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00250,adjacent,26636.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00270,adjacent,25312.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00300,adjacent,24733.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00340,adjacent,33601.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00350,adjacent,25182.0,True
+Munkkiniemi silta pohjoispuoli,2018,00330,00330,own,29135.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00250,adjacent,27726.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00270,adjacent,26245.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00300,adjacent,25499.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00340,adjacent,34641.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00350,adjacent,25879.0,True
+Munkkiniemi silta pohjoispuoli,2019,00330,00330,own,30028.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00250,adjacent,27627.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00270,adjacent,26461.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00300,adjacent,25549.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00340,adjacent,34465.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00350,adjacent,26348.0,True
+Munkkiniemi silta pohjoispuoli,2020,00330,00330,own,30423.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00250,adjacent,28321.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00270,adjacent,27120.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00300,adjacent,25981.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00340,adjacent,36661.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00350,adjacent,27138.0,True
+Munkkiniemi silta pohjoispuoli,2021,00330,00330,own,31591.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00250,adjacent,29419.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00270,adjacent,28455.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00300,adjacent,27364.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00340,adjacent,38583.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00350,adjacent,28171.0,True
+Munkkiniemi silta pohjoispuoli,2022,00330,00330,own,33029.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00250,adjacent,30713.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00270,adjacent,30080.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00300,adjacent,28066.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00340,adjacent,38705.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00350,adjacent,29412.0,True
+Munkkiniemi silta pohjoispuoli,2023,00330,00330,own,34225.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00250,adjacent,32339.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00270,adjacent,31224.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00300,adjacent,29037.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00340,adjacent,40673.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00350,adjacent,30611.0,True
+Munkkiniemi silta pohjoispuoli,2024,00330,00330,own,36005.0,True
+Pitkäsilta itäpuoli,2014,00530,00100,adjacent,25607.0,True
+Pitkäsilta itäpuoli,2014,00530,00170,adjacent,27199.0,True
+Pitkäsilta itäpuoli,2014,00530,00250,adjacent,24332.0,True
+Pitkäsilta itäpuoli,2014,00530,00260,adjacent,25427.0,True
+Pitkäsilta itäpuoli,2014,00530,00500,adjacent,20567.0,True
+Pitkäsilta itäpuoli,2014,00530,00510,adjacent,20798.0,True
+Pitkäsilta itäpuoli,2014,00530,00540,adjacent,22533.0,True
+Pitkäsilta itäpuoli,2014,00530,00530,own,21300.0,True
+Pitkäsilta itäpuoli,2015,00530,00100,adjacent,25986.0,True
+Pitkäsilta itäpuoli,2015,00530,00170,adjacent,27358.0,True
+Pitkäsilta itäpuoli,2015,00530,00250,adjacent,24745.0,True
+Pitkäsilta itäpuoli,2015,00530,00260,adjacent,25499.0,True
+Pitkäsilta itäpuoli,2015,00530,00500,adjacent,20823.0,True
+Pitkäsilta itäpuoli,2015,00530,00510,adjacent,21080.0,True
+Pitkäsilta itäpuoli,2015,00530,00540,adjacent,24339.0,True
+Pitkäsilta itäpuoli,2015,00530,00530,own,21531.0,True
+Pitkäsilta itäpuoli,2016,00530,00100,adjacent,26642.0,True
+Pitkäsilta itäpuoli,2016,00530,00170,adjacent,27846.0,True
+Pitkäsilta itäpuoli,2016,00530,00250,adjacent,25197.0,True
+Pitkäsilta itäpuoli,2016,00530,00260,adjacent,25818.0,True
+Pitkäsilta itäpuoli,2016,00530,00500,adjacent,21226.0,True
+Pitkäsilta itäpuoli,2016,00530,00510,adjacent,22230.0,True
+Pitkäsilta itäpuoli,2016,00530,00540,adjacent,25322.0,True
+Pitkäsilta itäpuoli,2016,00530,00530,own,22058.0,True
+Pitkäsilta itäpuoli,2017,00530,00100,adjacent,27577.0,True
+Pitkäsilta itäpuoli,2017,00530,00170,adjacent,28489.0,True
+Pitkäsilta itäpuoli,2017,00530,00250,adjacent,25958.0,True
+Pitkäsilta itäpuoli,2017,00530,00260,adjacent,27025.0,True
+Pitkäsilta itäpuoli,2017,00530,00500,adjacent,22007.0,True
+Pitkäsilta itäpuoli,2017,00530,00510,adjacent,22916.0,True
+Pitkäsilta itäpuoli,2017,00530,00540,adjacent,26242.0,True
+Pitkäsilta itäpuoli,2017,00530,00530,own,22939.0,True
+Pitkäsilta itäpuoli,2018,00530,00100,adjacent,28694.0,True
+Pitkäsilta itäpuoli,2018,00530,00170,adjacent,29627.0,True
+Pitkäsilta itäpuoli,2018,00530,00250,adjacent,26636.0,True
+Pitkäsilta itäpuoli,2018,00530,00260,adjacent,28096.0,True
+Pitkäsilta itäpuoli,2018,00530,00500,adjacent,22677.0,True
+Pitkäsilta itäpuoli,2018,00530,00510,adjacent,24021.0,True
+Pitkäsilta itäpuoli,2018,00530,00540,adjacent,28022.0,True
+Pitkäsilta itäpuoli,2018,00530,00530,own,23784.0,True
+Pitkäsilta itäpuoli,2019,00530,00100,adjacent,29706.0,True
+Pitkäsilta itäpuoli,2019,00530,00170,adjacent,30720.0,True
+Pitkäsilta itäpuoli,2019,00530,00250,adjacent,27726.0,True
+Pitkäsilta itäpuoli,2019,00530,00260,adjacent,28959.0,True
+Pitkäsilta itäpuoli,2019,00530,00500,adjacent,23436.0,True
+Pitkäsilta itäpuoli,2019,00530,00510,adjacent,25000.0,True
+Pitkäsilta itäpuoli,2019,00530,00540,adjacent,28509.0,True
+Pitkäsilta itäpuoli,2019,00530,00530,own,24551.0,True
+Pitkäsilta itäpuoli,2020,00530,00100,adjacent,29258.0,True
+Pitkäsilta itäpuoli,2020,00530,00170,adjacent,30591.0,True
+Pitkäsilta itäpuoli,2020,00530,00250,adjacent,27627.0,True
+Pitkäsilta itäpuoli,2020,00530,00260,adjacent,28647.0,True
+Pitkäsilta itäpuoli,2020,00530,00500,adjacent,23319.0,True
+Pitkäsilta itäpuoli,2020,00530,00510,adjacent,24667.0,True
+Pitkäsilta itäpuoli,2020,00530,00540,adjacent,28866.0,True
+Pitkäsilta itäpuoli,2020,00530,00530,own,24099.0,True
+Pitkäsilta itäpuoli,2021,00530,00100,adjacent,30659.0,True
+Pitkäsilta itäpuoli,2021,00530,00170,adjacent,31048.0,True
+Pitkäsilta itäpuoli,2021,00530,00250,adjacent,28321.0,True
+Pitkäsilta itäpuoli,2021,00530,00260,adjacent,29899.0,True
+Pitkäsilta itäpuoli,2021,00530,00500,adjacent,24247.0,True
+Pitkäsilta itäpuoli,2021,00530,00510,adjacent,25688.0,True
+Pitkäsilta itäpuoli,2021,00530,00540,adjacent,30132.0,True
+Pitkäsilta itäpuoli,2021,00530,00530,own,24884.0,True
+Pitkäsilta itäpuoli,2022,00530,00100,adjacent,31186.0,True
+Pitkäsilta itäpuoli,2022,00530,00170,adjacent,32359.0,True
+Pitkäsilta itäpuoli,2022,00530,00250,adjacent,29419.0,True
+Pitkäsilta itäpuoli,2022,00530,00260,adjacent,31036.0,True
+Pitkäsilta itäpuoli,2022,00530,00500,adjacent,24784.0,True
+Pitkäsilta itäpuoli,2022,00530,00510,adjacent,26761.0,True
+Pitkäsilta itäpuoli,2022,00530,00540,adjacent,30920.0,True
+Pitkäsilta itäpuoli,2022,00530,00530,own,25920.0,True
+Pitkäsilta itäpuoli,2023,00530,00100,adjacent,32509.0,True
+Pitkäsilta itäpuoli,2023,00530,00170,adjacent,33593.0,True
+Pitkäsilta itäpuoli,2023,00530,00250,adjacent,30713.0,True
+Pitkäsilta itäpuoli,2023,00530,00260,adjacent,32342.0,True
+Pitkäsilta itäpuoli,2023,00530,00500,adjacent,25586.0,True
+Pitkäsilta itäpuoli,2023,00530,00510,adjacent,27823.0,True
+Pitkäsilta itäpuoli,2023,00530,00540,adjacent,32405.0,True
+Pitkäsilta itäpuoli,2023,00530,00530,own,27159.0,True
+Pitkäsilta itäpuoli,2024,00530,00100,adjacent,34408.0,True
+Pitkäsilta itäpuoli,2024,00530,00170,adjacent,35405.0,True
+Pitkäsilta itäpuoli,2024,00530,00250,adjacent,32339.0,True
+Pitkäsilta itäpuoli,2024,00530,00260,adjacent,33827.0,True
+Pitkäsilta itäpuoli,2024,00530,00500,adjacent,25961.0,True
+Pitkäsilta itäpuoli,2024,00530,00510,adjacent,28727.0,True
+Pitkäsilta itäpuoli,2024,00530,00540,adjacent,33876.0,True
+Pitkäsilta itäpuoli,2024,00530,00530,own,28216.0,True
+Pitkäsilta länsipuoli,2014,00100,00120,adjacent,26219.0,True
+Pitkäsilta länsipuoli,2014,00100,00130,adjacent,28113.0,True
+Pitkäsilta länsipuoli,2014,00100,00170,adjacent,27199.0,True
+Pitkäsilta länsipuoli,2014,00100,00180,adjacent,23902.0,True
+Pitkäsilta länsipuoli,2014,00100,00200,adjacent,25945.0,True
+Pitkäsilta länsipuoli,2014,00100,00250,adjacent,24332.0,True
+Pitkäsilta länsipuoli,2014,00100,00260,adjacent,25427.0,True
+Pitkäsilta länsipuoli,2014,00100,00530,adjacent,21300.0,True
+Pitkäsilta länsipuoli,2014,00100,00100,own,25607.0,True
+Pitkäsilta länsipuoli,2015,00100,00120,adjacent,26284.0,True
+Pitkäsilta länsipuoli,2015,00100,00130,adjacent,28357.0,True
+Pitkäsilta länsipuoli,2015,00100,00170,adjacent,27358.0,True
+Pitkäsilta länsipuoli,2015,00100,00180,adjacent,24243.0,True
+Pitkäsilta länsipuoli,2015,00100,00200,adjacent,26153.0,True
+Pitkäsilta länsipuoli,2015,00100,00250,adjacent,24745.0,True
+Pitkäsilta länsipuoli,2015,00100,00260,adjacent,25499.0,True
+Pitkäsilta länsipuoli,2015,00100,00530,adjacent,21531.0,True
+Pitkäsilta länsipuoli,2015,00100,00100,own,25986.0,True
+Pitkäsilta länsipuoli,2016,00100,00120,adjacent,27107.0,True
+Pitkäsilta länsipuoli,2016,00100,00130,adjacent,28641.0,True
+Pitkäsilta länsipuoli,2016,00100,00170,adjacent,27846.0,True
+Pitkäsilta länsipuoli,2016,00100,00180,adjacent,24898.0,True
+Pitkäsilta länsipuoli,2016,00100,00200,adjacent,26671.0,True
+Pitkäsilta länsipuoli,2016,00100,00250,adjacent,25197.0,True
+Pitkäsilta länsipuoli,2016,00100,00260,adjacent,25818.0,True
+Pitkäsilta länsipuoli,2016,00100,00530,adjacent,22058.0,True
+Pitkäsilta länsipuoli,2016,00100,00100,own,26642.0,True
+Pitkäsilta länsipuoli,2017,00100,00120,adjacent,27518.0,True
+Pitkäsilta länsipuoli,2017,00100,00130,adjacent,30479.0,True
+Pitkäsilta länsipuoli,2017,00100,00170,adjacent,28489.0,True
+Pitkäsilta länsipuoli,2017,00100,00180,adjacent,25492.0,True
+Pitkäsilta länsipuoli,2017,00100,00200,adjacent,27378.0,True
+Pitkäsilta länsipuoli,2017,00100,00250,adjacent,25958.0,True
+Pitkäsilta länsipuoli,2017,00100,00260,adjacent,27025.0,True
+Pitkäsilta länsipuoli,2017,00100,00530,adjacent,22939.0,True
+Pitkäsilta länsipuoli,2017,00100,00100,own,27577.0,True
+Pitkäsilta länsipuoli,2018,00100,00120,adjacent,28726.0,True
+Pitkäsilta länsipuoli,2018,00100,00130,adjacent,32121.0,True
+Pitkäsilta länsipuoli,2018,00100,00170,adjacent,29627.0,True
+Pitkäsilta länsipuoli,2018,00100,00180,adjacent,26340.0,True
+Pitkäsilta länsipuoli,2018,00100,00200,adjacent,28581.0,True
+Pitkäsilta länsipuoli,2018,00100,00250,adjacent,26636.0,True
+Pitkäsilta länsipuoli,2018,00100,00260,adjacent,28096.0,True
+Pitkäsilta länsipuoli,2018,00100,00530,adjacent,23784.0,True
+Pitkäsilta länsipuoli,2018,00100,00100,own,28694.0,True
+Pitkäsilta länsipuoli,2019,00100,00120,adjacent,29816.0,True
+Pitkäsilta länsipuoli,2019,00100,00130,adjacent,32894.0,True
+Pitkäsilta länsipuoli,2019,00100,00170,adjacent,30720.0,True
+Pitkäsilta länsipuoli,2019,00100,00180,adjacent,27075.0,True
+Pitkäsilta länsipuoli,2019,00100,00200,adjacent,29703.0,True
+Pitkäsilta länsipuoli,2019,00100,00250,adjacent,27726.0,True
+Pitkäsilta länsipuoli,2019,00100,00260,adjacent,28959.0,True
+Pitkäsilta länsipuoli,2019,00100,00530,adjacent,24551.0,True
+Pitkäsilta länsipuoli,2019,00100,00100,own,29706.0,True
+Pitkäsilta länsipuoli,2020,00100,00120,adjacent,29684.0,True
+Pitkäsilta länsipuoli,2020,00100,00130,adjacent,31558.0,True
+Pitkäsilta länsipuoli,2020,00100,00170,adjacent,30591.0,True
+Pitkäsilta länsipuoli,2020,00100,00180,adjacent,26765.0,True
+Pitkäsilta länsipuoli,2020,00100,00200,adjacent,29864.0,True
+Pitkäsilta länsipuoli,2020,00100,00250,adjacent,27627.0,True
+Pitkäsilta länsipuoli,2020,00100,00260,adjacent,28647.0,True
+Pitkäsilta länsipuoli,2020,00100,00530,adjacent,24099.0,True
+Pitkäsilta länsipuoli,2020,00100,00100,own,29258.0,True
+Pitkäsilta länsipuoli,2021,00100,00120,adjacent,30668.0,True
+Pitkäsilta länsipuoli,2021,00100,00130,adjacent,34786.0,True
+Pitkäsilta länsipuoli,2021,00100,00170,adjacent,31048.0,True
+Pitkäsilta länsipuoli,2021,00100,00180,adjacent,27306.0,True
+Pitkäsilta länsipuoli,2021,00100,00200,adjacent,31067.0,True
+Pitkäsilta länsipuoli,2021,00100,00250,adjacent,28321.0,True
+Pitkäsilta länsipuoli,2021,00100,00260,adjacent,29899.0,True
+Pitkäsilta länsipuoli,2021,00100,00530,adjacent,24884.0,True
+Pitkäsilta länsipuoli,2021,00100,00100,own,30659.0,True
+Pitkäsilta länsipuoli,2022,00100,00120,adjacent,32491.0,True
+Pitkäsilta länsipuoli,2022,00100,00130,adjacent,35684.0,True
+Pitkäsilta länsipuoli,2022,00100,00170,adjacent,32359.0,True
+Pitkäsilta länsipuoli,2022,00100,00180,adjacent,28458.0,True
+Pitkäsilta länsipuoli,2022,00100,00200,adjacent,32303.0,True
+Pitkäsilta länsipuoli,2022,00100,00250,adjacent,29419.0,True
+Pitkäsilta länsipuoli,2022,00100,00260,adjacent,31036.0,True
+Pitkäsilta länsipuoli,2022,00100,00530,adjacent,25920.0,True
+Pitkäsilta länsipuoli,2022,00100,00100,own,31186.0,True
+Pitkäsilta länsipuoli,2023,00100,00120,adjacent,33557.0,True
+Pitkäsilta länsipuoli,2023,00100,00130,adjacent,35917.0,True
+Pitkäsilta länsipuoli,2023,00100,00170,adjacent,33593.0,True
+Pitkäsilta länsipuoli,2023,00100,00180,adjacent,29759.0,True
+Pitkäsilta länsipuoli,2023,00100,00200,adjacent,33780.0,True
+Pitkäsilta länsipuoli,2023,00100,00250,adjacent,30713.0,True
+Pitkäsilta länsipuoli,2023,00100,00260,adjacent,32342.0,True
+Pitkäsilta länsipuoli,2023,00100,00530,adjacent,27159.0,True
+Pitkäsilta länsipuoli,2023,00100,00100,own,32509.0,True
+Pitkäsilta länsipuoli,2024,00100,00120,adjacent,35106.0,True
+Pitkäsilta länsipuoli,2024,00100,00130,adjacent,38690.0,True
+Pitkäsilta länsipuoli,2024,00100,00170,adjacent,35405.0,True
+Pitkäsilta länsipuoli,2024,00100,00180,adjacent,30624.0,True
+Pitkäsilta länsipuoli,2024,00100,00200,adjacent,35619.0,True
+Pitkäsilta länsipuoli,2024,00100,00250,adjacent,32339.0,True
+Pitkäsilta länsipuoli,2024,00100,00260,adjacent,33827.0,True
+Pitkäsilta länsipuoli,2024,00100,00530,adjacent,28216.0,True
+Pitkäsilta länsipuoli,2024,00100,00100,own,34408.0,True
+Ratapihantie,2014,00520,00240,adjacent,22224.0,True
+Ratapihantie,2014,00520,00250,adjacent,24332.0,True
+Ratapihantie,2014,00520,00510,adjacent,20798.0,True
+Ratapihantie,2014,00520,00550,adjacent,19755.0,True
+Ratapihantie,2014,00520,00560,adjacent,23497.0,True
+Ratapihantie,2014,00520,00610,adjacent,23178.0,True
+Ratapihantie,2014,00520,00520,own,20956.0,True
+Ratapihantie,2015,00520,00240,adjacent,22501.0,True
+Ratapihantie,2015,00520,00250,adjacent,24745.0,True
+Ratapihantie,2015,00520,00510,adjacent,21080.0,True
+Ratapihantie,2015,00520,00550,adjacent,20318.0,True
+Ratapihantie,2015,00520,00560,adjacent,23797.0,True
+Ratapihantie,2015,00520,00610,adjacent,23464.0,True
+Ratapihantie,2015,00520,00520,own,21249.0,True
+Ratapihantie,2016,00520,00240,adjacent,22600.0,True
+Ratapihantie,2016,00520,00250,adjacent,25197.0,True
+Ratapihantie,2016,00520,00510,adjacent,22230.0,True
+Ratapihantie,2016,00520,00550,adjacent,20543.0,True
+Ratapihantie,2016,00520,00560,adjacent,24297.0,True
+Ratapihantie,2016,00520,00610,adjacent,23893.0,True
+Ratapihantie,2016,00520,00520,own,21611.0,True
+Ratapihantie,2017,00520,00240,adjacent,23038.0,True
+Ratapihantie,2017,00520,00250,adjacent,25958.0,True
+Ratapihantie,2017,00520,00510,adjacent,22916.0,True
+Ratapihantie,2017,00520,00550,adjacent,21397.0,True
+Ratapihantie,2017,00520,00560,adjacent,24802.0,True
+Ratapihantie,2017,00520,00610,adjacent,24240.0,True
+Ratapihantie,2017,00520,00520,own,22344.0,True
+Ratapihantie,2018,00520,00240,adjacent,24146.0,True
+Ratapihantie,2018,00520,00250,adjacent,26636.0,True
+Ratapihantie,2018,00520,00510,adjacent,24021.0,True
+Ratapihantie,2018,00520,00550,adjacent,22492.0,True
+Ratapihantie,2018,00520,00560,adjacent,25315.0,True
+Ratapihantie,2018,00520,00610,adjacent,25228.0,True
+Ratapihantie,2018,00520,00520,own,23191.0,True
+Ratapihantie,2019,00520,00240,adjacent,25322.0,True
+Ratapihantie,2019,00520,00250,adjacent,27726.0,True
+Ratapihantie,2019,00520,00510,adjacent,25000.0,True
+Ratapihantie,2019,00520,00550,adjacent,23405.0,True
+Ratapihantie,2019,00520,00560,adjacent,26029.0,True
+Ratapihantie,2019,00520,00610,adjacent,26276.0,True
+Ratapihantie,2019,00520,00520,own,24333.0,True
+Ratapihantie,2020,00520,00240,adjacent,25607.0,True
+Ratapihantie,2020,00520,00250,adjacent,27627.0,True
+Ratapihantie,2020,00520,00510,adjacent,24667.0,True
+Ratapihantie,2020,00520,00550,adjacent,23601.0,True
+Ratapihantie,2020,00520,00560,adjacent,26175.0,True
+Ratapihantie,2020,00520,00610,adjacent,26208.0,True
+Ratapihantie,2020,00520,00520,own,25200.0,True
+Ratapihantie,2021,00520,00240,adjacent,26616.0,True
+Ratapihantie,2021,00520,00250,adjacent,28321.0,True
+Ratapihantie,2021,00520,00510,adjacent,25688.0,True
+Ratapihantie,2021,00520,00550,adjacent,23854.0,True
+Ratapihantie,2021,00520,00560,adjacent,26788.0,True
+Ratapihantie,2021,00520,00610,adjacent,26924.0,True
+Ratapihantie,2021,00520,00520,own,26729.0,True
+Ratapihantie,2022,00520,00240,adjacent,27703.0,True
+Ratapihantie,2022,00520,00250,adjacent,29419.0,True
+Ratapihantie,2022,00520,00510,adjacent,26761.0,True
+Ratapihantie,2022,00520,00550,adjacent,24681.0,True
+Ratapihantie,2022,00520,00560,adjacent,27584.0,True
+Ratapihantie,2022,00520,00610,adjacent,27954.0,True
+Ratapihantie,2022,00520,00520,own,27536.0,True
+Ratapihantie,2023,00520,00240,adjacent,29348.0,True
+Ratapihantie,2023,00520,00250,adjacent,30713.0,True
+Ratapihantie,2023,00520,00510,adjacent,27823.0,True
+Ratapihantie,2023,00520,00550,adjacent,26064.0,True
+Ratapihantie,2023,00520,00560,adjacent,29300.0,True
+Ratapihantie,2023,00520,00610,adjacent,29176.0,True
+Ratapihantie,2023,00520,00520,own,28836.0,True
+Ratapihantie,2024,00520,00240,adjacent,30182.0,True
+Ratapihantie,2024,00520,00250,adjacent,32339.0,True
+Ratapihantie,2024,00520,00510,adjacent,28727.0,True
+Ratapihantie,2024,00520,00550,adjacent,27455.0,True
+Ratapihantie,2024,00520,00560,adjacent,30416.0,True
+Ratapihantie,2024,00520,00610,adjacent,30536.0,True
+Ratapihantie,2024,00520,00520,own,29589.0,True
+Viikin Baana,2014,00790,00560,adjacent,23497.0,True
+Viikin Baana,2014,00790,00700,adjacent,20940.0,True
+Viikin Baana,2014,00790,00710,adjacent,20417.0,True
+Viikin Baana,2014,00790,00800,adjacent,20911.0,True
+Viikin Baana,2014,00790,00920,adjacent,21174.0,True
+Viikin Baana,2014,00790,00940,adjacent,19088.0,True
+Viikin Baana,2014,00790,00790,own,22019.0,True
+Viikin Baana,2015,00790,00560,adjacent,23797.0,True
+Viikin Baana,2015,00790,00700,adjacent,20989.0,True
+Viikin Baana,2015,00790,00710,adjacent,20921.0,True
+Viikin Baana,2015,00790,00800,adjacent,21171.0,True
+Viikin Baana,2015,00790,00920,adjacent,21352.0,True
+Viikin Baana,2015,00790,00940,adjacent,19243.0,True
+Viikin Baana,2015,00790,00790,own,22361.0,True
+Viikin Baana,2016,00790,00560,adjacent,24297.0,True
+Viikin Baana,2016,00790,00700,adjacent,21092.0,True
+Viikin Baana,2016,00790,00710,adjacent,21268.0,True
+Viikin Baana,2016,00790,00800,adjacent,21527.0,True
+Viikin Baana,2016,00790,00920,adjacent,21809.0,True
+Viikin Baana,2016,00790,00940,adjacent,19324.0,True
+Viikin Baana,2016,00790,00790,own,22814.0,True
+Viikin Baana,2017,00790,00560,adjacent,24802.0,True
+Viikin Baana,2017,00790,00700,adjacent,21449.0,True
+Viikin Baana,2017,00790,00710,adjacent,21371.0,True
+Viikin Baana,2017,00790,00800,adjacent,22253.0,True
+Viikin Baana,2017,00790,00920,adjacent,22284.0,True
+Viikin Baana,2017,00790,00940,adjacent,19611.0,True
+Viikin Baana,2017,00790,00790,own,23199.0,True
+Viikin Baana,2018,00790,00560,adjacent,25315.0,True
+Viikin Baana,2018,00790,00700,adjacent,21845.0,True
+Viikin Baana,2018,00790,00710,adjacent,21822.0,True
+Viikin Baana,2018,00790,00800,adjacent,23356.0,True
+Viikin Baana,2018,00790,00920,adjacent,22723.0,True
+Viikin Baana,2018,00790,00940,adjacent,19965.0,True
+Viikin Baana,2018,00790,00790,own,23454.0,True
+Viikin Baana,2019,00790,00560,adjacent,26029.0,True
+Viikin Baana,2019,00790,00700,adjacent,22432.0,True
+Viikin Baana,2019,00790,00710,adjacent,22390.0,True
+Viikin Baana,2019,00790,00800,adjacent,24079.0,True
+Viikin Baana,2019,00790,00920,adjacent,23556.0,True
+Viikin Baana,2019,00790,00940,adjacent,20329.0,True
+Viikin Baana,2019,00790,00790,own,24051.0,True
+Viikin Baana,2020,00790,00560,adjacent,26175.0,True
+Viikin Baana,2020,00790,00700,adjacent,22676.0,True
+Viikin Baana,2020,00790,00710,adjacent,22594.0,True
+Viikin Baana,2020,00790,00800,adjacent,24027.0,True
+Viikin Baana,2020,00790,00920,adjacent,23865.0,True
+Viikin Baana,2020,00790,00940,adjacent,20429.0,True
+Viikin Baana,2020,00790,00790,own,24397.0,True
+Viikin Baana,2021,00790,00560,adjacent,26788.0,True
+Viikin Baana,2021,00790,00700,adjacent,23206.0,True
+Viikin Baana,2021,00790,00710,adjacent,23071.0,True
+Viikin Baana,2021,00790,00800,adjacent,24814.0,True
+Viikin Baana,2021,00790,00920,adjacent,24566.0,True
+Viikin Baana,2021,00790,00940,adjacent,20825.0,True
+Viikin Baana,2021,00790,00790,own,24952.0,True
+Viikin Baana,2022,00790,00560,adjacent,27584.0,True
+Viikin Baana,2022,00790,00700,adjacent,24189.0,True
+Viikin Baana,2022,00790,00710,adjacent,24119.0,True
+Viikin Baana,2022,00790,00800,adjacent,26119.0,True
+Viikin Baana,2022,00790,00920,adjacent,25350.0,True
+Viikin Baana,2022,00790,00940,adjacent,21565.0,True
+Viikin Baana,2022,00790,00790,own,25727.0,True
+Viikin Baana,2023,00790,00560,adjacent,29300.0,True
+Viikin Baana,2023,00790,00700,adjacent,24992.0,True
+Viikin Baana,2023,00790,00710,adjacent,24997.0,True
+Viikin Baana,2023,00790,00800,adjacent,27253.0,True
+Viikin Baana,2023,00790,00920,adjacent,26560.0,True
+Viikin Baana,2023,00790,00940,adjacent,22413.0,True
+Viikin Baana,2023,00790,00790,own,26572.0,True
+Viikin Baana,2024,00790,00560,adjacent,30416.0,True
+Viikin Baana,2024,00790,00700,adjacent,25468.0,True
+Viikin Baana,2024,00790,00710,adjacent,25614.0,True
+Viikin Baana,2024,00790,00800,adjacent,28249.0,True
+Viikin Baana,2024,00790,00920,adjacent,27715.0,True
+Viikin Baana,2024,00790,00940,adjacent,23045.0,True
+Viikin Baana,2024,00790,00790,own,27465.0,True
+Viikintie,2014,00560,00520,adjacent,20956.0,True
+Viikintie,2014,00560,00550,adjacent,19755.0,True
+Viikintie,2014,00560,00580,adjacent,23383.0,True
+Viikintie,2014,00560,00610,adjacent,23178.0,True
+Viikintie,2014,00560,00650,adjacent,24013.0,True
+Viikintie,2014,00560,00710,adjacent,20417.0,True
+Viikintie,2014,00560,00790,adjacent,22019.0,True
+Viikintie,2014,00560,00800,adjacent,20911.0,True
+Viikintie,2014,00560,00810,adjacent,23324.0,True
+Viikintie,2014,00560,00560,own,23497.0,True
+Viikintie,2015,00560,00520,adjacent,21249.0,True
+Viikintie,2015,00560,00550,adjacent,20318.0,True
+Viikintie,2015,00560,00580,adjacent,22858.0,True
+Viikintie,2015,00560,00610,adjacent,23464.0,True
+Viikintie,2015,00560,00650,adjacent,24191.0,True
+Viikintie,2015,00560,00710,adjacent,20921.0,True
+Viikintie,2015,00560,00790,adjacent,22361.0,True
+Viikintie,2015,00560,00800,adjacent,21171.0,True
+Viikintie,2015,00560,00810,adjacent,23560.0,True
+Viikintie,2015,00560,00560,own,23797.0,True
+Viikintie,2016,00560,00520,adjacent,21611.0,True
+Viikintie,2016,00560,00550,adjacent,20543.0,True
+Viikintie,2016,00560,00580,adjacent,23107.0,True
+Viikintie,2016,00560,00610,adjacent,23893.0,True
+Viikintie,2016,00560,00650,adjacent,24732.0,True
+Viikintie,2016,00560,00710,adjacent,21268.0,True
+Viikintie,2016,00560,00790,adjacent,22814.0,True
+Viikintie,2016,00560,00800,adjacent,21527.0,True
+Viikintie,2016,00560,00810,adjacent,23694.0,True
+Viikintie,2016,00560,00560,own,24297.0,True
+Viikintie,2017,00560,00520,adjacent,22344.0,True
+Viikintie,2017,00560,00550,adjacent,21397.0,True
+Viikintie,2017,00560,00580,adjacent,23940.0,True
+Viikintie,2017,00560,00610,adjacent,24240.0,True
+Viikintie,2017,00560,00650,adjacent,24998.0,True
+Viikintie,2017,00560,00710,adjacent,21371.0,True
+Viikintie,2017,00560,00790,adjacent,23199.0,True
+Viikintie,2017,00560,00800,adjacent,22253.0,True
+Viikintie,2017,00560,00810,adjacent,24300.0,True
+Viikintie,2017,00560,00560,own,24802.0,True
+Viikintie,2018,00560,00520,adjacent,23191.0,True
+Viikintie,2018,00560,00550,adjacent,22492.0,True
+Viikintie,2018,00560,00580,adjacent,24657.0,True
+Viikintie,2018,00560,00610,adjacent,25228.0,True
+Viikintie,2018,00560,00650,adjacent,25607.0,True
+Viikintie,2018,00560,00710,adjacent,21822.0,True
+Viikintie,2018,00560,00790,adjacent,23454.0,True
+Viikintie,2018,00560,00800,adjacent,23356.0,True
+Viikintie,2018,00560,00810,adjacent,25074.0,True
+Viikintie,2018,00560,00560,own,25315.0,True
+Viikintie,2019,00560,00520,adjacent,24333.0,True
+Viikintie,2019,00560,00550,adjacent,23405.0,True
+Viikintie,2019,00560,00580,adjacent,25874.0,True
+Viikintie,2019,00560,00610,adjacent,26276.0,True
+Viikintie,2019,00560,00650,adjacent,26640.0,True
+Viikintie,2019,00560,00710,adjacent,22390.0,True
+Viikintie,2019,00560,00790,adjacent,24051.0,True
+Viikintie,2019,00560,00800,adjacent,24079.0,True
+Viikintie,2019,00560,00810,adjacent,25547.0,True
+Viikintie,2019,00560,00560,own,26029.0,True
+Viikintie,2020,00560,00520,adjacent,25200.0,True
+Viikintie,2020,00560,00550,adjacent,23601.0,True
+Viikintie,2020,00560,00580,adjacent,26526.0,True
+Viikintie,2020,00560,00610,adjacent,26208.0,True
+Viikintie,2020,00560,00650,adjacent,26685.0,True
+Viikintie,2020,00560,00710,adjacent,22594.0,True
+Viikintie,2020,00560,00790,adjacent,24397.0,True
+Viikintie,2020,00560,00800,adjacent,24027.0,True
+Viikintie,2020,00560,00810,adjacent,25593.0,True
+Viikintie,2020,00560,00560,own,26175.0,True
+Viikintie,2021,00560,00520,adjacent,26729.0,True
+Viikintie,2021,00560,00550,adjacent,23854.0,True
+Viikintie,2021,00560,00580,adjacent,28782.0,True
+Viikintie,2021,00560,00610,adjacent,26924.0,True
+Viikintie,2021,00560,00650,adjacent,28204.0,True
+Viikintie,2021,00560,00710,adjacent,23071.0,True
+Viikintie,2021,00560,00790,adjacent,24952.0,True
+Viikintie,2021,00560,00800,adjacent,24814.0,True
+Viikintie,2021,00560,00810,adjacent,26304.0,True
+Viikintie,2021,00560,00560,own,26788.0,True
+Viikintie,2022,00560,00520,adjacent,27536.0,True
+Viikintie,2022,00560,00550,adjacent,24681.0,True
+Viikintie,2022,00560,00580,adjacent,29358.0,True
+Viikintie,2022,00560,00610,adjacent,27954.0,True
+Viikintie,2022,00560,00650,adjacent,28760.0,True
+Viikintie,2022,00560,00710,adjacent,24119.0,True
+Viikintie,2022,00560,00790,adjacent,25727.0,True
+Viikintie,2022,00560,00800,adjacent,26119.0,True
+Viikintie,2022,00560,00810,adjacent,27317.0,True
+Viikintie,2022,00560,00560,own,27584.0,True
+Viikintie,2023,00560,00520,adjacent,28836.0,True
+Viikintie,2023,00560,00550,adjacent,26064.0,True
+Viikintie,2023,00560,00580,adjacent,31063.0,True
+Viikintie,2023,00560,00610,adjacent,29176.0,True
+Viikintie,2023,00560,00650,adjacent,29925.0,True
+Viikintie,2023,00560,00710,adjacent,24997.0,True
+Viikintie,2023,00560,00790,adjacent,26572.0,True
+Viikintie,2023,00560,00800,adjacent,27253.0,True
+Viikintie,2023,00560,00810,adjacent,28512.0,True
+Viikintie,2023,00560,00560,own,29300.0,True
+Viikintie,2024,00560,00520,adjacent,29589.0,True
+Viikintie,2024,00560,00550,adjacent,27455.0,True
+Viikintie,2024,00560,00580,adjacent,31202.0,True
+Viikintie,2024,00560,00610,adjacent,30536.0,True
+Viikintie,2024,00560,00650,adjacent,30719.0,True
+Viikintie,2024,00560,00710,adjacent,25614.0,True
+Viikintie,2024,00560,00790,adjacent,27465.0,True
+Viikintie,2024,00560,00800,adjacent,28249.0,True
+Viikintie,2024,00560,00810,adjacent,29420.0,True
+Viikintie,2024,00560,00560,own,30416.0,True

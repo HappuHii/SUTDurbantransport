@@ -1,0 +1,914 @@
+postal_code,postal_area_name,year,median_disposable_income_eur,income_missing
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2014,25607,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2015,25986,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2016,26642,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2017,27577,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2018,28694,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2019,29706,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2020,29258,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2021,30659,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2022,31186,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2023,32509,False
+00100,Helsinki keskusta - Etu-Töölö (Helsinki),2024,34408,False
+00120,Punavuori - Bulevardi (Helsinki),2014,26219,False
+00120,Punavuori - Bulevardi (Helsinki),2015,26284,False
+00120,Punavuori - Bulevardi (Helsinki),2016,27107,False
+00120,Punavuori - Bulevardi (Helsinki),2017,27518,False
+00120,Punavuori - Bulevardi (Helsinki),2018,28726,False
+00120,Punavuori - Bulevardi (Helsinki),2019,29816,False
+00120,Punavuori - Bulevardi (Helsinki),2020,29684,False
+00120,Punavuori - Bulevardi (Helsinki),2021,30668,False
+00120,Punavuori - Bulevardi (Helsinki),2022,32491,False
+00120,Punavuori - Bulevardi (Helsinki),2023,33557,False
+00120,Punavuori - Bulevardi (Helsinki),2024,35106,False
+00130,Kaartinkaupunki (Helsinki),2014,28113,False
+00130,Kaartinkaupunki (Helsinki),2015,28357,False
+00130,Kaartinkaupunki (Helsinki),2016,28641,False
+00130,Kaartinkaupunki (Helsinki),2017,30479,False
+00130,Kaartinkaupunki (Helsinki),2018,32121,False
+00130,Kaartinkaupunki (Helsinki),2019,32894,False
+00130,Kaartinkaupunki (Helsinki),2020,31558,False
+00130,Kaartinkaupunki (Helsinki),2021,34786,False
+00130,Kaartinkaupunki (Helsinki),2022,35684,False
+00130,Kaartinkaupunki (Helsinki),2023,35917,False
+00130,Kaartinkaupunki (Helsinki),2024,38690,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2014,27597,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2015,27696,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2016,28114,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2017,29439,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2018,30411,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2019,31718,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2020,31333,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2021,32537,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2022,33228,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2023,34775,False
+00140,Kaivopuisto - Ullanlinna (Helsinki),2024,36332,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2014,24866,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2015,25499,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2016,25883,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2017,26543,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2018,27697,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2019,28478,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2020,27997,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2021,29324,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2022,30608,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2023,31790,False
+00150,Punavuori - Eira - Hernesaari (Helsinki),2024,32750,False
+00160,Katajanokka (Helsinki),2014,26665,False
+00160,Katajanokka (Helsinki),2015,27188,False
+00160,Katajanokka (Helsinki),2016,27264,False
+00160,Katajanokka (Helsinki),2017,28092,False
+00160,Katajanokka (Helsinki),2018,28971,False
+00160,Katajanokka (Helsinki),2019,30168,False
+00160,Katajanokka (Helsinki),2020,30270,False
+00160,Katajanokka (Helsinki),2021,30520,False
+00160,Katajanokka (Helsinki),2022,31641,False
+00160,Katajanokka (Helsinki),2023,33207,False
+00160,Katajanokka (Helsinki),2024,34808,False
+00170,Kruununhaka (Helsinki),2014,27199,False
+00170,Kruununhaka (Helsinki),2015,27358,False
+00170,Kruununhaka (Helsinki),2016,27846,False
+00170,Kruununhaka (Helsinki),2017,28489,False
+00170,Kruununhaka (Helsinki),2018,29627,False
+00170,Kruununhaka (Helsinki),2019,30720,False
+00170,Kruununhaka (Helsinki),2020,30591,False
+00170,Kruununhaka (Helsinki),2021,31048,False
+00170,Kruununhaka (Helsinki),2022,32359,False
+00170,Kruununhaka (Helsinki),2023,33593,False
+00170,Kruununhaka (Helsinki),2024,35405,False
+00180,Kamppi - Ruoholahti (Helsinki),2014,23902,False
+00180,Kamppi - Ruoholahti (Helsinki),2015,24243,False
+00180,Kamppi - Ruoholahti (Helsinki),2016,24898,False
+00180,Kamppi - Ruoholahti (Helsinki),2017,25492,False
+00180,Kamppi - Ruoholahti (Helsinki),2018,26340,False
+00180,Kamppi - Ruoholahti (Helsinki),2019,27075,False
+00180,Kamppi - Ruoholahti (Helsinki),2020,26765,False
+00180,Kamppi - Ruoholahti (Helsinki),2021,27306,False
+00180,Kamppi - Ruoholahti (Helsinki),2022,28458,False
+00180,Kamppi - Ruoholahti (Helsinki),2023,29759,False
+00180,Kamppi - Ruoholahti (Helsinki),2024,30624,False
+00190,Suomenlinna (Helsinki),2014,24664,False
+00190,Suomenlinna (Helsinki),2015,24864,False
+00190,Suomenlinna (Helsinki),2016,25931,False
+00190,Suomenlinna (Helsinki),2017,25728,False
+00190,Suomenlinna (Helsinki),2018,26520,False
+00190,Suomenlinna (Helsinki),2019,27688,False
+00190,Suomenlinna (Helsinki),2020,27702,False
+00190,Suomenlinna (Helsinki),2021,29801,False
+00190,Suomenlinna (Helsinki),2022,30062,False
+00190,Suomenlinna (Helsinki),2023,31028,False
+00190,Suomenlinna (Helsinki),2024,32257,False
+00200,Pohjois-Lauttasaari (Helsinki),2014,25945,False
+00200,Pohjois-Lauttasaari (Helsinki),2015,26153,False
+00200,Pohjois-Lauttasaari (Helsinki),2016,26671,False
+00200,Pohjois-Lauttasaari (Helsinki),2017,27378,False
+00200,Pohjois-Lauttasaari (Helsinki),2018,28581,False
+00200,Pohjois-Lauttasaari (Helsinki),2019,29703,False
+00200,Pohjois-Lauttasaari (Helsinki),2020,29864,False
+00200,Pohjois-Lauttasaari (Helsinki),2021,31067,False
+00200,Pohjois-Lauttasaari (Helsinki),2022,32303,False
+00200,Pohjois-Lauttasaari (Helsinki),2023,33780,False
+00200,Pohjois-Lauttasaari (Helsinki),2024,35619,False
+00210,Vattuniemi (Helsinki),2014,29075,False
+00210,Vattuniemi (Helsinki),2015,29616,False
+00210,Vattuniemi (Helsinki),2016,30126,False
+00210,Vattuniemi (Helsinki),2017,30676,False
+00210,Vattuniemi (Helsinki),2018,32309,False
+00210,Vattuniemi (Helsinki),2019,32861,False
+00210,Vattuniemi (Helsinki),2020,32785,False
+00210,Vattuniemi (Helsinki),2021,34267,False
+00210,Vattuniemi (Helsinki),2022,35210,False
+00210,Vattuniemi (Helsinki),2023,36562,False
+00210,Vattuniemi (Helsinki),2024,37916,False
+00220,Jätkäsaari (Helsinki),2014,25466,False
+00220,Jätkäsaari (Helsinki),2015,26238,False
+00220,Jätkäsaari (Helsinki),2016,24899,False
+00220,Jätkäsaari (Helsinki),2017,24816,False
+00220,Jätkäsaari (Helsinki),2018,26031,False
+00220,Jätkäsaari (Helsinki),2019,27295,False
+00220,Jätkäsaari (Helsinki),2020,26993,False
+00220,Jätkäsaari (Helsinki),2021,27679,False
+00220,Jätkäsaari (Helsinki),2022,29126,False
+00220,Jätkäsaari (Helsinki),2023,30362,False
+00220,Jätkäsaari (Helsinki),2024,31735,False
+00240,Länsi-Pasila (Helsinki),2014,22224,False
+00240,Länsi-Pasila (Helsinki),2015,22501,False
+00240,Länsi-Pasila (Helsinki),2016,22600,False
+00240,Länsi-Pasila (Helsinki),2017,23038,False
+00240,Länsi-Pasila (Helsinki),2018,24146,False
+00240,Länsi-Pasila (Helsinki),2019,25322,False
+00240,Länsi-Pasila (Helsinki),2020,25607,False
+00240,Länsi-Pasila (Helsinki),2021,26616,False
+00240,Länsi-Pasila (Helsinki),2022,27703,False
+00240,Länsi-Pasila (Helsinki),2023,29348,False
+00240,Länsi-Pasila (Helsinki),2024,30182,False
+00250,Taka-Töölö (Helsinki),2014,24332,False
+00250,Taka-Töölö (Helsinki),2015,24745,False
+00250,Taka-Töölö (Helsinki),2016,25197,False
+00250,Taka-Töölö (Helsinki),2017,25958,False
+00250,Taka-Töölö (Helsinki),2018,26636,False
+00250,Taka-Töölö (Helsinki),2019,27726,False
+00250,Taka-Töölö (Helsinki),2020,27627,False
+00250,Taka-Töölö (Helsinki),2021,28321,False
+00250,Taka-Töölö (Helsinki),2022,29419,False
+00250,Taka-Töölö (Helsinki),2023,30713,False
+00250,Taka-Töölö (Helsinki),2024,32339,False
+00260,Keski-Töölö (Helsinki),2014,25427,False
+00260,Keski-Töölö (Helsinki),2015,25499,False
+00260,Keski-Töölö (Helsinki),2016,25818,False
+00260,Keski-Töölö (Helsinki),2017,27025,False
+00260,Keski-Töölö (Helsinki),2018,28096,False
+00260,Keski-Töölö (Helsinki),2019,28959,False
+00260,Keski-Töölö (Helsinki),2020,28647,False
+00260,Keski-Töölö (Helsinki),2021,29899,False
+00260,Keski-Töölö (Helsinki),2022,31036,False
+00260,Keski-Töölö (Helsinki),2023,32342,False
+00260,Keski-Töölö (Helsinki),2024,33827,False
+00270,Pohjois-Meilahti (Helsinki),2014,23397,False
+00270,Pohjois-Meilahti (Helsinki),2015,23742,False
+00270,Pohjois-Meilahti (Helsinki),2016,24057,False
+00270,Pohjois-Meilahti (Helsinki),2017,24382,False
+00270,Pohjois-Meilahti (Helsinki),2018,25312,False
+00270,Pohjois-Meilahti (Helsinki),2019,26245,False
+00270,Pohjois-Meilahti (Helsinki),2020,26461,False
+00270,Pohjois-Meilahti (Helsinki),2021,27120,False
+00270,Pohjois-Meilahti (Helsinki),2022,28455,False
+00270,Pohjois-Meilahti (Helsinki),2023,30080,False
+00270,Pohjois-Meilahti (Helsinki),2024,31224,False
+00280,Ruskeasuo (Helsinki),2014,22256,False
+00280,Ruskeasuo (Helsinki),2015,22407,False
+00280,Ruskeasuo (Helsinki),2016,22344,False
+00280,Ruskeasuo (Helsinki),2017,23435,False
+00280,Ruskeasuo (Helsinki),2018,24342,False
+00280,Ruskeasuo (Helsinki),2019,25174,False
+00280,Ruskeasuo (Helsinki),2020,25446,False
+00280,Ruskeasuo (Helsinki),2021,25886,False
+00280,Ruskeasuo (Helsinki),2022,27205,False
+00280,Ruskeasuo (Helsinki),2023,28311,False
+00280,Ruskeasuo (Helsinki),2024,29698,False
+00290,Meilahden sairaala-alue (Helsinki),2014,27085,False
+00290,Meilahden sairaala-alue (Helsinki),2015,26642,False
+00290,Meilahden sairaala-alue (Helsinki),2016,27946,False
+00290,Meilahden sairaala-alue (Helsinki),2017,29092,False
+00290,Meilahden sairaala-alue (Helsinki),2018,29589,False
+00290,Meilahden sairaala-alue (Helsinki),2019,32443,False
+00290,Meilahden sairaala-alue (Helsinki),2020,31031,False
+00290,Meilahden sairaala-alue (Helsinki),2021,32243,False
+00290,Meilahden sairaala-alue (Helsinki),2022,32532,False
+00290,Meilahden sairaala-alue (Helsinki),2023,33565,False
+00290,Meilahden sairaala-alue (Helsinki),2024,33907,False
+00300,Pikku Huopalahti (Helsinki),2014,23612,False
+00300,Pikku Huopalahti (Helsinki),2015,23736,False
+00300,Pikku Huopalahti (Helsinki),2016,24120,False
+00300,Pikku Huopalahti (Helsinki),2017,24187,False
+00300,Pikku Huopalahti (Helsinki),2018,24733,False
+00300,Pikku Huopalahti (Helsinki),2019,25499,False
+00300,Pikku Huopalahti (Helsinki),2020,25549,False
+00300,Pikku Huopalahti (Helsinki),2021,25981,False
+00300,Pikku Huopalahti (Helsinki),2022,27364,False
+00300,Pikku Huopalahti (Helsinki),2023,28066,False
+00300,Pikku Huopalahti (Helsinki),2024,29037,False
+00310,Kivihaka (Helsinki),2014,23344,False
+00310,Kivihaka (Helsinki),2015,23346,False
+00310,Kivihaka (Helsinki),2016,23744,False
+00310,Kivihaka (Helsinki),2017,24419,False
+00310,Kivihaka (Helsinki),2018,24805,False
+00310,Kivihaka (Helsinki),2019,24998,False
+00310,Kivihaka (Helsinki),2020,25047,False
+00310,Kivihaka (Helsinki),2021,26720,False
+00310,Kivihaka (Helsinki),2022,27644,False
+00310,Kivihaka (Helsinki),2023,29628,False
+00310,Kivihaka (Helsinki),2024,30188,False
+00320,Etelä-Haaga (Helsinki),2014,23136,False
+00320,Etelä-Haaga (Helsinki),2015,23266,False
+00320,Etelä-Haaga (Helsinki),2016,23841,False
+00320,Etelä-Haaga (Helsinki),2017,24399,False
+00320,Etelä-Haaga (Helsinki),2018,25297,False
+00320,Etelä-Haaga (Helsinki),2019,26496,False
+00320,Etelä-Haaga (Helsinki),2020,26541,False
+00320,Etelä-Haaga (Helsinki),2021,27524,False
+00320,Etelä-Haaga (Helsinki),2022,28411,False
+00320,Etelä-Haaga (Helsinki),2023,29788,False
+00320,Etelä-Haaga (Helsinki),2024,31333,False
+00330,Munkkiniemi (Helsinki),2014,26686,False
+00330,Munkkiniemi (Helsinki),2015,27081,False
+00330,Munkkiniemi (Helsinki),2016,27409,False
+00330,Munkkiniemi (Helsinki),2017,27897,False
+00330,Munkkiniemi (Helsinki),2018,29135,False
+00330,Munkkiniemi (Helsinki),2019,30028,False
+00330,Munkkiniemi (Helsinki),2020,30423,False
+00330,Munkkiniemi (Helsinki),2021,31591,False
+00330,Munkkiniemi (Helsinki),2022,33029,False
+00330,Munkkiniemi (Helsinki),2023,34225,False
+00330,Munkkiniemi (Helsinki),2024,36005,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2014,32384,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2015,32520,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2016,32171,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2017,33281,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2018,33601,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2019,34641,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2020,34465,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2021,36661,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2022,38583,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2023,38705,False
+00340,Kuusisaari - Lehtisaari (Helsinki),2024,40673,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2014,22893,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2015,23383,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2016,23811,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2017,24176,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2018,25182,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2019,25879,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2020,26348,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2021,27138,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2022,28171,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2023,29412,False
+00350,Munkkivuori - Niemenmäki (Helsinki),2024,30611,False
+00360,Pajamäki (Helsinki),2014,22103,False
+00360,Pajamäki (Helsinki),2015,22438,False
+00360,Pajamäki (Helsinki),2016,22986,False
+00360,Pajamäki (Helsinki),2017,23575,False
+00360,Pajamäki (Helsinki),2018,24005,False
+00360,Pajamäki (Helsinki),2019,24384,False
+00360,Pajamäki (Helsinki),2020,24695,False
+00360,Pajamäki (Helsinki),2021,25501,False
+00360,Pajamäki (Helsinki),2022,26762,False
+00360,Pajamäki (Helsinki),2023,28086,False
+00360,Pajamäki (Helsinki),2024,29636,False
+00370,Reimarla (Helsinki),2014,22716,False
+00370,Reimarla (Helsinki),2015,22751,False
+00370,Reimarla (Helsinki),2016,22813,False
+00370,Reimarla (Helsinki),2017,23333,False
+00370,Reimarla (Helsinki),2018,23930,False
+00370,Reimarla (Helsinki),2019,24608,False
+00370,Reimarla (Helsinki),2020,25133,False
+00370,Reimarla (Helsinki),2021,25767,False
+00370,Reimarla (Helsinki),2022,26331,False
+00370,Reimarla (Helsinki),2023,27221,False
+00370,Reimarla (Helsinki),2024,28411,False
+00380,Pitäjänmäen yritysalue (Helsinki),2014,23191,False
+00380,Pitäjänmäen yritysalue (Helsinki),2015,23384,False
+00380,Pitäjänmäen yritysalue (Helsinki),2016,23516,False
+00380,Pitäjänmäen yritysalue (Helsinki),2017,24047,False
+00380,Pitäjänmäen yritysalue (Helsinki),2018,24334,False
+00380,Pitäjänmäen yritysalue (Helsinki),2019,25110,False
+00380,Pitäjänmäen yritysalue (Helsinki),2020,25697,False
+00380,Pitäjänmäen yritysalue (Helsinki),2021,26072,False
+00380,Pitäjänmäen yritysalue (Helsinki),2022,26855,False
+00380,Pitäjänmäen yritysalue (Helsinki),2023,28058,False
+00380,Pitäjänmäen yritysalue (Helsinki),2024,29048,False
+00390,Konala (Helsinki),2014,23439,False
+00390,Konala (Helsinki),2015,23388,False
+00390,Konala (Helsinki),2016,23522,False
+00390,Konala (Helsinki),2017,24080,False
+00390,Konala (Helsinki),2018,24292,False
+00390,Konala (Helsinki),2019,25278,False
+00390,Konala (Helsinki),2020,25474,False
+00390,Konala (Helsinki),2021,25568,False
+00390,Konala (Helsinki),2022,26468,False
+00390,Konala (Helsinki),2023,27405,False
+00390,Konala (Helsinki),2024,28988,False
+00400,Pohjois-Haaga (Helsinki),2014,20504,False
+00400,Pohjois-Haaga (Helsinki),2015,20909,False
+00400,Pohjois-Haaga (Helsinki),2016,21185,False
+00400,Pohjois-Haaga (Helsinki),2017,21470,False
+00400,Pohjois-Haaga (Helsinki),2018,22152,False
+00400,Pohjois-Haaga (Helsinki),2019,22870,False
+00400,Pohjois-Haaga (Helsinki),2020,22750,False
+00400,Pohjois-Haaga (Helsinki),2021,23490,False
+00400,Pohjois-Haaga (Helsinki),2022,25011,False
+00400,Pohjois-Haaga (Helsinki),2023,26034,False
+00400,Pohjois-Haaga (Helsinki),2024,26909,False
+00410,Malminkartano (Helsinki),2014,19597,False
+00410,Malminkartano (Helsinki),2015,20015,False
+00410,Malminkartano (Helsinki),2016,20336,False
+00410,Malminkartano (Helsinki),2017,20953,False
+00410,Malminkartano (Helsinki),2018,21778,False
+00410,Malminkartano (Helsinki),2019,22201,False
+00410,Malminkartano (Helsinki),2020,22588,False
+00410,Malminkartano (Helsinki),2021,23263,False
+00410,Malminkartano (Helsinki),2022,24009,False
+00410,Malminkartano (Helsinki),2023,24596,False
+00410,Malminkartano (Helsinki),2024,25291,False
+00420,Kannelmäki (Helsinki),2014,20110,False
+00420,Kannelmäki (Helsinki),2015,20214,False
+00420,Kannelmäki (Helsinki),2016,20232,False
+00420,Kannelmäki (Helsinki),2017,20685,False
+00420,Kannelmäki (Helsinki),2018,21392,False
+00420,Kannelmäki (Helsinki),2019,22009,False
+00420,Kannelmäki (Helsinki),2020,22088,False
+00420,Kannelmäki (Helsinki),2021,22378,False
+00420,Kannelmäki (Helsinki),2022,23286,False
+00420,Kannelmäki (Helsinki),2023,24397,False
+00420,Kannelmäki (Helsinki),2024,25097,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2014,26526,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2015,26796,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2016,26959,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2017,26859,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2018,27537,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2019,27819,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2020,27763,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2021,28797,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2022,29972,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2023,31559,False
+00430,Maununneva - Kuninkaantammi (Helsinki),2024,32524,False
+00440,Lassila (Helsinki),2014,21070,False
+00440,Lassila (Helsinki),2015,21435,False
+00440,Lassila (Helsinki),2016,21449,False
+00440,Lassila (Helsinki),2017,22065,False
+00440,Lassila (Helsinki),2018,22781,False
+00440,Lassila (Helsinki),2019,24153,False
+00440,Lassila (Helsinki),2020,23842,False
+00440,Lassila (Helsinki),2021,24470,False
+00440,Lassila (Helsinki),2022,25009,False
+00440,Lassila (Helsinki),2023,26573,False
+00440,Lassila (Helsinki),2024,27029,False
+00500,Sörnäinen - Harju (Helsinki),2014,20567,False
+00500,Sörnäinen - Harju (Helsinki),2015,20823,False
+00500,Sörnäinen - Harju (Helsinki),2016,21226,False
+00500,Sörnäinen - Harju (Helsinki),2017,22007,False
+00500,Sörnäinen - Harju (Helsinki),2018,22677,False
+00500,Sörnäinen - Harju (Helsinki),2019,23436,False
+00500,Sörnäinen - Harju (Helsinki),2020,23319,False
+00500,Sörnäinen - Harju (Helsinki),2021,24247,False
+00500,Sörnäinen - Harju (Helsinki),2022,24784,False
+00500,Sörnäinen - Harju (Helsinki),2023,25586,False
+00500,Sörnäinen - Harju (Helsinki),2024,25961,False
+00510,Alppila - Vallila (Helsinki),2014,20798,False
+00510,Alppila - Vallila (Helsinki),2015,21080,False
+00510,Alppila - Vallila (Helsinki),2016,22230,False
+00510,Alppila - Vallila (Helsinki),2017,22916,False
+00510,Alppila - Vallila (Helsinki),2018,24021,False
+00510,Alppila - Vallila (Helsinki),2019,25000,False
+00510,Alppila - Vallila (Helsinki),2020,24667,False
+00510,Alppila - Vallila (Helsinki),2021,25688,False
+00510,Alppila - Vallila (Helsinki),2022,26761,False
+00510,Alppila - Vallila (Helsinki),2023,27823,False
+00510,Alppila - Vallila (Helsinki),2024,28727,False
+00520,Itä- ja Keski-Pasila (Helsinki),2014,20956,False
+00520,Itä- ja Keski-Pasila (Helsinki),2015,21249,False
+00520,Itä- ja Keski-Pasila (Helsinki),2016,21611,False
+00520,Itä- ja Keski-Pasila (Helsinki),2017,22344,False
+00520,Itä- ja Keski-Pasila (Helsinki),2018,23191,False
+00520,Itä- ja Keski-Pasila (Helsinki),2019,24333,False
+00520,Itä- ja Keski-Pasila (Helsinki),2020,25200,False
+00520,Itä- ja Keski-Pasila (Helsinki),2021,26729,False
+00520,Itä- ja Keski-Pasila (Helsinki),2022,27536,False
+00520,Itä- ja Keski-Pasila (Helsinki),2023,28836,False
+00520,Itä- ja Keski-Pasila (Helsinki),2024,29589,False
+00530,Kallio (Helsinki),2014,21300,False
+00530,Kallio (Helsinki),2015,21531,False
+00530,Kallio (Helsinki),2016,22058,False
+00530,Kallio (Helsinki),2017,22939,False
+00530,Kallio (Helsinki),2018,23784,False
+00530,Kallio (Helsinki),2019,24551,False
+00530,Kallio (Helsinki),2020,24099,False
+00530,Kallio (Helsinki),2021,24884,False
+00530,Kallio (Helsinki),2022,25920,False
+00530,Kallio (Helsinki),2023,27159,False
+00530,Kallio (Helsinki),2024,28216,False
+00540,Kalasatama - Sompasaari (Helsinki),2014,22533,False
+00540,Kalasatama - Sompasaari (Helsinki),2015,24339,False
+00540,Kalasatama - Sompasaari (Helsinki),2016,25322,False
+00540,Kalasatama - Sompasaari (Helsinki),2017,26242,False
+00540,Kalasatama - Sompasaari (Helsinki),2018,28022,False
+00540,Kalasatama - Sompasaari (Helsinki),2019,28509,False
+00540,Kalasatama - Sompasaari (Helsinki),2020,28866,False
+00540,Kalasatama - Sompasaari (Helsinki),2021,30132,False
+00540,Kalasatama - Sompasaari (Helsinki),2022,30920,False
+00540,Kalasatama - Sompasaari (Helsinki),2023,32405,False
+00540,Kalasatama - Sompasaari (Helsinki),2024,33876,False
+00550,Vallila - Hermanni (Helsinki),2014,19755,False
+00550,Vallila - Hermanni (Helsinki),2015,20318,False
+00550,Vallila - Hermanni (Helsinki),2016,20543,False
+00550,Vallila - Hermanni (Helsinki),2017,21397,False
+00550,Vallila - Hermanni (Helsinki),2018,22492,False
+00550,Vallila - Hermanni (Helsinki),2019,23405,False
+00550,Vallila - Hermanni (Helsinki),2020,23601,False
+00550,Vallila - Hermanni (Helsinki),2021,23854,False
+00550,Vallila - Hermanni (Helsinki),2022,24681,False
+00550,Vallila - Hermanni (Helsinki),2023,26064,False
+00550,Vallila - Hermanni (Helsinki),2024,27455,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2014,23497,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2015,23797,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2016,24297,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2017,24802,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2018,25315,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2019,26029,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2020,26175,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2021,26788,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2022,27584,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2023,29300,False
+00560,Toukola - Kumpula - Vanhakaupunki (Helsinki),2024,30416,False
+00570,Kulosaari (Helsinki),2014,27050,False
+00570,Kulosaari (Helsinki),2015,27184,False
+00570,Kulosaari (Helsinki),2016,27294,False
+00570,Kulosaari (Helsinki),2017,28001,False
+00570,Kulosaari (Helsinki),2018,29353,False
+00570,Kulosaari (Helsinki),2019,30621,False
+00570,Kulosaari (Helsinki),2020,31067,False
+00570,Kulosaari (Helsinki),2021,32821,False
+00570,Kulosaari (Helsinki),2022,33680,False
+00570,Kulosaari (Helsinki),2023,34696,False
+00570,Kulosaari (Helsinki),2024,36639,False
+00580,Kalasatama - Kyläsaari (Helsinki),2014,23383,False
+00580,Kalasatama - Kyläsaari (Helsinki),2015,22858,False
+00580,Kalasatama - Kyläsaari (Helsinki),2016,23107,False
+00580,Kalasatama - Kyläsaari (Helsinki),2017,23940,False
+00580,Kalasatama - Kyläsaari (Helsinki),2018,24657,False
+00580,Kalasatama - Kyläsaari (Helsinki),2019,25874,False
+00580,Kalasatama - Kyläsaari (Helsinki),2020,26526,False
+00580,Kalasatama - Kyläsaari (Helsinki),2021,28782,False
+00580,Kalasatama - Kyläsaari (Helsinki),2022,29358,False
+00580,Kalasatama - Kyläsaari (Helsinki),2023,31063,False
+00580,Kalasatama - Kyläsaari (Helsinki),2024,31202,False
+00590,Kruunuvuorenranta (Helsinki),2014,32443,False
+00590,Kruunuvuorenranta (Helsinki),2015,31935,False
+00590,Kruunuvuorenranta (Helsinki),2016,26485,False
+00590,Kruunuvuorenranta (Helsinki),2017,26907,False
+00590,Kruunuvuorenranta (Helsinki),2018,26897,False
+00590,Kruunuvuorenranta (Helsinki),2019,27448,False
+00590,Kruunuvuorenranta (Helsinki),2020,27462,False
+00590,Kruunuvuorenranta (Helsinki),2021,27812,False
+00590,Kruunuvuorenranta (Helsinki),2022,29047,False
+00590,Kruunuvuorenranta (Helsinki),2023,30529,False
+00590,Kruunuvuorenranta (Helsinki),2024,31537,False
+00600,Koskela (Helsinki),2014,17919,False
+00600,Koskela (Helsinki),2015,18259,False
+00600,Koskela (Helsinki),2016,18418,False
+00600,Koskela (Helsinki),2017,18699,False
+00600,Koskela (Helsinki),2018,19268,False
+00600,Koskela (Helsinki),2019,19915,False
+00600,Koskela (Helsinki),2020,20769,False
+00600,Koskela (Helsinki),2021,21890,False
+00600,Koskela (Helsinki),2022,23372,False
+00600,Koskela (Helsinki),2023,24370,False
+00600,Koskela (Helsinki),2024,26753,False
+00610,Käpylä (Helsinki),2014,23178,False
+00610,Käpylä (Helsinki),2015,23464,False
+00610,Käpylä (Helsinki),2016,23893,False
+00610,Käpylä (Helsinki),2017,24240,False
+00610,Käpylä (Helsinki),2018,25228,False
+00610,Käpylä (Helsinki),2019,26276,False
+00610,Käpylä (Helsinki),2020,26208,False
+00610,Käpylä (Helsinki),2021,26924,False
+00610,Käpylä (Helsinki),2022,27954,False
+00610,Käpylä (Helsinki),2023,29176,False
+00610,Käpylä (Helsinki),2024,30536,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2014,24099,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2015,24457,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2016,25230,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2017,24966,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2018,26581,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2019,27418,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2020,27748,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2021,28724,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2022,30102,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2023,30924,False
+00620,Metsälä - Etelä-Oulunkylä (Helsinki),2024,32683,False
+00630,Maunula (Helsinki),2014,20149,False
+00630,Maunula (Helsinki),2015,20517,False
+00630,Maunula (Helsinki),2016,21064,False
+00630,Maunula (Helsinki),2017,21562,False
+00630,Maunula (Helsinki),2018,22464,False
+00630,Maunula (Helsinki),2019,23008,False
+00630,Maunula (Helsinki),2020,23296,False
+00630,Maunula (Helsinki),2021,24150,False
+00630,Maunula (Helsinki),2022,25259,False
+00630,Maunula (Helsinki),2023,26677,False
+00630,Maunula (Helsinki),2024,27292,False
+00640,Oulunkylä - Patola (Helsinki),2014,22990,False
+00640,Oulunkylä - Patola (Helsinki),2015,23295,False
+00640,Oulunkylä - Patola (Helsinki),2016,23507,False
+00640,Oulunkylä - Patola (Helsinki),2017,24080,False
+00640,Oulunkylä - Patola (Helsinki),2018,25157,False
+00640,Oulunkylä - Patola (Helsinki),2019,25897,False
+00640,Oulunkylä - Patola (Helsinki),2020,25925,False
+00640,Oulunkylä - Patola (Helsinki),2021,26878,False
+00640,Oulunkylä - Patola (Helsinki),2022,27486,False
+00640,Oulunkylä - Patola (Helsinki),2023,28841,False
+00640,Oulunkylä - Patola (Helsinki),2024,30089,False
+00650,Veräjämäki (Helsinki),2014,24013,False
+00650,Veräjämäki (Helsinki),2015,24191,False
+00650,Veräjämäki (Helsinki),2016,24732,False
+00650,Veräjämäki (Helsinki),2017,24998,False
+00650,Veräjämäki (Helsinki),2018,25607,False
+00650,Veräjämäki (Helsinki),2019,26640,False
+00650,Veräjämäki (Helsinki),2020,26685,False
+00650,Veräjämäki (Helsinki),2021,28204,False
+00650,Veräjämäki (Helsinki),2022,28760,False
+00650,Veräjämäki (Helsinki),2023,29925,False
+00650,Veräjämäki (Helsinki),2024,30719,False
+00660,Länsi-Pakila (Helsinki),2014,28917,False
+00660,Länsi-Pakila (Helsinki),2015,29367,False
+00660,Länsi-Pakila (Helsinki),2016,29506,False
+00660,Länsi-Pakila (Helsinki),2017,30046,False
+00660,Länsi-Pakila (Helsinki),2018,31174,False
+00660,Länsi-Pakila (Helsinki),2019,32594,False
+00660,Länsi-Pakila (Helsinki),2020,33051,False
+00660,Länsi-Pakila (Helsinki),2021,34117,False
+00660,Länsi-Pakila (Helsinki),2022,35334,False
+00660,Länsi-Pakila (Helsinki),2023,36641,False
+00660,Länsi-Pakila (Helsinki),2024,37827,False
+00670,Paloheinä (Helsinki),2014,30416,False
+00670,Paloheinä (Helsinki),2015,31147,False
+00670,Paloheinä (Helsinki),2016,31431,False
+00670,Paloheinä (Helsinki),2017,32090,False
+00670,Paloheinä (Helsinki),2018,33186,False
+00670,Paloheinä (Helsinki),2019,34225,False
+00670,Paloheinä (Helsinki),2020,34005,False
+00670,Paloheinä (Helsinki),2021,35431,False
+00670,Paloheinä (Helsinki),2022,36605,False
+00670,Paloheinä (Helsinki),2023,38223,False
+00670,Paloheinä (Helsinki),2024,39653,False
+00680,Itä-Pakila (Helsinki),2014,28180,False
+00680,Itä-Pakila (Helsinki),2015,28198,False
+00680,Itä-Pakila (Helsinki),2016,29168,False
+00680,Itä-Pakila (Helsinki),2017,29228,False
+00680,Itä-Pakila (Helsinki),2018,30405,False
+00680,Itä-Pakila (Helsinki),2019,31182,False
+00680,Itä-Pakila (Helsinki),2020,31578,False
+00680,Itä-Pakila (Helsinki),2021,32943,False
+00680,Itä-Pakila (Helsinki),2022,34277,False
+00680,Itä-Pakila (Helsinki),2023,36209,False
+00680,Itä-Pakila (Helsinki),2024,38196,False
+00690,Torpparinmäki (Helsinki),2014,26103,False
+00690,Torpparinmäki (Helsinki),2015,26453,False
+00690,Torpparinmäki (Helsinki),2016,26980,False
+00690,Torpparinmäki (Helsinki),2017,27220,False
+00690,Torpparinmäki (Helsinki),2018,27689,False
+00690,Torpparinmäki (Helsinki),2019,28873,False
+00690,Torpparinmäki (Helsinki),2020,29125,False
+00690,Torpparinmäki (Helsinki),2021,30402,False
+00690,Torpparinmäki (Helsinki),2022,31460,False
+00690,Torpparinmäki (Helsinki),2023,33525,False
+00690,Torpparinmäki (Helsinki),2024,34919,False
+00700,Malmi (Helsinki),2014,20940,False
+00700,Malmi (Helsinki),2015,20989,False
+00700,Malmi (Helsinki),2016,21092,False
+00700,Malmi (Helsinki),2017,21449,False
+00700,Malmi (Helsinki),2018,21845,False
+00700,Malmi (Helsinki),2019,22432,False
+00700,Malmi (Helsinki),2020,22676,False
+00700,Malmi (Helsinki),2021,23206,False
+00700,Malmi (Helsinki),2022,24189,False
+00700,Malmi (Helsinki),2023,24992,False
+00700,Malmi (Helsinki),2024,25468,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2014,20417,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2015,20921,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2016,21268,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2017,21371,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2018,21822,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2019,22390,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2020,22594,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2021,23071,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2022,24119,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2023,24997,False
+00710,Pihlajamäki - Viikinmäki (Helsinki),2024,25614,False
+00720,Pukinmäki (Helsinki),2014,21066,False
+00720,Pukinmäki (Helsinki),2015,21441,False
+00720,Pukinmäki (Helsinki),2016,21474,False
+00720,Pukinmäki (Helsinki),2017,21748,False
+00720,Pukinmäki (Helsinki),2018,22516,False
+00720,Pukinmäki (Helsinki),2019,23092,False
+00720,Pukinmäki (Helsinki),2020,23187,False
+00720,Pukinmäki (Helsinki),2021,23874,False
+00720,Pukinmäki (Helsinki),2022,24683,False
+00720,Pukinmäki (Helsinki),2023,25812,False
+00720,Pukinmäki (Helsinki),2024,26624,False
+00730,Tapanila (Helsinki),2014,24731,False
+00730,Tapanila (Helsinki),2015,24966,False
+00730,Tapanila (Helsinki),2016,25246,False
+00730,Tapanila (Helsinki),2017,25673,False
+00730,Tapanila (Helsinki),2018,26319,False
+00730,Tapanila (Helsinki),2019,27123,False
+00730,Tapanila (Helsinki),2020,27223,False
+00730,Tapanila (Helsinki),2021,28064,False
+00730,Tapanila (Helsinki),2022,28782,False
+00730,Tapanila (Helsinki),2023,29956,False
+00730,Tapanila (Helsinki),2024,31584,False
+00740,Siltamäki (Helsinki),2014,22351,False
+00740,Siltamäki (Helsinki),2015,22481,False
+00740,Siltamäki (Helsinki),2016,22604,False
+00740,Siltamäki (Helsinki),2017,23066,False
+00740,Siltamäki (Helsinki),2018,24002,False
+00740,Siltamäki (Helsinki),2019,24821,False
+00740,Siltamäki (Helsinki),2020,24839,False
+00740,Siltamäki (Helsinki),2021,25524,False
+00740,Siltamäki (Helsinki),2022,26594,False
+00740,Siltamäki (Helsinki),2023,27804,False
+00740,Siltamäki (Helsinki),2024,28916,False
+00750,Tapulikaupunki (Helsinki),2014,22092,False
+00750,Tapulikaupunki (Helsinki),2015,22222,False
+00750,Tapulikaupunki (Helsinki),2016,22489,False
+00750,Tapulikaupunki (Helsinki),2017,22699,False
+00750,Tapulikaupunki (Helsinki),2018,23263,False
+00750,Tapulikaupunki (Helsinki),2019,24079,False
+00750,Tapulikaupunki (Helsinki),2020,24012,False
+00750,Tapulikaupunki (Helsinki),2021,24463,False
+00750,Tapulikaupunki (Helsinki),2022,25334,False
+00750,Tapulikaupunki (Helsinki),2023,26223,False
+00750,Tapulikaupunki (Helsinki),2024,27457,False
+00760,Puistola - Heikinlaakso (Helsinki),2014,25962,False
+00760,Puistola - Heikinlaakso (Helsinki),2015,26237,False
+00760,Puistola - Heikinlaakso (Helsinki),2016,26486,False
+00760,Puistola - Heikinlaakso (Helsinki),2017,27103,False
+00760,Puistola - Heikinlaakso (Helsinki),2018,27477,False
+00760,Puistola - Heikinlaakso (Helsinki),2019,28334,False
+00760,Puistola - Heikinlaakso (Helsinki),2020,28219,False
+00760,Puistola - Heikinlaakso (Helsinki),2021,29095,False
+00760,Puistola - Heikinlaakso (Helsinki),2022,30320,False
+00760,Puistola - Heikinlaakso (Helsinki),2023,31860,False
+00760,Puistola - Heikinlaakso (Helsinki),2024,32975,False
+00770,Jakomäki - Alppikylä (Helsinki),2014,18936,False
+00770,Jakomäki - Alppikylä (Helsinki),2015,19391,False
+00770,Jakomäki - Alppikylä (Helsinki),2016,19672,False
+00770,Jakomäki - Alppikylä (Helsinki),2017,20194,False
+00770,Jakomäki - Alppikylä (Helsinki),2018,20682,False
+00770,Jakomäki - Alppikylä (Helsinki),2019,21417,False
+00770,Jakomäki - Alppikylä (Helsinki),2020,21619,False
+00770,Jakomäki - Alppikylä (Helsinki),2021,22003,False
+00770,Jakomäki - Alppikylä (Helsinki),2022,22906,False
+00770,Jakomäki - Alppikylä (Helsinki),2023,23914,False
+00770,Jakomäki - Alppikylä (Helsinki),2024,24368,False
+00780,Tapaninvainio (Helsinki),2014,24733,False
+00780,Tapaninvainio (Helsinki),2015,24918,False
+00780,Tapaninvainio (Helsinki),2016,24916,False
+00780,Tapaninvainio (Helsinki),2017,25571,False
+00780,Tapaninvainio (Helsinki),2018,26272,False
+00780,Tapaninvainio (Helsinki),2019,27190,False
+00780,Tapaninvainio (Helsinki),2020,27259,False
+00780,Tapaninvainio (Helsinki),2021,28412,False
+00780,Tapaninvainio (Helsinki),2022,29099,False
+00780,Tapaninvainio (Helsinki),2023,30258,False
+00780,Tapaninvainio (Helsinki),2024,31894,False
+00790,Viikki (Helsinki),2014,22019,False
+00790,Viikki (Helsinki),2015,22361,False
+00790,Viikki (Helsinki),2016,22814,False
+00790,Viikki (Helsinki),2017,23199,False
+00790,Viikki (Helsinki),2018,23454,False
+00790,Viikki (Helsinki),2019,24051,False
+00790,Viikki (Helsinki),2020,24397,False
+00790,Viikki (Helsinki),2021,24952,False
+00790,Viikki (Helsinki),2022,25727,False
+00790,Viikki (Helsinki),2023,26572,False
+00790,Viikki (Helsinki),2024,27465,False
+00800,Länsi-Herttoniemi (Helsinki),2014,20911,False
+00800,Länsi-Herttoniemi (Helsinki),2015,21171,False
+00800,Länsi-Herttoniemi (Helsinki),2016,21527,False
+00800,Länsi-Herttoniemi (Helsinki),2017,22253,False
+00800,Länsi-Herttoniemi (Helsinki),2018,23356,False
+00800,Länsi-Herttoniemi (Helsinki),2019,24079,False
+00800,Länsi-Herttoniemi (Helsinki),2020,24027,False
+00800,Länsi-Herttoniemi (Helsinki),2021,24814,False
+00800,Länsi-Herttoniemi (Helsinki),2022,26119,False
+00800,Länsi-Herttoniemi (Helsinki),2023,27253,False
+00800,Länsi-Herttoniemi (Helsinki),2024,28249,False
+00810,Herttoniemenranta (Helsinki),2014,23324,False
+00810,Herttoniemenranta (Helsinki),2015,23560,False
+00810,Herttoniemenranta (Helsinki),2016,23694,False
+00810,Herttoniemenranta (Helsinki),2017,24300,False
+00810,Herttoniemenranta (Helsinki),2018,25074,False
+00810,Herttoniemenranta (Helsinki),2019,25547,False
+00810,Herttoniemenranta (Helsinki),2020,25593,False
+00810,Herttoniemenranta (Helsinki),2021,26304,False
+00810,Herttoniemenranta (Helsinki),2022,27317,False
+00810,Herttoniemenranta (Helsinki),2023,28512,False
+00810,Herttoniemenranta (Helsinki),2024,29420,False
+00820,Roihuvuori (Helsinki),2014,19809,False
+00820,Roihuvuori (Helsinki),2015,20133,False
+00820,Roihuvuori (Helsinki),2016,20510,False
+00820,Roihuvuori (Helsinki),2017,21169,False
+00820,Roihuvuori (Helsinki),2018,21920,False
+00820,Roihuvuori (Helsinki),2019,22575,False
+00820,Roihuvuori (Helsinki),2020,23046,False
+00820,Roihuvuori (Helsinki),2021,23903,False
+00820,Roihuvuori (Helsinki),2022,24826,False
+00820,Roihuvuori (Helsinki),2023,25886,False
+00820,Roihuvuori (Helsinki),2024,26905,False
+00830,Tammisalo (Helsinki),2014,30695,False
+00830,Tammisalo (Helsinki),2015,30632,False
+00830,Tammisalo (Helsinki),2016,31945,False
+00830,Tammisalo (Helsinki),2017,32579,False
+00830,Tammisalo (Helsinki),2018,33620,False
+00830,Tammisalo (Helsinki),2019,34320,False
+00830,Tammisalo (Helsinki),2020,34743,False
+00830,Tammisalo (Helsinki),2021,35613,False
+00830,Tammisalo (Helsinki),2022,38829,False
+00830,Tammisalo (Helsinki),2023,40594,False
+00830,Tammisalo (Helsinki),2024,42006,False
+00840,Yliskylä (Helsinki),2014,24565,False
+00840,Yliskylä (Helsinki),2015,24910,False
+00840,Yliskylä (Helsinki),2016,25056,False
+00840,Yliskylä (Helsinki),2017,25357,False
+00840,Yliskylä (Helsinki),2018,26154,False
+00840,Yliskylä (Helsinki),2019,27094,False
+00840,Yliskylä (Helsinki),2020,26910,False
+00840,Yliskylä (Helsinki),2021,27870,False
+00840,Yliskylä (Helsinki),2022,29176,False
+00840,Yliskylä (Helsinki),2023,30689,False
+00840,Yliskylä (Helsinki),2024,32053,False
+00850,Jollas (Helsinki),2014,28769,False
+00850,Jollas (Helsinki),2015,29488,False
+00850,Jollas (Helsinki),2016,29686,False
+00850,Jollas (Helsinki),2017,30567,False
+00850,Jollas (Helsinki),2018,31560,False
+00850,Jollas (Helsinki),2019,32070,False
+00850,Jollas (Helsinki),2020,32089,False
+00850,Jollas (Helsinki),2021,34403,False
+00850,Jollas (Helsinki),2022,34620,False
+00850,Jollas (Helsinki),2023,35732,False
+00850,Jollas (Helsinki),2024,36868,False
+00860,Santahamina (Helsinki),2014,27735,False
+00860,Santahamina (Helsinki),2015,28097,False
+00860,Santahamina (Helsinki),2016,28594,False
+00860,Santahamina (Helsinki),2017,28334,False
+00860,Santahamina (Helsinki),2018,29560,False
+00860,Santahamina (Helsinki),2019,30288,False
+00860,Santahamina (Helsinki),2020,31091,False
+00860,Santahamina (Helsinki),2021,32024,False
+00860,Santahamina (Helsinki),2022,33064,False
+00860,Santahamina (Helsinki),2023,34172,False
+00860,Santahamina (Helsinki),2024,35789,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2014,20655,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2015,20773,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2016,21635,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2017,22118,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2018,22824,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2019,23989,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2020,24111,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2021,25106,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2022,25820,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2023,26926,False
+00870,Gunillanmäki - Hevossalmi (Helsinki),2024,27496,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2014,23750,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2015,21693,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2016,22065,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2017,23234,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2018,24664,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2019,25867,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2020,25318,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2021,26168,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2022,27752,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2023,28466,False
+00880,Keski-Herttoniemi - Roihupelto (Helsinki),2024,29652,False
+00890,Östersundom (Helsinki),2014,29322,False
+00890,Östersundom (Helsinki),2015,29569,False
+00890,Östersundom (Helsinki),2016,29265,False
+00890,Östersundom (Helsinki),2017,28908,False
+00890,Östersundom (Helsinki),2018,30130,False
+00890,Östersundom (Helsinki),2019,31447,False
+00890,Östersundom (Helsinki),2020,31526,False
+00890,Östersundom (Helsinki),2021,32383,False
+00890,Östersundom (Helsinki),2022,33916,False
+00890,Östersundom (Helsinki),2023,35602,False
+00890,Östersundom (Helsinki),2024,36664,False
+00900,Puotinharju (Helsinki),2014,19241,False
+00900,Puotinharju (Helsinki),2015,19452,False
+00900,Puotinharju (Helsinki),2016,19886,False
+00900,Puotinharju (Helsinki),2017,20273,False
+00900,Puotinharju (Helsinki),2018,20661,False
+00900,Puotinharju (Helsinki),2019,21429,False
+00900,Puotinharju (Helsinki),2020,21690,False
+00900,Puotinharju (Helsinki),2021,21672,False
+00900,Puotinharju (Helsinki),2022,22374,False
+00900,Puotinharju (Helsinki),2023,23960,False
+00900,Puotinharju (Helsinki),2024,24210,False
+00910,Puotila (Helsinki),2014,20719,False
+00910,Puotila (Helsinki),2015,20710,False
+00910,Puotila (Helsinki),2016,20959,False
+00910,Puotila (Helsinki),2017,21403,False
+00910,Puotila (Helsinki),2018,22012,False
+00910,Puotila (Helsinki),2019,22824,False
+00910,Puotila (Helsinki),2020,22801,False
+00910,Puotila (Helsinki),2021,23238,False
+00910,Puotila (Helsinki),2022,24441,False
+00910,Puotila (Helsinki),2023,25644,False
+00910,Puotila (Helsinki),2024,26477,False
+00920,Myllypuro (Helsinki),2014,21174,False
+00920,Myllypuro (Helsinki),2015,21352,False
+00920,Myllypuro (Helsinki),2016,21809,False
+00920,Myllypuro (Helsinki),2017,22284,False
+00920,Myllypuro (Helsinki),2018,22723,False
+00920,Myllypuro (Helsinki),2019,23556,False
+00920,Myllypuro (Helsinki),2020,23865,False
+00920,Myllypuro (Helsinki),2021,24566,False
+00920,Myllypuro (Helsinki),2022,25350,False
+00920,Myllypuro (Helsinki),2023,26560,False
+00920,Myllypuro (Helsinki),2024,27715,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2014,20612,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2015,20405,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2016,21077,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2017,21315,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2018,21987,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2019,22303,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2020,22485,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2021,23021,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2022,24115,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2023,24456,False
+00930,Itäkeskus - Marjaniemi (Helsinki),2024,25642,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2014,19088,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2015,19243,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2016,19324,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2017,19611,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2018,19965,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2019,20329,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2020,20429,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2021,20825,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2022,21565,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2023,22413,False
+00940,Kontula - Vesala - Kivikko (Helsinki),2024,23045,False
+00950,Vartioharju (Helsinki),2014,26443,False
+00950,Vartioharju (Helsinki),2015,26012,False
+00950,Vartioharju (Helsinki),2016,26201,False
+00950,Vartioharju (Helsinki),2017,26567,False
+00950,Vartioharju (Helsinki),2018,27402,False
+00950,Vartioharju (Helsinki),2019,28084,False
+00950,Vartioharju (Helsinki),2020,28086,False
+00950,Vartioharju (Helsinki),2021,28885,False
+00950,Vartioharju (Helsinki),2022,30012,False
+00950,Vartioharju (Helsinki),2023,31313,False
+00950,Vartioharju (Helsinki),2024,32778,False
+00960,Pohjois-Vuosaari (Helsinki),2014,21956,False
+00960,Pohjois-Vuosaari (Helsinki),2015,22041,False
+00960,Pohjois-Vuosaari (Helsinki),2016,22190,False
+00960,Pohjois-Vuosaari (Helsinki),2017,22356,False
+00960,Pohjois-Vuosaari (Helsinki),2018,22954,False
+00960,Pohjois-Vuosaari (Helsinki),2019,23705,False
+00960,Pohjois-Vuosaari (Helsinki),2020,23545,False
+00960,Pohjois-Vuosaari (Helsinki),2021,23882,False
+00960,Pohjois-Vuosaari (Helsinki),2022,25236,False
+00960,Pohjois-Vuosaari (Helsinki),2023,26438,False
+00960,Pohjois-Vuosaari (Helsinki),2024,27478,False
+00970,Mellunmäki (Helsinki),2014,20757,False
+00970,Mellunmäki (Helsinki),2015,20861,False
+00970,Mellunmäki (Helsinki),2016,20952,False
+00970,Mellunmäki (Helsinki),2017,21374,False
+00970,Mellunmäki (Helsinki),2018,22009,False
+00970,Mellunmäki (Helsinki),2019,22305,False
+00970,Mellunmäki (Helsinki),2020,22425,False
+00970,Mellunmäki (Helsinki),2021,22841,False
+00970,Mellunmäki (Helsinki),2022,23610,False
+00970,Mellunmäki (Helsinki),2023,24640,False
+00970,Mellunmäki (Helsinki),2024,25650,False
+00980,Etelä-Vuosaari (Helsinki),2014,20761,False
+00980,Etelä-Vuosaari (Helsinki),2015,20824,False
+00980,Etelä-Vuosaari (Helsinki),2016,20968,False
+00980,Etelä-Vuosaari (Helsinki),2017,21141,False
+00980,Etelä-Vuosaari (Helsinki),2018,21741,False
+00980,Etelä-Vuosaari (Helsinki),2019,22153,False
+00980,Etelä-Vuosaari (Helsinki),2020,22252,False
+00980,Etelä-Vuosaari (Helsinki),2021,22630,False
+00980,Etelä-Vuosaari (Helsinki),2022,23696,False
+00980,Etelä-Vuosaari (Helsinki),2023,24729,False
+00980,Etelä-Vuosaari (Helsinki),2024,25263,False
+00990,Aurinkolahti (Helsinki),2014,24897,False
+00990,Aurinkolahti (Helsinki),2015,24875,False
+00990,Aurinkolahti (Helsinki),2016,24892,False
+00990,Aurinkolahti (Helsinki),2017,25166,False
+00990,Aurinkolahti (Helsinki),2018,25952,False
+00990,Aurinkolahti (Helsinki),2019,26680,False
+00990,Aurinkolahti (Helsinki),2020,26396,False
+00990,Aurinkolahti (Helsinki),2021,27030,False
+00990,Aurinkolahti (Helsinki),2022,27960,False
+00990,Aurinkolahti (Helsinki),2023,28692,False
+00990,Aurinkolahti (Helsinki),2024,29524,False

@@ -1,0 +1,22 @@
+piste,statistical_area_code,statistical_area_name,full_area_code,match_method,candidate_area_codes,nearest_area_candidate,nearest_distance_m,requires_manual_review,x,y
+Kaisaniemi/Eläintarhanlahti,101,VIRONNIEMI,0911101000,within,101,101,0.0,False,25496697.9,6673928.16
+Eteläesplanadi,102,ULLANLINNA,0911102000,within,102,102,0.0,False,25496931.67,6672704.02
+Baana,103,KAMPINMALMI,0911103000,within,103,103,0.0,False,25496018.01,6672998.46
+Lauttasaaren silta eteläpuoli,105,LAUTTASAARI,0911105000,within,105,105,0.0,False,25494110.42,6672061.62
+Lauttasaaren silta pohjoispuoli,103,KAMPINMALMI,0911103000,within,103,103,0.0,False,25494453.04,6672209.73
+Kulosaaren silta et.,601,KULOSAARI,0916601000,within,601,601,0.0,False,25499610.15,6674731.18
+Kuusisaarentie,202,MUNKKINIEMI,0912202000,within,202,202,0.0,False,25492931.19,6674956.03
+Munkkiniemi silta pohjoispuoli,202,MUNKKINIEMI,0912202000,within,202,202,0.0,False,25493792.78,6675914.28
+Munkkiniemen silta eteläpuoli,202,MUNKKINIEMI,0912202000,within,202,202,0.0,False,25493760.23,6675847.29
+Hesperian puisto/Ooppera,104,TAKA-TÖÖLÖ,0911104000,within,104,104,0.0,False,25496176.34,6674240.12
+Pitkäsilta länsipuoli,101,VIRONNIEMI,0911101000,within,101,101,0.0,False,25497188.98,6673692.0
+Pitkäsilta itäpuoli,301,KALLIO,0913301000,within,301,301,0.0,False,25497255.67,6673768.13
+Merikannontie,104,TAKA-TÖÖLÖ,0911104000,within,104,104,0.0,False,25495211.14,6673759.38
+Kulosaaren silta po.,601,KULOSAARI,0916601000,within,601,601,0.0,False,25499598.49,6674835.97
+Ratapihantie,304,PASILA,0913304000,within,304,304,0.0,False,25496284.75,6676427.37
+Huopalahti (asema),203,HAAGA,0912203000,within,203,203,0.0,False,25494615.55,6678081.68
+Kaivokatu,101,VIRONNIEMI,0911101000,within,101,101,0.0,False,25496772.5,6673076.97
+Käpylä - Pohjoisbaana,305,VANHAKAUPUNKI,0913305000,within,305,305,0.0,False,25496889.76,6678450.44
+Viikintie,501,LATOKARTANO,0915501000,within,501,501,0.0,False,25499814.34,6679105.37
+Auroransilta,104,TAKA-TÖÖLÖ,0911104000,within,104,104,0.0,False,25495829.19,6675381.99
+Viikin Baana,501,LATOKARTANO,0915501000,within,501,501,0.0,False,25501433.44,6678894.94

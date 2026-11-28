@@ -1,0 +1,529 @@
+counter,year,own_statistical_area_code,statistical_area_code_included,statistical_area_name,area_role,total_households,total_persons,households_with_under18_children,households_with_1_car,households_with_2plus_cars,households_with_any_car,households_without_car
+Auroransilta,2015,104,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Auroransilta,2015,104,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Auroransilta,2015,104,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Auroransilta,2015,104,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Auroransilta,2015,104,302,Alppiharju,adjacent,7995,10792,347,1638,321,1959,6036
+Auroransilta,2015,104,304,Pasila,adjacent,4825,8879,704,1492,290,1782,3043
+Auroransilta,2015,104,104,Taka-Töölö,own,8346,13738,922,2724,520,3244,5102
+Auroransilta,2017,104,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Auroransilta,2017,104,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Auroransilta,2017,104,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Auroransilta,2017,104,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Auroransilta,2017,104,302,Alppiharju,adjacent,8166,11009,376,1570,329,1899,6267
+Auroransilta,2017,104,304,Pasila,adjacent,4984,9241,731,1485,301,1786,3198
+Auroransilta,2017,104,104,Taka-Töölö,own,8471,13955,1008,2678,535,3213,5258
+Auroransilta,2020,104,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Auroransilta,2020,104,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Auroransilta,2020,104,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Auroransilta,2020,104,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Auroransilta,2020,104,302,Alppiharju,adjacent,8181,10822,399,1558,322,1880,6301
+Auroransilta,2020,104,304,Pasila,adjacent,5691,10172,823,1698,308,2006,3685
+Auroransilta,2020,104,104,Taka-Töölö,own,8422,13941,1074,2696,524,3220,5202
+Auroransilta,2022,104,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Auroransilta,2022,104,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Auroransilta,2022,104,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Auroransilta,2022,104,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Auroransilta,2022,104,302,Alppiharju,adjacent,7998,10490,400,1527,289,1816,6182
+Auroransilta,2022,104,304,Pasila,adjacent,6202,10909,912,1844,301,2145,4057
+Auroransilta,2022,104,104,Taka-Töölö,own,8401,13817,1080,2666,516,3182,5219
+Baana,2015,103,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Baana,2015,103,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Baana,2015,103,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Baana,2015,103,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Baana,2015,103,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Baana,2015,103,103,Kampinmalmi,own,19849,35644,2878,6394,1401,7795,12054
+Baana,2017,103,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Baana,2017,103,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Baana,2017,103,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Baana,2017,103,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Baana,2017,103,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Baana,2017,103,103,Kampinmalmi,own,22194,39814,3273,7024,1488,8512,13682
+Baana,2020,103,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Baana,2020,103,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Baana,2020,103,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Baana,2020,103,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Baana,2020,103,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Baana,2020,103,103,Kampinmalmi,own,24321,43324,3754,7402,1625,9027,15294
+Baana,2022,103,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Baana,2022,103,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Baana,2022,103,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Baana,2022,103,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Baana,2022,103,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Baana,2022,103,103,Kampinmalmi,own,25057,44452,4009,7662,1654,9316,15741
+Eteläesplanadi,2015,102,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Eteläesplanadi,2015,102,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Eteläesplanadi,2015,102,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Eteläesplanadi,2015,102,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Eteläesplanadi,2015,102,102,Ullanlinna,own,13807,23982,1964,4629,1299,5928,7879
+Eteläesplanadi,2017,102,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Eteläesplanadi,2017,102,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Eteläesplanadi,2017,102,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Eteläesplanadi,2017,102,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Eteläesplanadi,2017,102,102,Ullanlinna,own,13913,24148,2019,4547,1297,5844,8069
+Eteläesplanadi,2020,102,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Eteläesplanadi,2020,102,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Eteläesplanadi,2020,102,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Eteläesplanadi,2020,102,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Eteläesplanadi,2020,102,102,Ullanlinna,own,14250,24560,2103,4541,1347,5888,8362
+Eteläesplanadi,2022,102,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Eteläesplanadi,2022,102,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Eteläesplanadi,2022,102,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Eteläesplanadi,2022,102,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Eteläesplanadi,2022,102,102,Ullanlinna,own,14086,24047,2028,4539,1322,5861,8225
+Hesperian puisto/Ooppera,2015,104,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Hesperian puisto/Ooppera,2015,104,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Hesperian puisto/Ooppera,2015,104,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Hesperian puisto/Ooppera,2015,104,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Hesperian puisto/Ooppera,2015,104,302,Alppiharju,adjacent,7995,10792,347,1638,321,1959,6036
+Hesperian puisto/Ooppera,2015,104,304,Pasila,adjacent,4825,8879,704,1492,290,1782,3043
+Hesperian puisto/Ooppera,2015,104,104,Taka-Töölö,own,8346,13738,922,2724,520,3244,5102
+Hesperian puisto/Ooppera,2017,104,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Hesperian puisto/Ooppera,2017,104,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Hesperian puisto/Ooppera,2017,104,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Hesperian puisto/Ooppera,2017,104,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Hesperian puisto/Ooppera,2017,104,302,Alppiharju,adjacent,8166,11009,376,1570,329,1899,6267
+Hesperian puisto/Ooppera,2017,104,304,Pasila,adjacent,4984,9241,731,1485,301,1786,3198
+Hesperian puisto/Ooppera,2017,104,104,Taka-Töölö,own,8471,13955,1008,2678,535,3213,5258
+Hesperian puisto/Ooppera,2020,104,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Hesperian puisto/Ooppera,2020,104,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Hesperian puisto/Ooppera,2020,104,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Hesperian puisto/Ooppera,2020,104,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Hesperian puisto/Ooppera,2020,104,302,Alppiharju,adjacent,8181,10822,399,1558,322,1880,6301
+Hesperian puisto/Ooppera,2020,104,304,Pasila,adjacent,5691,10172,823,1698,308,2006,3685
+Hesperian puisto/Ooppera,2020,104,104,Taka-Töölö,own,8422,13941,1074,2696,524,3220,5202
+Hesperian puisto/Ooppera,2022,104,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Hesperian puisto/Ooppera,2022,104,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Hesperian puisto/Ooppera,2022,104,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Hesperian puisto/Ooppera,2022,104,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Hesperian puisto/Ooppera,2022,104,302,Alppiharju,adjacent,7998,10490,400,1527,289,1816,6182
+Hesperian puisto/Ooppera,2022,104,304,Pasila,adjacent,6202,10909,912,1844,301,2145,4057
+Hesperian puisto/Ooppera,2022,104,104,Taka-Töölö,own,8401,13817,1080,2666,516,3182,5219
+Huopalahti (asema),2015,203,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Huopalahti (asema),2015,203,202,Munkkiniemi,adjacent,9916,18160,1830,3905,1085,4990,4926
+Huopalahti (asema),2015,203,204,Pitäjänmäki,adjacent,8669,16509,1753,3442,876,4318,4351
+Huopalahti (asema),2015,203,205,Kaarela,adjacent,13624,27322,2922,5274,1555,6829,6795
+Huopalahti (asema),2015,203,304,Pasila,adjacent,4825,8879,704,1492,290,1782,3043
+Huopalahti (asema),2015,203,401,Maunula,adjacent,5002,8982,885,1782,492,2274,2728
+Huopalahti (asema),2015,203,203,Haaga,own,15654,26120,2099,5467,958,6425,9229
+Huopalahti (asema),2017,203,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Huopalahti (asema),2017,203,202,Munkkiniemi,adjacent,10199,18579,1848,3953,1128,5081,5118
+Huopalahti (asema),2017,203,204,Pitäjänmäki,adjacent,8775,16664,1762,3371,961,4332,4443
+Huopalahti (asema),2017,203,205,Kaarela,adjacent,14078,28210,2971,5418,1654,7072,7006
+Huopalahti (asema),2017,203,304,Pasila,adjacent,4984,9241,731,1485,301,1786,3198
+Huopalahti (asema),2017,203,401,Maunula,adjacent,5040,9055,909,1785,495,2280,2760
+Huopalahti (asema),2017,203,203,Haaga,own,16178,26997,2201,5551,1070,6621,9557
+Huopalahti (asema),2020,203,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Huopalahti (asema),2020,203,202,Munkkiniemi,adjacent,10720,19408,1974,4264,1219,5483,5237
+Huopalahti (asema),2020,203,204,Pitäjänmäki,adjacent,8952,16616,1709,3417,979,4396,4556
+Huopalahti (asema),2020,203,205,Kaarela,adjacent,15464,30117,3215,6005,1782,7787,7677
+Huopalahti (asema),2020,203,304,Pasila,adjacent,5691,10172,823,1698,308,2006,3685
+Huopalahti (asema),2020,203,401,Maunula,adjacent,5196,9220,944,1879,515,2394,2802
+Huopalahti (asema),2020,203,203,Haaga,own,16354,27143,2334,5552,1114,6666,9688
+Huopalahti (asema),2022,203,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Huopalahti (asema),2022,203,202,Munkkiniemi,adjacent,10874,19667,2082,4320,1225,5545,5329
+Huopalahti (asema),2022,203,204,Pitäjänmäki,adjacent,9231,16841,1680,3505,969,4474,4757
+Huopalahti (asema),2022,203,205,Kaarela,adjacent,15771,30887,3377,6091,1774,7865,7906
+Huopalahti (asema),2022,203,304,Pasila,adjacent,6202,10909,912,1844,301,2145,4057
+Huopalahti (asema),2022,203,401,Maunula,adjacent,5927,10489,1098,2125,536,2661,3266
+Huopalahti (asema),2022,203,203,Haaga,own,16257,26642,2331,5500,1045,6545,9712
+Kaisaniemi/Eläintarhanlahti,2015,101,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Kaisaniemi/Eläintarhanlahti,2015,101,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Kaisaniemi/Eläintarhanlahti,2015,101,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Kaisaniemi/Eläintarhanlahti,2015,101,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Kaisaniemi/Eläintarhanlahti,2015,101,601,Kulosaari,adjacent,1876,3788,420,721,315,1036,840
+Kaisaniemi/Eläintarhanlahti,2015,101,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Kaisaniemi/Eläintarhanlahti,2015,101,101,Vironniemi,own,6941,12929,1173,2600,592,3192,3749
+Kaisaniemi/Eläintarhanlahti,2017,101,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Kaisaniemi/Eläintarhanlahti,2017,101,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Kaisaniemi/Eläintarhanlahti,2017,101,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Kaisaniemi/Eläintarhanlahti,2017,101,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Kaisaniemi/Eläintarhanlahti,2017,101,601,Kulosaari,adjacent,1930,3931,454,750,315,1065,865
+Kaisaniemi/Eläintarhanlahti,2017,101,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Kaisaniemi/Eläintarhanlahti,2017,101,101,Vironniemi,own,6984,13092,1157,2530,643,3173,3811
+Kaisaniemi/Eläintarhanlahti,2020,101,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Kaisaniemi/Eläintarhanlahti,2020,101,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Kaisaniemi/Eläintarhanlahti,2020,101,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Kaisaniemi/Eläintarhanlahti,2020,101,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Kaisaniemi/Eläintarhanlahti,2020,101,601,Kulosaari,adjacent,1985,4092,506,734,332,1066,919
+Kaisaniemi/Eläintarhanlahti,2020,101,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Kaisaniemi/Eläintarhanlahti,2020,101,101,Vironniemi,own,7245,13341,1172,2600,659,3259,3986
+Kaisaniemi/Eläintarhanlahti,2022,101,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Kaisaniemi/Eläintarhanlahti,2022,101,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Kaisaniemi/Eläintarhanlahti,2022,101,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Kaisaniemi/Eläintarhanlahti,2022,101,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Kaisaniemi/Eläintarhanlahti,2022,101,601,Kulosaari,adjacent,1918,4044,529,750,313,1063,855
+Kaisaniemi/Eläintarhanlahti,2022,101,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Kaisaniemi/Eläintarhanlahti,2022,101,101,Vironniemi,own,7333,13344,1159,2550,648,3198,4135
+Kaivokatu,2015,101,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Kaivokatu,2015,101,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Kaivokatu,2015,101,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Kaivokatu,2015,101,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Kaivokatu,2015,101,601,Kulosaari,adjacent,1876,3788,420,721,315,1036,840
+Kaivokatu,2015,101,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Kaivokatu,2015,101,101,Vironniemi,own,6941,12929,1173,2600,592,3192,3749
+Kaivokatu,2017,101,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Kaivokatu,2017,101,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Kaivokatu,2017,101,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Kaivokatu,2017,101,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Kaivokatu,2017,101,601,Kulosaari,adjacent,1930,3931,454,750,315,1065,865
+Kaivokatu,2017,101,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Kaivokatu,2017,101,101,Vironniemi,own,6984,13092,1157,2530,643,3173,3811
+Kaivokatu,2020,101,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Kaivokatu,2020,101,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Kaivokatu,2020,101,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Kaivokatu,2020,101,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Kaivokatu,2020,101,601,Kulosaari,adjacent,1985,4092,506,734,332,1066,919
+Kaivokatu,2020,101,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Kaivokatu,2020,101,101,Vironniemi,own,7245,13341,1172,2600,659,3259,3986
+Kaivokatu,2022,101,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Kaivokatu,2022,101,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Kaivokatu,2022,101,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Kaivokatu,2022,101,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Kaivokatu,2022,101,601,Kulosaari,adjacent,1918,4044,529,750,313,1063,855
+Kaivokatu,2022,101,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Kaivokatu,2022,101,101,Vironniemi,own,7333,13344,1159,2550,648,3198,4135
+Kulosaaren silta et.,2015,601,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Kulosaaren silta et.,2015,601,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Kulosaaren silta et.,2015,601,602,Herttoniemi,adjacent,15200,27970,3042,5263,1319,6582,8618
+Kulosaaren silta et.,2015,601,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Kulosaaren silta et.,2015,601,601,Kulosaari,own,1876,3788,420,721,315,1036,840
+Kulosaaren silta et.,2017,601,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Kulosaaren silta et.,2017,601,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Kulosaaren silta et.,2017,601,602,Herttoniemi,adjacent,15376,28109,3043,5268,1345,6613,8763
+Kulosaaren silta et.,2017,601,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Kulosaaren silta et.,2017,601,601,Kulosaari,own,1930,3931,454,750,315,1065,865
+Kulosaaren silta et.,2020,601,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Kulosaaren silta et.,2020,601,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Kulosaaren silta et.,2020,601,602,Herttoniemi,adjacent,16462,29764,3135,5636,1391,7027,9435
+Kulosaaren silta et.,2020,601,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Kulosaaren silta et.,2020,601,601,Kulosaari,own,1985,4092,506,734,332,1066,919
+Kulosaaren silta et.,2022,601,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Kulosaaren silta et.,2022,601,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Kulosaaren silta et.,2022,601,602,Herttoniemi,adjacent,16729,30032,3170,5648,1376,7024,9705
+Kulosaaren silta et.,2022,601,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Kulosaaren silta et.,2022,601,601,Kulosaari,own,1918,4044,529,750,313,1063,855
+Kulosaaren silta po.,2015,601,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Kulosaaren silta po.,2015,601,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Kulosaaren silta po.,2015,601,602,Herttoniemi,adjacent,15200,27970,3042,5263,1319,6582,8618
+Kulosaaren silta po.,2015,601,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Kulosaaren silta po.,2015,601,601,Kulosaari,own,1876,3788,420,721,315,1036,840
+Kulosaaren silta po.,2017,601,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Kulosaaren silta po.,2017,601,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Kulosaaren silta po.,2017,601,602,Herttoniemi,adjacent,15376,28109,3043,5268,1345,6613,8763
+Kulosaaren silta po.,2017,601,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Kulosaaren silta po.,2017,601,601,Kulosaari,own,1930,3931,454,750,315,1065,865
+Kulosaaren silta po.,2020,601,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Kulosaaren silta po.,2020,601,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Kulosaaren silta po.,2020,601,602,Herttoniemi,adjacent,16462,29764,3135,5636,1391,7027,9435
+Kulosaaren silta po.,2020,601,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Kulosaaren silta po.,2020,601,601,Kulosaari,own,1985,4092,506,734,332,1066,919
+Kulosaaren silta po.,2022,601,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Kulosaaren silta po.,2022,601,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Kulosaaren silta po.,2022,601,602,Herttoniemi,adjacent,16729,30032,3170,5648,1376,7024,9705
+Kulosaaren silta po.,2022,601,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Kulosaaren silta po.,2022,601,601,Kulosaari,own,1918,4044,529,750,313,1063,855
+Kuusisaarentie,2015,202,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Kuusisaarentie,2015,202,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Kuusisaarentie,2015,202,203,Haaga,adjacent,15654,26120,2099,5467,958,6425,9229
+Kuusisaarentie,2015,202,204,Pitäjänmäki,adjacent,8669,16509,1753,3442,876,4318,4351
+Kuusisaarentie,2015,202,202,Munkkiniemi,own,9916,18160,1830,3905,1085,4990,4926
+Kuusisaarentie,2017,202,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Kuusisaarentie,2017,202,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Kuusisaarentie,2017,202,203,Haaga,adjacent,16178,26997,2201,5551,1070,6621,9557
+Kuusisaarentie,2017,202,204,Pitäjänmäki,adjacent,8775,16664,1762,3371,961,4332,4443
+Kuusisaarentie,2017,202,202,Munkkiniemi,own,10199,18579,1848,3953,1128,5081,5118
+Kuusisaarentie,2020,202,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Kuusisaarentie,2020,202,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Kuusisaarentie,2020,202,203,Haaga,adjacent,16354,27143,2334,5552,1114,6666,9688
+Kuusisaarentie,2020,202,204,Pitäjänmäki,adjacent,8952,16616,1709,3417,979,4396,4556
+Kuusisaarentie,2020,202,202,Munkkiniemi,own,10720,19408,1974,4264,1219,5483,5237
+Kuusisaarentie,2022,202,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Kuusisaarentie,2022,202,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Kuusisaarentie,2022,202,203,Haaga,adjacent,16257,26642,2331,5500,1045,6545,9712
+Kuusisaarentie,2022,202,204,Pitäjänmäki,adjacent,9231,16841,1680,3505,969,4474,4757
+Kuusisaarentie,2022,202,202,Munkkiniemi,own,10874,19667,2082,4320,1225,5545,5329
+Käpylä - Pohjoisbaana,2015,305,303,Vallila,adjacent,10369,16687,1199,2756,491,3247,7122
+Käpylä - Pohjoisbaana,2015,305,304,Pasila,adjacent,4825,8879,704,1492,290,1782,3043
+Käpylä - Pohjoisbaana,2015,305,401,Maunula,adjacent,5002,8982,885,1782,492,2274,2728
+Käpylä - Pohjoisbaana,2015,305,404,Oulunkylä,adjacent,7336,14405,1580,3110,750,3860,3476
+Käpylä - Pohjoisbaana,2015,305,501,Latokartano,adjacent,12174,24185,2924,4846,1062,5908,6266
+Käpylä - Pohjoisbaana,2015,305,305,Vanhakaupunki,own,12528,24102,2655,4501,855,5356,7172
+Käpylä - Pohjoisbaana,2017,305,303,Vallila,adjacent,10714,17415,1342,2948,505,3453,7261
+Käpylä - Pohjoisbaana,2017,305,304,Pasila,adjacent,4984,9241,731,1485,301,1786,3198
+Käpylä - Pohjoisbaana,2017,305,401,Maunula,adjacent,5040,9055,909,1785,495,2280,2760
+Käpylä - Pohjoisbaana,2017,305,404,Oulunkylä,adjacent,7405,14577,1637,3140,746,3886,3519
+Käpylä - Pohjoisbaana,2017,305,501,Latokartano,adjacent,12479,24664,2962,4888,1139,6027,6452
+Käpylä - Pohjoisbaana,2017,305,305,Vanhakaupunki,own,12663,24389,2742,4564,875,5439,7224
+Käpylä - Pohjoisbaana,2020,305,303,Vallila,adjacent,11075,17702,1373,3030,511,3541,7534
+Käpylä - Pohjoisbaana,2020,305,304,Pasila,adjacent,5691,10172,823,1698,308,2006,3685
+Käpylä - Pohjoisbaana,2020,305,401,Maunula,adjacent,5196,9220,944,1879,515,2394,2802
+Käpylä - Pohjoisbaana,2020,305,404,Oulunkylä,adjacent,7576,14795,1748,3181,761,3942,3634
+Käpylä - Pohjoisbaana,2020,305,501,Latokartano,adjacent,12592,24443,2915,4836,1147,5983,6609
+Käpylä - Pohjoisbaana,2020,305,305,Vanhakaupunki,own,12895,24346,2681,4501,911,5412,7483
+Käpylä - Pohjoisbaana,2022,305,303,Vallila,adjacent,11296,17787,1396,2954,482,3436,7860
+Käpylä - Pohjoisbaana,2022,305,304,Pasila,adjacent,6202,10909,912,1844,301,2145,4057
+Käpylä - Pohjoisbaana,2022,305,401,Maunula,adjacent,5927,10489,1098,2125,536,2661,3266
+Käpylä - Pohjoisbaana,2022,305,404,Oulunkylä,adjacent,7707,14889,1729,3192,737,3929,3778
+Käpylä - Pohjoisbaana,2022,305,501,Latokartano,adjacent,12629,24384,2853,4787,1095,5882,6747
+Käpylä - Pohjoisbaana,2022,305,305,Vanhakaupunki,own,13259,24674,2657,4516,926,5442,7817
+Lauttasaaren silta eteläpuoli,2015,105,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Lauttasaaren silta eteläpuoli,2015,105,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Lauttasaaren silta eteläpuoli,2015,105,202,Munkkiniemi,adjacent,9916,18160,1830,3905,1085,4990,4926
+Lauttasaaren silta eteläpuoli,2015,105,105,Lauttasaari,own,12374,22592,2226,5297,1205,6502,5872
+Lauttasaaren silta eteläpuoli,2017,105,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Lauttasaaren silta eteläpuoli,2017,105,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Lauttasaaren silta eteläpuoli,2017,105,202,Munkkiniemi,adjacent,10199,18579,1848,3953,1128,5081,5118
+Lauttasaaren silta eteläpuoli,2017,105,105,Lauttasaari,own,13089,24183,2454,5530,1314,6844,6245
+Lauttasaaren silta eteläpuoli,2020,105,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Lauttasaaren silta eteläpuoli,2020,105,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Lauttasaaren silta eteläpuoli,2020,105,202,Munkkiniemi,adjacent,10720,19408,1974,4264,1219,5483,5237
+Lauttasaaren silta eteläpuoli,2020,105,105,Lauttasaari,own,13450,24803,2632,5689,1302,6991,6459
+Lauttasaaren silta eteläpuoli,2022,105,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Lauttasaaren silta eteläpuoli,2022,105,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Lauttasaaren silta eteläpuoli,2022,105,202,Munkkiniemi,adjacent,10874,19667,2082,4320,1225,5545,5329
+Lauttasaaren silta eteläpuoli,2022,105,105,Lauttasaari,own,13417,24726,2681,5698,1272,6970,6447
+Lauttasaaren silta pohjoispuoli,2015,103,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Lauttasaaren silta pohjoispuoli,2015,103,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Lauttasaaren silta pohjoispuoli,2015,103,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Lauttasaaren silta pohjoispuoli,2015,103,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Lauttasaaren silta pohjoispuoli,2015,103,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Lauttasaaren silta pohjoispuoli,2015,103,103,Kampinmalmi,own,19849,35644,2878,6394,1401,7795,12054
+Lauttasaaren silta pohjoispuoli,2017,103,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Lauttasaaren silta pohjoispuoli,2017,103,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Lauttasaaren silta pohjoispuoli,2017,103,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Lauttasaaren silta pohjoispuoli,2017,103,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Lauttasaaren silta pohjoispuoli,2017,103,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Lauttasaaren silta pohjoispuoli,2017,103,103,Kampinmalmi,own,22194,39814,3273,7024,1488,8512,13682
+Lauttasaaren silta pohjoispuoli,2020,103,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Lauttasaaren silta pohjoispuoli,2020,103,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Lauttasaaren silta pohjoispuoli,2020,103,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Lauttasaaren silta pohjoispuoli,2020,103,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Lauttasaaren silta pohjoispuoli,2020,103,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Lauttasaaren silta pohjoispuoli,2020,103,103,Kampinmalmi,own,24321,43324,3754,7402,1625,9027,15294
+Lauttasaaren silta pohjoispuoli,2022,103,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Lauttasaaren silta pohjoispuoli,2022,103,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Lauttasaaren silta pohjoispuoli,2022,103,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Lauttasaaren silta pohjoispuoli,2022,103,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Lauttasaaren silta pohjoispuoli,2022,103,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Lauttasaaren silta pohjoispuoli,2022,103,103,Kampinmalmi,own,25057,44452,4009,7662,1654,9316,15741
+Merikannontie,2015,104,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Merikannontie,2015,104,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Merikannontie,2015,104,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Merikannontie,2015,104,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Merikannontie,2015,104,302,Alppiharju,adjacent,7995,10792,347,1638,321,1959,6036
+Merikannontie,2015,104,304,Pasila,adjacent,4825,8879,704,1492,290,1782,3043
+Merikannontie,2015,104,104,Taka-Töölö,own,8346,13738,922,2724,520,3244,5102
+Merikannontie,2017,104,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Merikannontie,2017,104,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Merikannontie,2017,104,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Merikannontie,2017,104,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Merikannontie,2017,104,302,Alppiharju,adjacent,8166,11009,376,1570,329,1899,6267
+Merikannontie,2017,104,304,Pasila,adjacent,4984,9241,731,1485,301,1786,3198
+Merikannontie,2017,104,104,Taka-Töölö,own,8471,13955,1008,2678,535,3213,5258
+Merikannontie,2020,104,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Merikannontie,2020,104,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Merikannontie,2020,104,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Merikannontie,2020,104,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Merikannontie,2020,104,302,Alppiharju,adjacent,8181,10822,399,1558,322,1880,6301
+Merikannontie,2020,104,304,Pasila,adjacent,5691,10172,823,1698,308,2006,3685
+Merikannontie,2020,104,104,Taka-Töölö,own,8422,13941,1074,2696,524,3220,5202
+Merikannontie,2022,104,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Merikannontie,2022,104,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Merikannontie,2022,104,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Merikannontie,2022,104,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Merikannontie,2022,104,302,Alppiharju,adjacent,7998,10490,400,1527,289,1816,6182
+Merikannontie,2022,104,304,Pasila,adjacent,6202,10909,912,1844,301,2145,4057
+Merikannontie,2022,104,104,Taka-Töölö,own,8401,13817,1080,2666,516,3182,5219
+Munkkiniemen silta eteläpuoli,2015,202,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Munkkiniemen silta eteläpuoli,2015,202,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Munkkiniemen silta eteläpuoli,2015,202,203,Haaga,adjacent,15654,26120,2099,5467,958,6425,9229
+Munkkiniemen silta eteläpuoli,2015,202,204,Pitäjänmäki,adjacent,8669,16509,1753,3442,876,4318,4351
+Munkkiniemen silta eteläpuoli,2015,202,202,Munkkiniemi,own,9916,18160,1830,3905,1085,4990,4926
+Munkkiniemen silta eteläpuoli,2017,202,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Munkkiniemen silta eteläpuoli,2017,202,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Munkkiniemen silta eteläpuoli,2017,202,203,Haaga,adjacent,16178,26997,2201,5551,1070,6621,9557
+Munkkiniemen silta eteläpuoli,2017,202,204,Pitäjänmäki,adjacent,8775,16664,1762,3371,961,4332,4443
+Munkkiniemen silta eteläpuoli,2017,202,202,Munkkiniemi,own,10199,18579,1848,3953,1128,5081,5118
+Munkkiniemen silta eteläpuoli,2020,202,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Munkkiniemen silta eteläpuoli,2020,202,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Munkkiniemen silta eteläpuoli,2020,202,203,Haaga,adjacent,16354,27143,2334,5552,1114,6666,9688
+Munkkiniemen silta eteläpuoli,2020,202,204,Pitäjänmäki,adjacent,8952,16616,1709,3417,979,4396,4556
+Munkkiniemen silta eteläpuoli,2020,202,202,Munkkiniemi,own,10720,19408,1974,4264,1219,5483,5237
+Munkkiniemen silta eteläpuoli,2022,202,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Munkkiniemen silta eteläpuoli,2022,202,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Munkkiniemen silta eteläpuoli,2022,202,203,Haaga,adjacent,16257,26642,2331,5500,1045,6545,9712
+Munkkiniemen silta eteläpuoli,2022,202,204,Pitäjänmäki,adjacent,9231,16841,1680,3505,969,4474,4757
+Munkkiniemen silta eteläpuoli,2022,202,202,Munkkiniemi,own,10874,19667,2082,4320,1225,5545,5329
+Munkkiniemi silta pohjoispuoli,2015,202,105,Lauttasaari,adjacent,12374,22592,2226,5297,1205,6502,5872
+Munkkiniemi silta pohjoispuoli,2015,202,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Munkkiniemi silta pohjoispuoli,2015,202,203,Haaga,adjacent,15654,26120,2099,5467,958,6425,9229
+Munkkiniemi silta pohjoispuoli,2015,202,204,Pitäjänmäki,adjacent,8669,16509,1753,3442,876,4318,4351
+Munkkiniemi silta pohjoispuoli,2015,202,202,Munkkiniemi,own,9916,18160,1830,3905,1085,4990,4926
+Munkkiniemi silta pohjoispuoli,2017,202,105,Lauttasaari,adjacent,13089,24183,2454,5530,1314,6844,6245
+Munkkiniemi silta pohjoispuoli,2017,202,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Munkkiniemi silta pohjoispuoli,2017,202,203,Haaga,adjacent,16178,26997,2201,5551,1070,6621,9557
+Munkkiniemi silta pohjoispuoli,2017,202,204,Pitäjänmäki,adjacent,8775,16664,1762,3371,961,4332,4443
+Munkkiniemi silta pohjoispuoli,2017,202,202,Munkkiniemi,own,10199,18579,1848,3953,1128,5081,5118
+Munkkiniemi silta pohjoispuoli,2020,202,105,Lauttasaari,adjacent,13450,24803,2632,5689,1302,6991,6459
+Munkkiniemi silta pohjoispuoli,2020,202,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Munkkiniemi silta pohjoispuoli,2020,202,203,Haaga,adjacent,16354,27143,2334,5552,1114,6666,9688
+Munkkiniemi silta pohjoispuoli,2020,202,204,Pitäjänmäki,adjacent,8952,16616,1709,3417,979,4396,4556
+Munkkiniemi silta pohjoispuoli,2020,202,202,Munkkiniemi,own,10720,19408,1974,4264,1219,5483,5237
+Munkkiniemi silta pohjoispuoli,2022,202,105,Lauttasaari,adjacent,13417,24726,2681,5698,1272,6970,6447
+Munkkiniemi silta pohjoispuoli,2022,202,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Munkkiniemi silta pohjoispuoli,2022,202,203,Haaga,adjacent,16257,26642,2331,5500,1045,6545,9712
+Munkkiniemi silta pohjoispuoli,2022,202,204,Pitäjänmäki,adjacent,9231,16841,1680,3505,969,4474,4757
+Munkkiniemi silta pohjoispuoli,2022,202,202,Munkkiniemi,own,10874,19667,2082,4320,1225,5545,5329
+Pitkäsilta itäpuoli,2015,301,101,Vironniemi,adjacent,6941,12929,1173,2600,592,3192,3749
+Pitkäsilta itäpuoli,2015,301,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Pitkäsilta itäpuoli,2015,301,302,Alppiharju,adjacent,7995,10792,347,1638,321,1959,6036
+Pitkäsilta itäpuoli,2015,301,303,Vallila,adjacent,10369,16687,1199,2756,491,3247,7122
+Pitkäsilta itäpuoli,2015,301,601,Kulosaari,adjacent,1876,3788,420,721,315,1036,840
+Pitkäsilta itäpuoli,2015,301,602,Herttoniemi,adjacent,15200,27970,3042,5263,1319,6582,8618
+Pitkäsilta itäpuoli,2015,301,301,Kallio,own,18603,27835,1305,4484,743,5227,13376
+Pitkäsilta itäpuoli,2017,301,101,Vironniemi,adjacent,6984,13092,1157,2530,643,3173,3811
+Pitkäsilta itäpuoli,2017,301,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Pitkäsilta itäpuoli,2017,301,302,Alppiharju,adjacent,8166,11009,376,1570,329,1899,6267
+Pitkäsilta itäpuoli,2017,301,303,Vallila,adjacent,10714,17415,1342,2948,505,3453,7261
+Pitkäsilta itäpuoli,2017,301,601,Kulosaari,adjacent,1930,3931,454,750,315,1065,865
+Pitkäsilta itäpuoli,2017,301,602,Herttoniemi,adjacent,15376,28109,3043,5268,1345,6613,8763
+Pitkäsilta itäpuoli,2017,301,301,Kallio,own,18724,28076,1379,4442,739,5181,13543
+Pitkäsilta itäpuoli,2020,301,101,Vironniemi,adjacent,7245,13341,1172,2600,659,3259,3986
+Pitkäsilta itäpuoli,2020,301,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Pitkäsilta itäpuoli,2020,301,302,Alppiharju,adjacent,8181,10822,399,1558,322,1880,6301
+Pitkäsilta itäpuoli,2020,301,303,Vallila,adjacent,11075,17702,1373,3030,511,3541,7534
+Pitkäsilta itäpuoli,2020,301,601,Kulosaari,adjacent,1985,4092,506,734,332,1066,919
+Pitkäsilta itäpuoli,2020,301,602,Herttoniemi,adjacent,16462,29764,3135,5636,1391,7027,9435
+Pitkäsilta itäpuoli,2020,301,301,Kallio,own,20726,31173,1762,4902,834,5736,14990
+Pitkäsilta itäpuoli,2022,301,101,Vironniemi,adjacent,7333,13344,1159,2550,648,3198,4135
+Pitkäsilta itäpuoli,2022,301,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Pitkäsilta itäpuoli,2022,301,302,Alppiharju,adjacent,7998,10490,400,1527,289,1816,6182
+Pitkäsilta itäpuoli,2022,301,303,Vallila,adjacent,11296,17787,1396,2954,482,3436,7860
+Pitkäsilta itäpuoli,2022,301,601,Kulosaari,adjacent,1918,4044,529,750,313,1063,855
+Pitkäsilta itäpuoli,2022,301,602,Herttoniemi,adjacent,16729,30032,3170,5648,1376,7024,9705
+Pitkäsilta itäpuoli,2022,301,301,Kallio,own,22287,33614,1966,5174,902,6076,16211
+Pitkäsilta länsipuoli,2015,101,102,Ullanlinna,adjacent,13807,23982,1964,4629,1299,5928,7879
+Pitkäsilta länsipuoli,2015,101,103,Kampinmalmi,adjacent,19849,35644,2878,6394,1401,7795,12054
+Pitkäsilta länsipuoli,2015,101,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Pitkäsilta länsipuoli,2015,101,301,Kallio,adjacent,18603,27835,1305,4484,743,5227,13376
+Pitkäsilta länsipuoli,2015,101,601,Kulosaari,adjacent,1876,3788,420,721,315,1036,840
+Pitkäsilta länsipuoli,2015,101,603,Laajasalo,adjacent,7980,16869,2034,3511,1199,4710,3270
+Pitkäsilta länsipuoli,2015,101,101,Vironniemi,own,6941,12929,1173,2600,592,3192,3749
+Pitkäsilta länsipuoli,2017,101,102,Ullanlinna,adjacent,13913,24148,2019,4547,1297,5844,8069
+Pitkäsilta länsipuoli,2017,101,103,Kampinmalmi,adjacent,22194,39814,3273,7024,1488,8512,13682
+Pitkäsilta länsipuoli,2017,101,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Pitkäsilta länsipuoli,2017,101,301,Kallio,adjacent,18724,28076,1379,4442,739,5181,13543
+Pitkäsilta länsipuoli,2017,101,601,Kulosaari,adjacent,1930,3931,454,750,315,1065,865
+Pitkäsilta länsipuoli,2017,101,603,Laajasalo,adjacent,9131,18693,2224,3916,1355,5271,3860
+Pitkäsilta länsipuoli,2017,101,101,Vironniemi,own,6984,13092,1157,2530,643,3173,3811
+Pitkäsilta länsipuoli,2020,101,102,Ullanlinna,adjacent,14250,24560,2103,4541,1347,5888,8362
+Pitkäsilta länsipuoli,2020,101,103,Kampinmalmi,adjacent,24321,43324,3754,7402,1625,9027,15294
+Pitkäsilta länsipuoli,2020,101,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Pitkäsilta länsipuoli,2020,101,301,Kallio,adjacent,20726,31173,1762,4902,834,5736,14990
+Pitkäsilta länsipuoli,2020,101,601,Kulosaari,adjacent,1985,4092,506,734,332,1066,919
+Pitkäsilta länsipuoli,2020,101,603,Laajasalo,adjacent,10631,21277,2562,4542,1471,6013,4618
+Pitkäsilta länsipuoli,2020,101,101,Vironniemi,own,7245,13341,1172,2600,659,3259,3986
+Pitkäsilta länsipuoli,2022,101,102,Ullanlinna,adjacent,14086,24047,2028,4539,1322,5861,8225
+Pitkäsilta länsipuoli,2022,101,103,Kampinmalmi,adjacent,25057,44452,4009,7662,1654,9316,15741
+Pitkäsilta länsipuoli,2022,101,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Pitkäsilta länsipuoli,2022,101,301,Kallio,adjacent,22287,33614,1966,5174,902,6076,16211
+Pitkäsilta länsipuoli,2022,101,601,Kulosaari,adjacent,1918,4044,529,750,313,1063,855
+Pitkäsilta länsipuoli,2022,101,603,Laajasalo,adjacent,11378,22557,2802,4857,1464,6321,5057
+Pitkäsilta länsipuoli,2022,101,101,Vironniemi,own,7333,13344,1159,2550,648,3198,4135
+Ratapihantie,2015,304,104,Taka-Töölö,adjacent,8346,13738,922,2724,520,3244,5102
+Ratapihantie,2015,304,201,Reijola,adjacent,10274,18219,1690,3334,650,3984,6290
+Ratapihantie,2015,304,203,Haaga,adjacent,15654,26120,2099,5467,958,6425,9229
+Ratapihantie,2015,304,302,Alppiharju,adjacent,7995,10792,347,1638,321,1959,6036
+Ratapihantie,2015,304,303,Vallila,adjacent,10369,16687,1199,2756,491,3247,7122
+Ratapihantie,2015,304,305,Vanhakaupunki,adjacent,12528,24102,2655,4501,855,5356,7172
+Ratapihantie,2015,304,401,Maunula,adjacent,5002,8982,885,1782,492,2274,2728
+Ratapihantie,2015,304,304,Pasila,own,4825,8879,704,1492,290,1782,3043
+Ratapihantie,2017,304,104,Taka-Töölö,adjacent,8471,13955,1008,2678,535,3213,5258
+Ratapihantie,2017,304,201,Reijola,adjacent,10259,18171,1697,3337,617,3954,6305
+Ratapihantie,2017,304,203,Haaga,adjacent,16178,26997,2201,5551,1070,6621,9557
+Ratapihantie,2017,304,302,Alppiharju,adjacent,8166,11009,376,1570,329,1899,6267
+Ratapihantie,2017,304,303,Vallila,adjacent,10714,17415,1342,2948,505,3453,7261
+Ratapihantie,2017,304,305,Vanhakaupunki,adjacent,12663,24389,2742,4564,875,5439,7224
+Ratapihantie,2017,304,401,Maunula,adjacent,5040,9055,909,1785,495,2280,2760
+Ratapihantie,2017,304,304,Pasila,own,4984,9241,731,1485,301,1786,3198
+Ratapihantie,2020,304,104,Taka-Töölö,adjacent,8422,13941,1074,2696,524,3220,5202
+Ratapihantie,2020,304,201,Reijola,adjacent,10335,17857,1621,3261,616,3877,6458
+Ratapihantie,2020,304,203,Haaga,adjacent,16354,27143,2334,5552,1114,6666,9688
+Ratapihantie,2020,304,302,Alppiharju,adjacent,8181,10822,399,1558,322,1880,6301
+Ratapihantie,2020,304,303,Vallila,adjacent,11075,17702,1373,3030,511,3541,7534
+Ratapihantie,2020,304,305,Vanhakaupunki,adjacent,12895,24346,2681,4501,911,5412,7483
+Ratapihantie,2020,304,401,Maunula,adjacent,5196,9220,944,1879,515,2394,2802
+Ratapihantie,2020,304,304,Pasila,own,5691,10172,823,1698,308,2006,3685
+Ratapihantie,2022,304,104,Taka-Töölö,adjacent,8401,13817,1080,2666,516,3182,5219
+Ratapihantie,2022,304,201,Reijola,adjacent,10291,17404,1569,3125,611,3736,6555
+Ratapihantie,2022,304,203,Haaga,adjacent,16257,26642,2331,5500,1045,6545,9712
+Ratapihantie,2022,304,302,Alppiharju,adjacent,7998,10490,400,1527,289,1816,6182
+Ratapihantie,2022,304,303,Vallila,adjacent,11296,17787,1396,2954,482,3436,7860
+Ratapihantie,2022,304,305,Vanhakaupunki,adjacent,13259,24674,2657,4516,926,5442,7817
+Ratapihantie,2022,304,401,Maunula,adjacent,5927,10489,1098,2125,536,2661,3266
+Ratapihantie,2022,304,304,Pasila,own,6202,10909,912,1844,301,2145,4057
+Viikin Baana,2015,501,305,Vanhakaupunki,adjacent,12528,24102,2655,4501,855,5356,7172
+Viikin Baana,2015,501,404,Oulunkylä,adjacent,7336,14405,1580,3110,750,3860,3476
+Viikin Baana,2015,501,502,Pukinmäki,adjacent,4927,9289,925,1868,468,2336,2591
+Viikin Baana,2015,501,503,Malmi,adjacent,13529,27526,3084,5739,1839,7578,5951
+Viikin Baana,2015,501,602,Herttoniemi,adjacent,15200,27970,3042,5263,1319,6582,8618
+Viikin Baana,2015,501,702,Myllypuro,adjacent,5979,12069,1370,2275,663,2938,3041
+Viikin Baana,2015,501,703,Mellunkylä,adjacent,18891,37627,4149,7085,2174,9259,9632
+Viikin Baana,2015,501,501,Latokartano,own,12174,24185,2924,4846,1062,5908,6266
+Viikin Baana,2017,501,305,Vanhakaupunki,adjacent,12663,24389,2742,4564,875,5439,7224
+Viikin Baana,2017,501,404,Oulunkylä,adjacent,7405,14577,1637,3140,746,3886,3519
+Viikin Baana,2017,501,502,Pukinmäki,adjacent,4932,9268,950,1799,509,2308,2624
+Viikin Baana,2017,501,503,Malmi,adjacent,13626,27494,3083,5711,1850,7561,6065
+Viikin Baana,2017,501,602,Herttoniemi,adjacent,15376,28109,3043,5268,1345,6613,8763
+Viikin Baana,2017,501,702,Myllypuro,adjacent,6187,12541,1430,2441,690,3131,3056
+Viikin Baana,2017,501,703,Mellunkylä,adjacent,19382,38605,4269,7082,2294,9376,10006
+Viikin Baana,2017,501,501,Latokartano,own,12479,24664,2962,4888,1139,6027,6452
+Viikin Baana,2020,501,305,Vanhakaupunki,adjacent,12895,24346,2681,4501,911,5412,7483
+Viikin Baana,2020,501,404,Oulunkylä,adjacent,7576,14795,1748,3181,761,3942,3634
+Viikin Baana,2020,501,502,Pukinmäki,adjacent,5155,9520,975,1874,520,2394,2761
+Viikin Baana,2020,501,503,Malmi,adjacent,13902,27628,3074,5759,1935,7694,6208
+Viikin Baana,2020,501,602,Herttoniemi,adjacent,16462,29764,3135,5636,1391,7027,9435
+Viikin Baana,2020,501,702,Myllypuro,adjacent,6473,13056,1507,2497,749,3246,3227
+Viikin Baana,2020,501,703,Mellunkylä,adjacent,20111,39207,4184,7158,2412,9570,10541
+Viikin Baana,2020,501,501,Latokartano,own,12592,24443,2915,4836,1147,5983,6609
+Viikin Baana,2022,501,305,Vanhakaupunki,adjacent,13259,24674,2657,4516,926,5442,7817
+Viikin Baana,2022,501,404,Oulunkylä,adjacent,7707,14889,1729,3192,737,3929,3778
+Viikin Baana,2022,501,502,Pukinmäki,adjacent,5043,9263,943,1855,509,2364,2679
+Viikin Baana,2022,501,503,Malmi,adjacent,14076,28084,3142,5819,1948,7767,6309
+Viikin Baana,2022,501,602,Herttoniemi,adjacent,16729,30032,3170,5648,1376,7024,9705
+Viikin Baana,2022,501,702,Myllypuro,adjacent,6652,13160,1516,2501,731,3232,3420
+Viikin Baana,2022,501,703,Mellunkylä,adjacent,20274,39463,4158,7249,2312,9561,10713
+Viikin Baana,2022,501,501,Latokartano,own,12629,24384,2853,4787,1095,5882,6747
+Viikintie,2015,501,305,Vanhakaupunki,adjacent,12528,24102,2655,4501,855,5356,7172
+Viikintie,2015,501,404,Oulunkylä,adjacent,7336,14405,1580,3110,750,3860,3476
+Viikintie,2015,501,502,Pukinmäki,adjacent,4927,9289,925,1868,468,2336,2591
+Viikintie,2015,501,503,Malmi,adjacent,13529,27526,3084,5739,1839,7578,5951
+Viikintie,2015,501,602,Herttoniemi,adjacent,15200,27970,3042,5263,1319,6582,8618
+Viikintie,2015,501,702,Myllypuro,adjacent,5979,12069,1370,2275,663,2938,3041
+Viikintie,2015,501,703,Mellunkylä,adjacent,18891,37627,4149,7085,2174,9259,9632
+Viikintie,2015,501,501,Latokartano,own,12174,24185,2924,4846,1062,5908,6266
+Viikintie,2017,501,305,Vanhakaupunki,adjacent,12663,24389,2742,4564,875,5439,7224
+Viikintie,2017,501,404,Oulunkylä,adjacent,7405,14577,1637,3140,746,3886,3519
+Viikintie,2017,501,502,Pukinmäki,adjacent,4932,9268,950,1799,509,2308,2624
+Viikintie,2017,501,503,Malmi,adjacent,13626,27494,3083,5711,1850,7561,6065
+Viikintie,2017,501,602,Herttoniemi,adjacent,15376,28109,3043,5268,1345,6613,8763
+Viikintie,2017,501,702,Myllypuro,adjacent,6187,12541,1430,2441,690,3131,3056
+Viikintie,2017,501,703,Mellunkylä,adjacent,19382,38605,4269,7082,2294,9376,10006
+Viikintie,2017,501,501,Latokartano,own,12479,24664,2962,4888,1139,6027,6452
+Viikintie,2020,501,305,Vanhakaupunki,adjacent,12895,24346,2681,4501,911,5412,7483
+Viikintie,2020,501,404,Oulunkylä,adjacent,7576,14795,1748,3181,761,3942,3634
+Viikintie,2020,501,502,Pukinmäki,adjacent,5155,9520,975,1874,520,2394,2761
+Viikintie,2020,501,503,Malmi,adjacent,13902,27628,3074,5759,1935,7694,6208
+Viikintie,2020,501,602,Herttoniemi,adjacent,16462,29764,3135,5636,1391,7027,9435
+Viikintie,2020,501,702,Myllypuro,adjacent,6473,13056,1507,2497,749,3246,3227
+Viikintie,2020,501,703,Mellunkylä,adjacent,20111,39207,4184,7158,2412,9570,10541
+Viikintie,2020,501,501,Latokartano,own,12592,24443,2915,4836,1147,5983,6609
+Viikintie,2022,501,305,Vanhakaupunki,adjacent,13259,24674,2657,4516,926,5442,7817
+Viikintie,2022,501,404,Oulunkylä,adjacent,7707,14889,1729,3192,737,3929,3778
+Viikintie,2022,501,502,Pukinmäki,adjacent,5043,9263,943,1855,509,2364,2679
+Viikintie,2022,501,503,Malmi,adjacent,14076,28084,3142,5819,1948,7767,6309
+Viikintie,2022,501,602,Herttoniemi,adjacent,16729,30032,3170,5648,1376,7024,9705
+Viikintie,2022,501,702,Myllypuro,adjacent,6652,13160,1516,2501,731,3232,3420
+Viikintie,2022,501,703,Mellunkylä,adjacent,20274,39463,4158,7249,2312,9561,10713
+Viikintie,2022,501,501,Latokartano,own,12629,24384,2853,4787,1095,5882,6747
