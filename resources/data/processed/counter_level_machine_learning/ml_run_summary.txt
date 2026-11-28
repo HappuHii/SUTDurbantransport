@@ -1,0 +1,44 @@
+HELSINKI WINTER CYCLING: COUNTER-LEVEL MACHINE-LEARNING SUMMARY
+======================================================================
+Input file: /Users/joonas/PycharmProjects/SUTDurbantransport/resources/data/processed/winter_cycling_complete_dataset_interpolated_car_ownership.csv
+Original input rows: 32,445
+Analysis end date: 2024-12-31
+Rows after common cycling filters: 21,605
+Counters analysed: 21
+Train/test split: chronological 70/30 by unique dates within each counter and dataset.
+Fixed algorithms are used consistently across all 21 counters:
+  Weather_only: Histogram Gradient Boosting.
+  Weather_plus_socioeconomic: Extra Trees.
+No per-counter algorithm selection is performed.
+Permutation feature importance: calculated for the specified algorithm on that counter's held-out test data.
+
+Modelling datasets:
+  Weather_only: weather + year/month/day-of-week predictors.
+  Weather_plus_socioeconomic: same predictors plus local income, population and car ownership.
+
+Exclusions:
+  - Incomplete cycling observations (is_complete=False).
+  - Missing cyclist_count.
+  - Zero cyclist_count (treated as faulty sensor observations per researcher decision).
+  - Dates after 2024-12-31.
+  - Rows missing features required by the relevant model.
+
+Interpretation:
+  Permutation importance is the increase in held-out MAE after shuffling a feature.
+  It indicates predictive contribution, not direction of association or causality.
+  The same algorithm within each dataset makes counter-level comparisons more consistent.
+  Correlated predictors can share or mask importance.
+  No composite maintenance-priority score or importance matrix is produced.
+
+Outputs (same core files as the project-wide machine-learning script):
+  excluded_observations_summary.csv
+  model_comparison.csv
+  test_predictions.csv
+  train_test_split_summary.csv
+  permutation_feature_importance.csv
+  best_model_metrics_by_counter.csv
+  ml_run_summary.txt
+
+Model fits successfully completed: 40
+Fixed-algorithm counter/dataset results: 40
+Permutation-importance rows: 340

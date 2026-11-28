@@ -1,0 +1,341 @@
+﻿dataset,counter,best_model,feature,feature_group,permutation_importance_mean_mae_increase,permutation_importance_std,test_observations,test_start,test_end
+Weather_only,Auroransilta,Hist_gradient_boosting,day_of_week,calendar,43.120485010847624,2.301598184638391,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,snow_depth_cm,weather,7.077991479467759,4.113915633863407,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,mean_temperature_c,weather,2.504602884905907,2.4788931594558914,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,1.809044633521676,0.8373600376911311,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,estimated_rainfall_mm,weather,0.052444013098440934,2.1954364464733094,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,year,calendar,0.0,0.0,263,2022-12-10,2024-12-31
+Weather_only,Auroransilta,Hist_gradient_boosting,month,calendar,-1.1188435130664196,1.2734521228390945,263,2022-12-10,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,day_of_week,calendar,154.42613161900667,3.498149421829463,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,snow_depth_cm,weather,45.01291246160217,3.7922671736858127,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,mean_temperature_c,weather,35.13996218384398,2.1275317855018048,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,estimated_rainfall_mm,weather,13.881315787430793,1.8475218175902157,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,month,calendar,12.004386661207121,2.0349159760116526,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,5.490085145134742,0.878092640935369,331,2021-01-13,2024-12-31
+Weather_only,Baana,Hist_gradient_boosting,year,calendar,0.0,0.0,331,2021-01-13,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,snow_depth_cm,weather,39.03290604275926,3.5009767046340556,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,day_of_week,calendar,38.15519814473116,3.7860603055467967,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,mean_temperature_c,weather,4.436376921282644,0.7695384371531148,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,estimated_rainfall_mm,weather,4.006155399332375,0.6172945729258829,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,month,calendar,3.407229011047175,0.3680745689716522,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,3.0064806042781207,0.37803814272276315,355,2022-01-07,2024-12-31
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,year,calendar,0.0,0.0,355,2022-01-07,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,day_of_week,calendar,130.61132721210026,3.487331002437503,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,snow_depth_cm,weather,27.504575193290428,4.010393859893076,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,mean_temperature_c,weather,21.986747410199776,2.83406768284967,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,month,calendar,16.619954621704885,4.6148159853513215,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,10.087559215732867,1.8219964834659714,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,estimated_rainfall_mm,weather,4.703092660409432,1.4313004534261875,372,2021-12-21,2024-12-31
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,year,calendar,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,day_of_week,calendar,75.07813801771465,1.9760173134436587,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,snow_depth_cm,weather,14.65476355144542,3.197304085163949,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,month,calendar,6.176859143068043,1.233298238185908,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,estimated_snowfall_mm_we,weather,5.741669083718186,1.4556373277607007,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,mean_temperature_c,weather,5.212187687653383,4.062162250825377,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,estimated_rainfall_mm,weather,2.519440869575515,0.9513082628152918,336,2022-01-26,2024-12-31
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,year,calendar,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,day_of_week,calendar,76.53372165778921,10.13228845492209,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,snow_depth_cm,weather,32.961187562751604,5.053856133313569,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,month,calendar,5.393416474664306,1.1389993150517934,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,estimated_rainfall_mm,weather,3.3994651331382997,0.8541410802230145,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,mean_temperature_c,weather,3.169980630560577,0.9661541391876084,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,1.3007092837037781,0.2601609363058467,342,2021-02-07,2024-12-31
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,year,calendar,0.0,0.0,342,2021-02-07,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,day_of_week,calendar,70.31712940661757,6.206268839184145,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,month,calendar,27.98255771210772,4.4669042765727935,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,snow_depth_cm,weather,11.53507145801322,8.174374528017587,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,4.69584786961903,1.8445696126681996,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,estimated_rainfall_mm,weather,0.07581944977608401,2.0290264621436616,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,year,calendar,0.0,0.0,261,2022-12-05,2024-12-31
+Weather_only,Kaivokatu,Hist_gradient_boosting,mean_temperature_c,weather,-4.535209684549457,5.093411334893302,261,2022-12-05,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,day_of_week,calendar,97.8977735260973,4.579185829823,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,snow_depth_cm,weather,13.273362882677105,4.342008505531307,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,month,calendar,6.302959435304594,1.4258799659380013,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,5.7214615802732,2.2252251504828897,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,estimated_rainfall_mm,weather,4.347830920628546,1.0337837443789306,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,mean_temperature_c,weather,2.289260275048534,3.6619233497609316,233,2022-01-28,2024-12-31
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,year,calendar,0.0,0.0,233,2022-01-28,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,day_of_week,calendar,5.308002440774645,2.69739906521049,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,snow_depth_cm,weather,4.597883505407449,1.6474376063406697,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,estimated_rainfall_mm,weather,0.6764423762954319,0.3795048529590359,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,0.2927533525251764,0.25805090411687176,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,year,calendar,0.0,0.0,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,mean_temperature_c,weather,-0.025032722631172177,0.49518781329057493,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,month,calendar,-3.624656825404914,0.3701385870025367,247,2022-12-26,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,day_of_week,calendar,63.49757728802526,3.4412299611443355,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,snow_depth_cm,weather,23.982526462372512,6.997752858358078,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,month,calendar,11.854146871597067,4.337544825662411,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,estimated_rainfall_mm,weather,6.59671018977069,2.3714971531946047,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,mean_temperature_c,weather,5.495613420261847,4.977985986170082,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,1.0924646834725138,0.8061168204020979,285,2022-01-11,2024-12-31
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,year,calendar,0.0,0.0,285,2022-01-11,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,day_of_week,calendar,40.30268193716732,1.0349023892268574,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,month,calendar,23.239633238511225,1.4439305585779862,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,snow_depth_cm,weather,10.194095671421316,1.4007498842636878,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,mean_temperature_c,weather,3.9535086433229907,2.9589424436467304,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,estimated_rainfall_mm,weather,3.858385345900448,1.006863348636885,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,1.4777889265784303,0.797436300667833,336,2022-01-26,2024-12-31
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,year,calendar,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,day_of_week,calendar,58.51843419566424,2.250251422409139,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,snow_depth_cm,weather,42.39300527034257,1.6141237227677876,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,5.7507437345409045,0.7479442347245351,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,mean_temperature_c,weather,5.446632880012999,1.4996453915509944,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,4.356198416395117,2.3139093404447926,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,month,calendar,3.428822827384849,3.384833639538311,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,336,2021-01-26,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,day_of_week,calendar,41.19526401815888,3.290836054675788,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,mean_temperature_c,weather,16.97003005219746,5.62523798654461,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,month,calendar,9.307110172106164,1.7871334501881992,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,9.048852272003423,1.299834620454009,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,snow_depth_cm,weather,1.4887206218245979,2.327058465347991,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,263,2021-12-10,2024-12-31
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,-0.08615903012317716,0.1719973296447853,263,2021-12-10,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,day_of_week,calendar,64.13136188552807,2.240202697165396,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,snow_depth_cm,weather,16.620160331765042,2.1732841394519253,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,mean_temperature_c,weather,11.988096580769344,4.983277411238739,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,8.81875134036568,0.6102516519341001,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,estimated_rainfall_mm,weather,5.560644922822874,2.2163258696246513,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,month,calendar,1.683780584581399,2.937937254376355,372,2021-12-21,2024-12-31
+Weather_only,Merikannontie,Hist_gradient_boosting,year,calendar,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,day_of_week,calendar,54.03630670987937,3.805504495117696,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,4.867474609185365,0.23639214361986635,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,mean_temperature_c,weather,4.813197334928752,1.7002749070133218,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,2.5836295983860325,1.4234506046774673,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,month,calendar,1.4883931417773297,0.6801768440101571,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,snow_depth_cm,weather,0.9491828780262708,2.3673911053709755,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,365,2021-12-27,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,day_of_week,calendar,23.989901202840198,1.9469208656366026,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,snow_depth_cm,weather,18.269908167760768,2.2031630192570852,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,mean_temperature_c,weather,7.309000013583898,0.8037233374657039,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,month,calendar,7.029181195535152,1.2443798812190638,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,3.0282446402522254,0.4647812679864488,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,2.285664618982512,0.38590591120909734,372,2021-12-21,2024-12-31
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,day_of_week,calendar,52.27054609078329,3.143275954371858,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,snow_depth_cm,weather,19.887396351919307,3.02476730864725,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,mean_temperature_c,weather,14.19773690951159,1.536982794762143,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,9.086014589851779,1.0820660452056003,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,8.10728771812476,0.4404117857653638,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,month,calendar,5.508853517780132,1.237745444386778,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,327,2021-01-03,2023-03-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,snow_depth_cm,weather,20.373977174691852,1.7641635281264394,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,day_of_week,calendar,9.564463716697958,1.300085570584582,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,mean_temperature_c,weather,6.004927742014306,0.6154708900573996,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,month,calendar,5.453568077095788,0.26274681769002745,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,1.497511401867044,0.404767663155412,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,estimated_rainfall_mm,weather,0.7142424487334758,0.8815004663272022,370,2021-12-23,2024-12-31
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,year,calendar,0.0,0.0,370,2021-12-23,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,day_of_week,calendar,132.37282070179043,4.2061686092108985,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,snow_depth_cm,weather,20.545021250455903,2.9236784278618306,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,mean_temperature_c,weather,16.95028403246937,5.442184128934215,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,month,calendar,14.762207103534543,2.7542907647060484,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,4.742723094871664,1.828618184991273,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,estimated_rainfall_mm,weather,2.1879579086174132,2.0789226327285277,336,2022-01-26,2024-12-31
+Weather_only,Ratapihantie,Hist_gradient_boosting,year,calendar,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_only,Viikintie,Hist_gradient_boosting,day_of_week,calendar,22.7322050496009,1.7117843496673555,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,month,calendar,20.395001860170872,1.4436460630731345,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,snow_depth_cm,weather,17.934925582016447,2.212095023622558,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,mean_temperature_c,weather,2.8109119378140175,1.217986729842999,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,estimated_snowfall_mm_we,weather,0.5356850910941979,0.4385075783158061,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,estimated_rainfall_mm,weather,0.15676812076829094,0.7940194321306239,191,2023-01-14,2024-03-30
+Weather_only,Viikintie,Hist_gradient_boosting,year,calendar,0.0,0.0,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,day_of_week,calendar,40.07534332049445,2.182306975860386,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,snow_depth_cm,weather,5.278161330167492,2.096605431494181,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,month,calendar,1.3589943961386446,1.1509518984271088,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,estimated_snowfall_mm_we,weather,0.2741161896211821,0.20597033907193504,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,estimated_rainfall_mm,weather,0.19823070317059077,0.14299203619881662,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,local_median_income_eur,socioeconomic,7.105427357601002e-15,7.105427357601002e-15,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,year,calendar,3.552713678800501e-15,6.153480596427404e-15,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,local_population,socioeconomic,0.0,0.0,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,mean_temperature_c,weather,-0.5164115039129271,0.5383122802694663,263,2022-12-10,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,day_of_week,calendar,103.22222409278663,3.8945069143713846,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,month,calendar,27.7296157658988,2.625524685851507,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,snow_depth_cm,weather,22.708057788810947,1.8643001518071878,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,local_population,socioeconomic,7.939875727313392,0.8021087401826539,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,mean_temperature_c,weather,4.665500739302097,0.5997553981514591,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,estimated_rainfall_mm,weather,1.6392030762959422,0.06959287454325938,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,estimated_snowfall_mm_we,weather,0.22952426318644825,0.2549855175931111,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,year,calendar,-7.105427357601002e-15,1.2306961192854808e-14,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,local_median_income_eur,socioeconomic,-7.105427357601002e-15,1.2306961192854808e-14,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Baana,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-2.842170943040401e-14,3.4809342861069267e-14,331,2021-01-13,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,snow_depth_cm,weather,41.058874921573405,2.6850851403367835,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,day_of_week,calendar,36.897846232953256,3.504647161702044,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,month,calendar,8.385539357610291,2.109626159833562,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,local_population,socioeconomic,1.4034995484344002,0.5742245051357167,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,estimated_rainfall_mm,weather,0.5843527936135402,0.0558663586096584,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,mean_temperature_c,weather,0.3901644037626504,0.25361752838726015,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,estimated_snowfall_mm_we,weather,0.23603027330650406,0.08291933247470765,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,local_median_income_eur,socioeconomic,3.552713678800501e-15,6.153480596427404e-15,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,year,calendar,0.0,0.0,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,355,2022-01-07,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,day_of_week,calendar,132.7192388869655,1.2875908816811648,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,month,calendar,36.12211131993253,5.926863753839372,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,snow_depth_cm,weather,24.791896879299316,3.7431805606205146,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,local_population,socioeconomic,19.288988199244713,0.9616371537356928,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,mean_temperature_c,weather,12.478580730419274,1.5436554991117535,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,estimated_rainfall_mm,weather,0.6166211775331405,0.2634983243025748,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,estimated_snowfall_mm_we,weather,0.5352519583475299,0.24809114848900224,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,local_median_income_eur,socioeconomic,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-1.4210854715202004e-14,2.4613922385709617e-14,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,year,calendar,-2.1316282072803006e-14,3.692088357856443e-14,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,day_of_week,calendar,73.81138108032567,1.3247463466067257,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,month,calendar,15.115247667469777,2.4492758141543636,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,snow_depth_cm,weather,11.045554750488169,1.991287631804921,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,local_population,socioeconomic,0.45337359162416746,0.47008224599304727,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,estimated_rainfall_mm,weather,0.1605517506771328,0.15060451868536429,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,estimated_snowfall_mm_we,weather,0.03812658257748325,0.26344849558231437,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,year,calendar,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,local_median_income_eur,socioeconomic,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,mean_temperature_c,weather,-0.07071972730062015,1.220937427834618,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,day_of_week,calendar,68.52831224473225,8.88781080504573,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,snow_depth_cm,weather,30.050983512987752,4.928783868253871,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,month,calendar,5.800553681657885,2.4010911272867506,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,local_population,socioeconomic,1.1414203777190046,0.31477609696353526,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,estimated_rainfall_mm,weather,0.6733883725517629,0.21291186517521182,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,estimated_snowfall_mm_we,weather,0.1353948673767924,0.07744418138894071,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,local_car_owning_household_share_pct,socioeconomic,1.4210854715202004e-14,1.4210854715202004e-14,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,local_median_income_eur,socioeconomic,1.0658141036401503e-14,1.8460441789282214e-14,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,year,calendar,7.105427357601002e-15,1.2306961192854808e-14,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,mean_temperature_c,weather,-1.7639922423728684,0.9510343947914501,342,2021-02-07,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,day_of_week,calendar,83.08746685473601,7.609534839435238,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,month,calendar,38.75427020132908,6.347629488924075,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,snow_depth_cm,weather,14.318897003237922,7.14954908350342,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,local_population,socioeconomic,1.3412978002290643,1.2691385187231874,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,estimated_snowfall_mm_we,weather,0.7828689931379031,0.25009448044259247,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,estimated_rainfall_mm,weather,0.5576075052200622,0.24189627199690808,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,local_median_income_eur,socioeconomic,0.0,0.0,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,year,calendar,-7.105427357601002e-15,1.2306961192854808e-14,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-7.105427357601002e-15,1.2306961192854808e-14,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,mean_temperature_c,weather,-1.4638612167331289,2.1634001989671026,261,2022-12-05,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,day_of_week,calendar,89.84657539256763,6.686601251160851,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,month,calendar,19.79880657032718,3.5073298335358443,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,snow_depth_cm,weather,8.374042756659122,3.214987468577742,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,mean_temperature_c,weather,3.068973133387807,2.39597187249198,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,estimated_snowfall_mm_we,weather,0.7821664537775064,0.6775535562771482,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,estimated_rainfall_mm,weather,0.07466309722506992,0.06577669832850361,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,year,calendar,7.105427357601002e-15,1.2306961192854808e-14,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,local_median_income_eur,socioeconomic,7.105427357601002e-15,1.2306961192854808e-14,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,2.0097183471152322e-14,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,local_population,socioeconomic,-7.105427357601002e-15,1.2306961192854808e-14,233,2022-01-28,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,day_of_week,calendar,2.9849547283856612,0.6312760110565461,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,snow_depth_cm,weather,0.931710970512853,0.4911875402243243,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,estimated_rainfall_mm,weather,0.1440055801897948,0.03844615524303989,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,estimated_snowfall_mm_we,weather,0.025427683792820233,0.01717015861624408,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,local_median_income_eur,socioeconomic,1.7763568394002505e-15,3.076740298213702e-15,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,year,calendar,0.0,0.0,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,local_population,socioeconomic,0.0,0.0,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,mean_temperature_c,weather,-1.0327304857666597,0.15086648876827602,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,month,calendar,-1.7691189561581666,0.5541273172338088,247,2022-12-26,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,day_of_week,calendar,46.70519923187601,5.92209368145577,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,snow_depth_cm,weather,24.10682413208948,6.75600555096686,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,month,calendar,22.952545979532125,8.274912491347822,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,estimated_rainfall_mm,weather,1.9573012392090945,0.27010341225880635,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,mean_temperature_c,weather,1.3183227745288804,1.2595754378813941,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,estimated_snowfall_mm_we,weather,0.776061004362731,0.18926187682159268,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,year,calendar,-1.4210854715202004e-14,1.4210854715202004e-14,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,local_population,socioeconomic,-2.1316282072803006e-14,1.2306961192854808e-14,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-2.1316282072803006e-14,1.2306961192854808e-14,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,local_median_income_eur,socioeconomic,-3.552713678800501e-14,1.2306961192854808e-14,285,2022-01-11,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,day_of_week,calendar,56.574421288195644,0.8286014594462284,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,month,calendar,27.653911018703248,3.86595457708936,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,local_population,socioeconomic,13.01711879808214,1.0434169798738027,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,snow_depth_cm,weather,9.194800637317378,0.8259642111352775,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,mean_temperature_c,weather,2.2168410178886298,0.7632685984282913,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,estimated_rainfall_mm,weather,1.2460856688161321,0.3299728216099633,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,local_median_income_eur,socioeconomic,-3.552713678800501e-15,6.153480596427404e-15,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,year,calendar,-1.0658141036401503e-14,6.153480596427404e-15,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,estimated_snowfall_mm_we,weather,-0.0419195395171954,0.13521000228364488,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,day_of_week,calendar,20.818607977973286,3.9768069082058934,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,snow_depth_cm,weather,11.37031523549065,4.305579400439275,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,month,calendar,8.213737419863548,2.42931361764415,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,year,calendar,0.0,0.0,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,local_median_income_eur,socioeconomic,-1.4210854715202004e-14,2.4613922385709617e-14,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,estimated_snowfall_mm_we,weather,-0.006816287163047718,0.17370959550158335,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,estimated_rainfall_mm,weather,-0.26907766502540653,0.16893067437211026,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,mean_temperature_c,weather,-0.39717108309187665,1.805512631696489,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-5.483019699167954,0.8753146874962888,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,local_population,socioeconomic,-9.621118593893769,4.111802945312198,336,2021-01-26,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,day_of_week,calendar,38.41259992064863,2.793714297538925,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,month,calendar,13.225609725605665,3.1984107119655203,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,mean_temperature_c,weather,7.257004628372236,1.111696666073402,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,estimated_snowfall_mm_we,weather,0.29425862554565896,0.12186715677506686,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,year,calendar,-7.105427357601002e-15,1.2306961192854808e-14,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-1.4210854715202004e-14,1.4210854715202004e-14,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,local_median_income_eur,socioeconomic,-2.1316282072803006e-14,1.2306961192854808e-14,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,local_population,socioeconomic,-2.842170943040401e-14,0.0,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,estimated_rainfall_mm,weather,-0.07418627498050512,0.30772094807974953,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,snow_depth_cm,weather,-6.810212352339274,3.09867322859243,263,2021-12-10,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,day_of_week,calendar,54.05235448224239,0.7095143790512711,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,month,calendar,18.996210122781193,4.1137250101684275,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,snow_depth_cm,weather,17.569404292541407,2.9269587012760065,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,local_population,socioeconomic,2.5873716424518065,0.9202691959937983,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,estimated_rainfall_mm,weather,1.357792429382144,0.9305800739677275,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,mean_temperature_c,weather,0.6067273274378593,0.9658673021438328,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,estimated_snowfall_mm_we,weather,0.09691931750299432,0.24550044756495462,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,year,calendar,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,local_median_income_eur,socioeconomic,-7.105427357601002e-15,1.2306961192854808e-14,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,day_of_week,calendar,49.68791740323988,4.130291050053771,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,local_population,socioeconomic,4.258387571655909,1.639719508463942,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,month,calendar,3.3124390051855954,2.705295189580833,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,snow_depth_cm,weather,1.2660708025295193,1.896640938602958,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,estimated_rainfall_mm,weather,0.35849933137642154,0.7088324301090526,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,year,calendar,0.0,0.0,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,local_median_income_eur,socioeconomic,0.0,0.0,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,estimated_snowfall_mm_we,weather,-0.5559414682539412,0.12109788295509039,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,mean_temperature_c,weather,-4.705307809751112,0.4010417385405362,365,2021-12-27,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,day_of_week,calendar,23.01265461277945,1.2879147506077862,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,snow_depth_cm,weather,18.919388305299094,2.5178479855927876,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,month,calendar,13.76639717221623,1.2991727197363003,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,mean_temperature_c,weather,2.8954104585117797,1.0870181336591311,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,local_population,socioeconomic,1.5509136621915545,0.3060509662054033,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,estimated_snowfall_mm_we,weather,0.09421956427433997,0.21103495909928285,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,year,calendar,7.105427357601002e-15,7.105427357601002e-15,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,7.105427357601002e-15,7.105427357601002e-15,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,local_median_income_eur,socioeconomic,3.552713678800501e-15,6.153480596427404e-15,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,estimated_rainfall_mm,weather,-0.22346081632052872,0.20169734166626566,372,2021-12-21,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,day_of_week,calendar,54.4414914187353,4.21530554452332,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,snow_depth_cm,weather,16.118596391659125,1.6314780244117875,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,mean_temperature_c,weather,4.650882115166532,0.48334881720468714,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,estimated_rainfall_mm,weather,2.491344801223242,0.43269593271546525,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,month,calendar,2.4650506726750834,2.1791024745798837,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,local_population,socioeconomic,1.9182629769921533,0.6986707306174658,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,estimated_snowfall_mm_we,weather,0.5834541324854925,0.07080746375299185,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,year,calendar,1.4210854715202004e-14,2.4613922385709617e-14,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,local_median_income_eur,socioeconomic,0.0,0.0,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,327,2021-01-03,2023-03-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,snow_depth_cm,weather,15.266716737516752,1.230902091533858,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,month,calendar,10.580597433647451,0.11567132965334201,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,day_of_week,calendar,9.052180480230493,0.8510585169342713,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,mean_temperature_c,weather,2.3496523523711197,0.21807979854050483,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,local_population,socioeconomic,1.7977011339198974,0.06401196474954171,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,estimated_snowfall_mm_we,weather,0.9553845436345583,0.059321308380724275,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,year,calendar,2.4868995751603507e-14,6.153480596427404e-15,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,local_car_owning_household_share_pct,socioeconomic,1.7763568394002505e-14,6.153480596427404e-15,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,local_median_income_eur,socioeconomic,3.552713678800501e-15,6.153480596427404e-15,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,estimated_rainfall_mm,weather,-0.16385637621885607,0.09510069921769417,370,2021-12-23,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,day_of_week,calendar,119.89667076612068,2.2627489485861876,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,month,calendar,28.26807270241607,1.5808697587321656,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,mean_temperature_c,weather,12.665946660083186,2.8389753772840165,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,snow_depth_cm,weather,11.327446556516108,1.2590366199369534,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,estimated_snowfall_mm_we,weather,1.0130072347805026,0.2686852710497653,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,estimated_rainfall_mm,weather,0.14717820621838484,0.15121720161683305,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,year,calendar,7.105427357601002e-15,1.2306961192854808e-14,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,local_median_income_eur,socioeconomic,7.105427357601002e-15,1.2306961192854808e-14,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,local_population,socioeconomic,7.105427357601002e-15,1.2306961192854808e-14,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,local_car_owning_household_share_pct,socioeconomic,0.0,0.0,336,2022-01-26,2024-12-31
+Weather_plus_socioeconomic,Viikintie,Extra_trees,month,calendar,28.743612695611013,1.878430797699799,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,day_of_week,calendar,17.076644115519404,1.0235279325097486,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,snow_depth_cm,weather,8.130171439211306,1.7654772183460647,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,mean_temperature_c,weather,0.2575702481055604,0.570782435010698,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,estimated_snowfall_mm_we,weather,0.10892814897917802,0.03127882250648558,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,estimated_rainfall_mm,weather,0.0119868175018496,0.13183214570036692,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,year,calendar,-2.1316282072803006e-14,0.0,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,local_median_income_eur,socioeconomic,-2.1316282072803006e-14,0.0,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,local_population,socioeconomic,-2.1316282072803006e-14,0.0,191,2023-01-14,2024-03-30
+Weather_plus_socioeconomic,Viikintie,Extra_trees,local_car_owning_household_share_pct,socioeconomic,-2.1316282072803006e-14,0.0,191,2023-01-14,2024-03-30

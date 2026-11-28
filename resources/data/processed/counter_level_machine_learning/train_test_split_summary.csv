@@ -1,0 +1,43 @@
+﻿dataset,counter,algorithm,rows_before_feature_filter,rows_after_feature_filter,rows_removed_for_missing_features,unique_dates,train_rows,test_rows,train_dates,test_dates,train_start,train_end,test_start,test_end,cutoff_date,train_share_by_date
+Weather_only,Auroransilta,Hist_gradient_boosting,875,875,0,875,612,263,612,263,2017-12-01,2022-12-09,2022-12-10,2024-12-31,2022-12-10,0.7
+Weather_plus_socioeconomic,Auroransilta,Extra_trees,875,875,0,875,612,263,612,263,2017-12-01,2022-12-09,2022-12-10,2024-12-31,2022-12-10,0.7
+Weather_only,Baana,Hist_gradient_boosting,1192,1102,90,1102,771,331,771,331,2014-12-01,2021-01-12,2021-01-13,2024-12-31,2021-01-13,0.7
+Weather_plus_socioeconomic,Baana,Extra_trees,1192,1102,90,1102,771,331,771,331,2014-12-01,2021-01-12,2021-01-13,2024-12-31,2021-01-13,0.7
+Weather_only,Etelaesplanadi,Hist_gradient_boosting,1273,1183,90,1183,828,355,828,355,2014-12-01,2022-01-06,2022-01-07,2024-12-31,2022-01-07,0.7
+Weather_plus_socioeconomic,Etelaesplanadi,Extra_trees,1273,1183,90,1183,828,355,828,355,2014-12-01,2022-01-06,2022-01-07,2024-12-31,2022-01-07,0.7
+Weather_only,Hesperian puisto/Ooppera,Hist_gradient_boosting,1328,1239,89,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_plus_socioeconomic,Hesperian puisto/Ooppera,Extra_trees,1328,1239,89,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_only,Huopalahti (asema),Hist_gradient_boosting,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_plus_socioeconomic,Huopalahti (asema),Extra_trees,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_only,Kaisaniemi/Elaintarhanlahti,Hist_gradient_boosting,1226,1137,89,1137,795,342,795,342,2014-12-01,2021-02-06,2021-02-07,2024-12-31,2021-02-07,0.7
+Weather_plus_socioeconomic,Kaisaniemi/Elaintarhanlahti,Extra_trees,1226,1137,89,1137,795,342,795,342,2014-12-01,2021-02-06,2021-02-07,2024-12-31,2021-02-07,0.7
+Weather_only,Kaivokatu,Hist_gradient_boosting,868,868,0,868,607,261,607,261,2017-12-01,2022-12-04,2022-12-05,2024-12-31,2022-12-05,0.7
+Weather_plus_socioeconomic,Kaivokatu,Extra_trees,868,868,0,868,607,261,607,261,2017-12-01,2022-12-04,2022-12-05,2024-12-31,2022-12-05,0.7
+Weather_only,Kapyla - Pohjoisbaana,Hist_gradient_boosting,774,774,0,774,541,233,541,233,2017-12-01,2022-01-27,2022-01-28,2024-12-31,2022-01-28,0.7
+Weather_plus_socioeconomic,Kapyla - Pohjoisbaana,Extra_trees,774,774,0,774,541,233,541,233,2017-12-01,2022-01-27,2022-01-28,2024-12-31,2022-01-28,0.7
+Weather_only,Kulosaaren silta et.,Hist_gradient_boosting,823,823,0,823,576,247,576,247,2015-12-11,2022-12-25,2022-12-26,2024-12-31,2022-12-26,0.7
+Weather_plus_socioeconomic,Kulosaaren silta et.,Extra_trees,823,823,0,823,576,247,576,247,2015-12-11,2022-12-25,2022-12-26,2024-12-31,2022-12-26,0.7
+Weather_only,Kulosaaren silta po.,Hist_gradient_boosting,949,949,0,949,664,285,664,285,2015-12-01,2022-01-10,2022-01-11,2024-12-31,2022-01-11,0.7
+Weather_plus_socioeconomic,Kulosaaren silta po.,Extra_trees,949,949,0,949,664,285,664,285,2015-12-01,2022-01-10,2022-01-11,2024-12-31,2022-01-11,0.7
+Weather_only,Kuusisaarentie,Hist_gradient_boosting,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_plus_socioeconomic,Kuusisaarentie,Extra_trees,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_only,Lauttasaaren silta etelapuoli,Hist_gradient_boosting,1118,1118,0,1118,782,336,782,336,2014-12-01,2021-01-25,2021-01-26,2024-12-31,2021-01-26,0.7
+Weather_plus_socioeconomic,Lauttasaaren silta etelapuoli,Extra_trees,1118,1118,0,1118,782,336,782,336,2014-12-01,2021-01-25,2021-01-26,2024-12-31,2021-01-26,0.7
+Weather_only,Lauttasaaren silta pohjoispuoli,Hist_gradient_boosting,876,876,0,876,613,263,613,263,2014-12-01,2021-12-09,2021-12-10,2024-12-31,2021-12-10,0.7
+Weather_plus_socioeconomic,Lauttasaaren silta pohjoispuoli,Extra_trees,876,876,0,876,613,263,613,263,2014-12-01,2021-12-09,2021-12-10,2024-12-31,2021-12-10,0.7
+Weather_only,Merikannontie,Hist_gradient_boosting,1239,1239,0,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_plus_socioeconomic,Merikannontie,Extra_trees,1239,1239,0,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_only,Munkkiniemen silta etelapuoli,Hist_gradient_boosting,1305,1216,89,1216,851,365,851,365,2014-12-01,2021-12-26,2021-12-27,2024-12-31,2021-12-27,0.7
+Weather_plus_socioeconomic,Munkkiniemen silta etelapuoli,Extra_trees,1305,1216,89,1216,851,365,851,365,2014-12-01,2021-12-26,2021-12-27,2024-12-31,2021-12-27,0.7
+Weather_only,Munkkiniemi silta pohjoispuoli,Hist_gradient_boosting,1328,1239,89,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_plus_socioeconomic,Munkkiniemi silta pohjoispuoli,Extra_trees,1328,1239,89,1239,867,372,867,372,2014-12-01,2021-12-20,2021-12-21,2024-12-31,2021-12-21,0.7
+Weather_only,Pitkasilta itapuoli,Hist_gradient_boosting,1087,1087,0,1087,760,327,760,327,2014-12-01,2021-01-02,2021-01-03,2023-03-31,2021-01-03,0.7
+Weather_plus_socioeconomic,Pitkasilta itapuoli,Extra_trees,1087,1087,0,1087,760,327,760,327,2014-12-01,2021-01-02,2021-01-03,2023-03-31,2021-01-03,0.7
+Weather_only,Pitkasilta lansipuoli,Hist_gradient_boosting,1321,1232,89,1232,862,370,862,370,2014-12-01,2021-12-22,2021-12-23,2024-12-31,2021-12-23,0.7
+Weather_plus_socioeconomic,Pitkasilta lansipuoli,Extra_trees,1321,1232,89,1232,862,370,862,370,2014-12-01,2021-12-22,2021-12-23,2024-12-31,2021-12-23,0.7
+Weather_only,Ratapihantie,Hist_gradient_boosting,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_plus_socioeconomic,Ratapihantie,Extra_trees,1119,1119,0,1119,783,336,783,336,2015-12-01,2022-01-25,2022-01-26,2024-12-31,2022-01-26,0.7
+Weather_only,Viikin Baana,Hist_gradient_boosting,31,31,0,31,21,10,21,10,2024-12-01,2024-12-21,2024-12-22,2024-12-31,2024-12-22,0.7
+Weather_plus_socioeconomic,Viikin Baana,Extra_trees,31,31,0,31,21,10,21,10,2024-12-01,2024-12-21,2024-12-22,2024-12-31,2024-12-22,0.7
+Weather_only,Viikintie,Hist_gradient_boosting,635,635,0,635,444,191,444,191,2017-12-01,2023-01-13,2023-01-14,2024-03-30,2023-01-14,0.7
+Weather_plus_socioeconomic,Viikintie,Extra_trees,635,635,0,635,444,191,444,191,2017-12-01,2023-01-13,2023-01-14,2024-03-30,2023-01-14,0.7

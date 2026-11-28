@@ -1,0 +1,7 @@
+﻿step,rows,detail
+Input rows,32445,All rows in the interpolated/backcast/extrapolated master dataset.
+Rows within analysis period through 2024-12-31,28014,Dates on or before 2024-12-31.
+Rows excluded after 2024-12-31,4431,Dates after the selected analysis end date.
+Rows excluded as incomplete cycling observations,5832,is_complete=False.
+Rows excluded for missing cyclist count,0,Missing cyclist_count after incomplete observations were removed.
+Rows excluded for zero or negative cyclist count,577,Zero counts are treated as faulty sensor observations; negative counts are also excluded.
