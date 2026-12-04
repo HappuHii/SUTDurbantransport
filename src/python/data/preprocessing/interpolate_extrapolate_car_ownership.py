@@ -7,20 +7,18 @@ Outputs:
     resources/data/processed/winter_cycling_complete_dataset_interpolated_car_ownership.csv
     resources/data/processed/car_ownership_growth_rates_by_counter.csv
 
-Important geographical limitation:
-    The supplied car-ownership workbook contains 2013 records for
-    Espoo and Kauniainen, but no Helsinki records. Therefore, 2014
-    CANNOT be interpolated between Helsinki 2013 and 2015 values.
+2013 Helsinki car-ownership values are aggregated to each counter's
+    local neighbourhood using the existing counter-to-statistical-area
+    neighbourhood mapping. These values are used as the left endpoint
+    to linearly interpolate 2014 between 2013 and 2015.
 
-    Instead, this script backcasts 2014 from Helsinki's 2015-2022
-    compound annual growth rate (CAGR), calculated separately for
-    each cycling counter's local area. The same area-specific rates
-    are used to forecast 2023 and 2024.
+    The 2023 and 2024 values continue to use each counter area's
+    compound annual growth rate (CAGR) calculated from observed
+    Helsinki values from 2015 to 2022.
 
 Annual treatment:
-    2015, 2017, 2020, 2022: observed
-    2016, 2018, 2019, 2021: linear interpolation
-    2014: backward extrapolation (backcast)
+    2013, 2015, 2017, 2020, 2022: observed
+    2014, 2016, 2018, 2019, 2021: linear interpolation
     2023, 2024: forward extrapolation
     2025, 2026: missing
 
@@ -40,9 +38,16 @@ import pandas as pd
 # ============================================================
 
 ROOT = Path(__file__).resolve().parents[4]
+INTERIM_DIR = ROOT / "resources" / "data" / "interim"
 PROCESSED_DIR = ROOT / "resources" / "data" / "processed"
 
 INPUT_FILE = PROCESSED_DIR / "winter_cycling_complete_dataset.csv"
+CAR_OWNERSHIP_SOURCE_FILE = (
+    INTERIM_DIR / "helsinki_car_ownership_by_statistical_area.csv"
+)
+COUNTER_NEIGHBOURHOODS_FILE = (
+    INTERIM_DIR / "counter_statistical_area_neighborhoods.csv"
+)
 OUTPUT_FILE = (
     PROCESSED_DIR
     / "winter_cycling_complete_dataset_interpolated_car_ownership.csv"
@@ -51,7 +56,7 @@ GROWTH_REPORT_FILE = (
     PROCESSED_DIR / "car_ownership_growth_rates_by_counter.csv"
 )
 
-BACKCAST_YEARS = [2014]
+BACKCAST_YEARS = []
 FORECAST_YEARS = [2023, 2024]
 
 COUNT_COLUMNS = [
@@ -84,6 +89,16 @@ def parse_boolean(series: pd.Series) -> pd.Series:
         .str.lower()
         .isin(["true", "1", "yes", "y"])
     )
+
+
+def clean_area_code(value) -> str:
+    """Standardise statistical-area codes for joining source and mapping files."""
+    if pd.isna(value):
+        return ""
+    code = str(value).strip()
+    if code.endswith(".0"):
+        code = code[:-2]
+    return code
 
 
 def calculate_growth_parameters(values: pd.Series):
@@ -253,6 +268,185 @@ if set(observed_years) != expected_years:
         "Check source availability before estimating."
     )
 
+# Add 2013 neighbourhood observations as the left endpoint for 2014
+# interpolation. The daily cycling dataset starts in 2014, so 2013 must
+# be aggregated from the standardised source using the existing
+# counter-to-statistical-area neighbourhood mapping.
+print("\nLoading 2013 Helsinki car-ownership observations...")
+if not CAR_OWNERSHIP_SOURCE_FILE.exists():
+    raise FileNotFoundError(
+        f"Standardised car-ownership source not found: {CAR_OWNERSHIP_SOURCE_FILE}. "
+        "Run standardize_car_ownership_data.py first."
+    )
+if not COUNTER_NEIGHBOURHOODS_FILE.exists():
+    raise FileNotFoundError(
+        f"Counter neighbourhood mapping not found: {COUNTER_NEIGHBOURHOODS_FILE}. "
+        "Use the existing counter statistical-area neighbourhood mapping."
+    )
+
+car_source = pd.read_csv(
+    CAR_OWNERSHIP_SOURCE_FILE,
+    encoding="utf-8-sig",
+    low_memory=False,
+)
+required_source_columns = [
+    "statistical_area_code",
+    "year",
+    "total_households",
+    "households_with_1_car",
+    "households_with_2plus_cars",
+]
+missing_source_columns = [
+    column for column in required_source_columns
+    if column not in car_source.columns
+]
+if missing_source_columns:
+    raise ValueError(
+        "Standardised car-ownership file is missing columns: "
+        f"{missing_source_columns}"
+    )
+
+car_source["year"] = pd.to_numeric(car_source["year"], errors="coerce")
+car_2013 = car_source.loc[car_source["year"] == 2013].copy()
+if car_2013.empty:
+    raise ValueError("No Helsinki statistical-area car-ownership records for 2013 were found.")
+
+car_2013["statistical_area_code"] = car_2013["statistical_area_code"].map(clean_area_code)
+for column in ["total_households", "households_with_1_car", "households_with_2plus_cars"]:
+    car_2013[column] = pd.to_numeric(car_2013[column], errors="coerce")
+if car_2013[required_source_columns[2:]].isna().any().any():
+    raise ValueError("Missing or non-numeric household values in the 2013 Helsinki source data.")
+if car_2013["statistical_area_code"].duplicated().any():
+    raise ValueError("Duplicate Helsinki statistical-area codes found in the 2013 source data.")
+if len(car_2013) != 34:
+    raise ValueError(f"Expected 34 Helsinki statistical areas in 2013; found {len(car_2013)}.")
+
+neighbourhoods = pd.read_csv(
+    COUNTER_NEIGHBOURHOODS_FILE,
+    encoding="utf-8-sig",
+    dtype=str,
+)
+if "counter" not in neighbourhoods.columns:
+    raise ValueError("Counter neighbourhood mapping must contain a 'counter' column.")
+if "local_statistical_area_codes" not in neighbourhoods.columns:
+    raise ValueError(
+        "Counter neighbourhood mapping must contain "
+        "'local_statistical_area_codes'."
+    )
+
+neighbourhoods["counter"] = neighbourhoods["counter"].astype(str).str.strip()
+# The existing mapping stores each counter's own and adjacent
+# statistical-area codes in one semicolon-separated field.
+# Split and explode that field so each area can be matched to 2013 data.
+neighbourhoods["_area_code"] = (
+    neighbourhoods["local_statistical_area_codes"]
+    .fillna("")
+    .astype(str)
+    .str.split(";")
+)
+neighbourhoods = neighbourhoods.explode("_area_code")
+neighbourhoods["_area_code"] = neighbourhoods["_area_code"].map(clean_area_code)
+neighbourhoods = neighbourhoods[neighbourhoods["_area_code"] != ""].copy()
+car_2013 = car_2013.rename(columns={
+    "households_with_1_car": "local_one_car_households_estimated",
+    "households_with_2plus_cars": "local_two_plus_car_households_estimated",
+})
+
+local_2013 = neighbourhoods[["counter", "_area_code"]].merge(
+    car_2013[[
+        "statistical_area_code",
+        "total_households",
+        "local_one_car_households_estimated",
+        "local_two_plus_car_households_estimated",
+    ]],
+    left_on="_area_code",
+    right_on="statistical_area_code",
+    how="left",
+    validate="many_to_one",
+)
+if local_2013["total_households"].isna().any():
+    missing_areas = sorted(local_2013.loc[
+        local_2013["total_households"].isna(), "_area_code"
+    ].dropna().unique().tolist())
+    raise ValueError(
+        "Some counter neighbourhood statistical areas have no 2013 source data: "
+        f"{missing_areas}"
+    )
+
+local_2013 = (
+    local_2013.groupby("counter", as_index=False)[
+        [
+            "total_households",
+            "local_one_car_households_estimated",
+            "local_two_plus_car_households_estimated",
+        ]
+    ].sum()
+)
+local_2013 = local_2013.rename(
+    columns={"total_households": "local_total_households"}
+)
+local_2013["local_households_with_any_car"] = (
+    local_2013["local_one_car_households_estimated"]
+    + local_2013["local_two_plus_car_households_estimated"]
+)
+local_2013["local_one_car_household_share_pct"] = (
+    local_2013["local_one_car_households_estimated"]
+    / local_2013["local_total_households"] * 100
+)
+local_2013["local_two_plus_car_household_share_pct"] = (
+    local_2013["local_two_plus_car_households_estimated"]
+    / local_2013["local_total_households"] * 100
+)
+local_2013["car_ownership_data_observed"] = True
+local_2013["calendar_year"] = 2013
+
+# Match counter names without being affected by Finnish diacritics
+# (for example, Eteläesplanadi and Etelaesplanadi), while retaining
+# the counter labels from the integrated cycling dataset.
+import unicodedata
+
+def normalise_counter_name(value):
+    value = unicodedata.normalize("NFKD", str(value))
+    value = "".join(char for char in value if not unicodedata.combining(char))
+    return value.strip().casefold()
+
+annual_counter_names = annual[["counter"]].drop_duplicates().copy()
+annual_counter_names["_counter_key"] = annual_counter_names["counter"].map(
+    normalise_counter_name
+)
+local_2013["_counter_key"] = local_2013["counter"].map(normalise_counter_name)
+
+base_counters = set(annual_counter_names["_counter_key"])
+anchor_counters = set(local_2013["_counter_key"])
+if base_counters != anchor_counters:
+    raise ValueError(
+        "Counter names in the 2013 neighbourhood data do not match the "
+        f"integrated dataset. Missing 2013 counters: "
+        f"{sorted(base_counters - anchor_counters)}; "
+        f"additional 2013 counters: {sorted(anchor_counters - base_counters)}"
+    )
+if local_2013["_counter_key"].duplicated().any() or len(local_2013) != df["counter"].nunique():
+    raise ValueError("Expected exactly one 2013 neighbourhood record for every cycling counter.")
+
+local_2013 = local_2013.drop(columns=["counter"]).merge(
+    annual_counter_names,
+    on="_counter_key",
+    how="left",
+    validate="one_to_one",
+).drop(columns=["_counter_key"])
+
+local_2013 = local_2013[
+    [
+        "counter",
+        "calendar_year",
+        *COUNT_COLUMNS,
+        *SHARE_COLUMNS,
+        "car_ownership_data_observed",
+    ]
+]
+annual = pd.concat([annual, local_2013], ignore_index=True)
+print(f"Added 2013 neighbourhood observations for {len(local_2013)} counters.")
+
 # Derive approximate one-car and two-plus-car household counts
 # from the source percentages at observed years.
 annual["local_one_car_households_estimated"] = np.where(
@@ -270,7 +464,7 @@ annual["local_two_plus_car_households_estimated"] = np.where(
 
 
 # ============================================================
-# INTERPOLATE INTERNAL GAPS, THEN BACKCAST 2014 AND FORECAST 2023-24
+# INTERPOLATE INTERNAL GAPS, INCLUDING 2014 FROM 2013-2015, THEN FORECAST 2023-24
 # ============================================================
 
 print("\nInterpolating and extrapolating car ownership...")
@@ -294,7 +488,9 @@ for counter, group in annual.groupby("counter", sort=False):
     # original observations only (not interpolated estimates).
     parameters_by_column = {}
     for col in INTERPOLATION_COLUMNS:
-        actual_values = group.loc[original_observed, col].dropna()
+        actual_values = group.loc[
+            original_observed & (group.index >= 2015), col
+        ].dropna()
         params = calculate_growth_parameters(actual_values)
         parameters_by_column[col] = params
 
@@ -316,7 +512,8 @@ for counter, group in annual.groupby("counter", sort=False):
             }
         )
 
-    # Backcast 2014 and forward forecast 2023-2024.
+    # 2014 is now an internal gap between observed 2013 and 2015 values.
+    # Only 2023-2024 require forward extrapolation.
     for target_year in BACKCAST_YEARS + FORECAST_YEARS:
         if target_year not in group.index:
             continue

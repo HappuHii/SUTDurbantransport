@@ -37,8 +37,8 @@ Weather_only | Extra_trees | MAE=125.965 | RMSE=178.801 | R2=0.584 | status=succ
 Weather_only | Random_forest | MAE=127.856 | RMSE=182.804 | R2=0.565 | status=success
 Weather_only | Poisson_regression | MAE=176.427 | RMSE=242.174 | R2=0.237 | status=success
 Weather_only | Dummy_median | MAE=222.353 | RMSE=281.029 | R2=-0.027 | status=success
-Weather_plus_socioeconomic | Extra_trees | MAE=128.918 | RMSE=186.426 | R2=0.548 | status=success
-Weather_plus_socioeconomic | Hist_gradient_boosting | MAE=129.272 | RMSE=188.334 | R2=0.539 | status=success
-Weather_plus_socioeconomic | Random_forest | MAE=133.811 | RMSE=202.937 | R2=0.464 | status=success
-Weather_plus_socioeconomic | Poisson_regression | MAE=169.976 | RMSE=232.807 | R2=0.295 | status=success
+Weather_plus_socioeconomic | Hist_gradient_boosting | MAE=127.302 | RMSE=186.477 | R2=0.548 | status=success
+Weather_plus_socioeconomic | Extra_trees | MAE=128.970 | RMSE=186.421 | R2=0.548 | status=success
+Weather_plus_socioeconomic | Random_forest | MAE=133.847 | RMSE=202.959 | R2=0.464 | status=success
+Weather_plus_socioeconomic | Poisson_regression | MAE=169.997 | RMSE=232.808 | R2=0.295 | status=success
 Weather_plus_socioeconomic | Dummy_median | MAE=222.353 | RMSE=281.029 | R2=-0.027 | status=success
